@@ -1,11 +1,16 @@
+import base64
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.openapi.docs import get_swagger_ui_html
-from fastapi.responses import HTMLResponse
+from fastapi.responses import FileResponse, HTMLResponse
 
+from routes.audio.listen_end_points import audio_router
 from routes.feed.feed_end_points import feed_router
 from routes.poems.poem_end_points import poem_router
+
+BASE_DIR = Path(__file__).resolve().parent
+LISTEN_DIR = BASE_DIR / "listen"
 
 app = FastAPI(
     title="Gumaan-گماں (a subtle doubt)",
@@ -22,26 +27,45 @@ app = FastAPI(
     docs_url=None,
 )
 
-
-
-
 app.include_router(poem_router)
 app.include_router(feed_router)
+app.include_router(audio_router)
 
-STYLE_FILE = Path(__file__).resolve().parent / "swagger_ui_style.txt"
+BASE_DIR = Path(__file__).resolve().parent
+STYLE_FILE = BASE_DIR / "swagger_ui_style.txt"
+LOGO_FILE = BASE_DIR / "guman_app_logo.png"
+
+
+@app.get("/logo.png", include_in_schema=False)
+@app.get("/favicon.ico", include_in_schema=False)
+async def favicon() -> FileResponse:
+    """Serve guman_app_logo.png with no-cache headers."""
+    if not LOGO_FILE.exists():
+        raise HTTPException(status_code=404, detail=f"Logo not found at {LOGO_FILE}")
+    return FileResponse(
+        LOGO_FILE,
+        media_type="image/png",
+        headers={"Cache-Control": "no-cache, no-store, must-revalidate"},
+    )
 
 
 @app.get("/docs", include_in_schema=False)
 async def custom_swagger_ui_html() -> HTMLResponse:
-    """Serve custom-styled Swagger UI loaded from swagger_ui_style.txt."""
+    """Serve custom-styled Swagger UI loaded from swagger_ui_style.txt with PNG favicon."""
+    if LOGO_FILE.exists():
+        b64_logo = base64.b64encode(LOGO_FILE.read_bytes()).decode("utf-8")
+        favicon_url = f"data:image/png;base64,{b64_logo}"
+    else:
+        favicon_url = "/logo.png?v=2"
+
     html = get_swagger_ui_html(
         openapi_url=app.openapi_url,
         title=f"{app.title} — Literary Docs",
+        swagger_favicon_url=favicon_url,
         swagger_ui_parameters={"defaultModelsExpandDepth": -1},
     )
 
     custom_css = STYLE_FILE.read_text(encoding="utf-8") if STYLE_FILE.exists() else ""
-    # Automatically wrap in <style> tags if swagger_ui_style.txt contains raw CSS
     if custom_css and "<style" not in custom_css.lower():
         custom_css = f"<style>\n{custom_css}\n</style>"
 
