@@ -1,0 +1,11 @@
+{
+    "poem_id": 1,
+    "poem_title": "Aankh Se Duur Na Ho Dil Se Utar Jaaegaa",
+    "poet_id": 1,
+    "poet": "Ahmad Faraz",
+    "poem": {
+        "hindi": "आँख से दूर न हो दिल से उतर जाएगा \nवक़्त का क्या है गुज़रता है गुज़र जाएगा \nइतना मानूस न हो ख़ल्वत-ए-ग़म से अपनी \nतू कभी ख़ुद को भी देखेगा तो डर जाएगा \nडूबते डूबते कश्ती को उछाला दे दूँ \nमैं नहीं कोई तो साहिल पे उतर जाएगा \nज़िंदगी तेरी अता है तो ये जाने वाला \nतेरी बख़्शिश तिरी दहलीज़ पे धर जाएगा \nज़ब्त लाज़िम है मगर दुख है क़यामत का 'फ़राज़' \nज़ालिम अब के भी न रोएगा तो मर जाएगा",
+        "urdu": "آنکھ سے دور نہ ہو دل سے اتر جائے گا \nوقت کا کیا ہے گزرتا ہے گزر جائے گا \nاتنا مانوس نہ ہو خلوت غم سے اپنی \nتو کبھی خود کو بھی دیکھے گا تو ڈر جائے گا \nڈوبتے ڈوبتے کشتی کو اچھالا دے دوں \nمیں نہیں کوئی تو ساحل پہ اتر جائے گا \nزندگی تیری عطا ہے تو یہ جانے والا \nتیری بخشش تری دہلیز پہ دھر جائے گا \nضبط لازم ہے مگر دکھ ہے قیامت کا فرازؔ \nظالم اب کے بھی نہ روئے گا تو مر جائے گا",
+        "english": "aañkh se duur na ho dil se utar jā.egā \nvaqt kā kyā hai guzartā hai guzar jā.egā \nitnā mānūs na ho ḳhalvat-e-ġham se apnī \ntū kabhī ḳhud ko bhī dekhegā to Dar jā.egā \nDūbte Dūbte kashtī ko uchhālā de duuñ \nmaiñ nahīñ koī to sāhil pe utar jā.egā \nzindagī terī atā hai to ye jaane vaalā \nterī baḳhshish tirī dahlīz pe dhar jā.egā \nzabt lāzim hai magar dukh hai qayāmat kā 'farāz' \nzālim ab ke bhī na ro.egā to mar jā.egā"
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "poem_id": 111,
+    "poem_title": "Ejaaz Hai Kisii Kaa Yaa Gardish E Zamaana",
+    "poet_id": 3,
+    "poet": "Allama Iqbal",
+    "poem": {
+        "hindi": null,
+        "urdu": "اعجاز ہے کسی کا یا گردش زمانہ \nٹوٹا ہے ایشیا میں سحر فرنگیانہ \nتعمیر آشیاں سے میں نے یہ راز پایا \nاہل نوا کے حق میں بجلی ہے آشیانہ \nیہ بندگی خدائی وہ بندگی گدائی \nیا بندۂ خدا بن یا بندۂ زمانہ \nغافل نہ ہو خودی سے کر اپنی پاسبانی \nشاید کسی حرم کا تو بھی ہے آستانہ \nاے لا الٰہ کے وارث باقی نہیں ہے تجھ میں \nگفتار دلبرانہ کردار قاہرانہ \nتیری نگاہ سے دل سینوں میں کانپتے تھے \nکھویا گیا ہے تیرا جذب قلندرانہ \nراز حرم سے شاید اقبالؔ باخبر ہے \nہیں اس کی گفتگو کے انداز محرمانہ",
+        "english": "ejaaz hai kisī kā yā gardish-e-zamāna \nTuuTā hai asia meñ sehr-e-firañgiyāna \ntāmīr-e-āshiyāñ se maiñ ne ye raaz paayā \nahl-e-navā ke haq meñ bijlī hai āshiyāna \nye bandagī ḳhudā.ī vo bandagī gadā.ī \nyā banda-e-ḳhudā ban yā banda-e-zamāna \nġhāfil na ho ḳhudī se kar apnī pāsbānī \nshāyad kisī haram kā tū bhī hai āstāna \nai lā ilaah ke vāris baaqī nahīñ hai tujh meñ \nguftār-e-dilbarāna kirdār-e-qāhirāna \nterī nigāh se dil sīnoñ meñ kāñpte the \nkhoyā gayā hai terā jazb-e-qalañdarāna \nrāz-e-haram se shāyad 'iqbāl' bā-ḳhabar hai \nhaiñ is kī guftugū ke andāz mahramāna"
+    }
+}

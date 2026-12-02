@@ -1,0 +1,11 @@
+{
+    "poem_id": 42,
+    "poem_title": "Terii Baaten Hii Sunaane Aae",
+    "poet_id": 1,
+    "poet": "Ahmad Faraz",
+    "poem": {
+        "hindi": "तेरी बातें ही सुनाने आए \nदोस्त भी दिल ही दुखाने आए \nफूल खिलते हैं तो हम सोचते हैं \nतेरे आने के ज़माने आए \nऐसी कुछ चुप सी लगी है जैसे \nहम तुझे हाल सुनाने आए \nइश्क़ तन्हा है सर-ए-मंज़िल-ए-ग़म \nकौन ये बोझ उठाने आए \nअजनबी दोस्त हमें देख कि हम \nकुछ तुझे याद दिलाने आए \nदिल धड़कता है सफ़र के हंगाम \nकाश फिर कोई बुलाने आए \nअब तो रोने से भी दिल दुखता है \nशायद अब होश ठिकाने आए \nक्या कहीं फिर कोई बस्ती उजड़ी \nलोग क्यूँ जश्न मनाने आए \nसो रहो मौत के पहलू में 'फ़राज़' \nनींद किस वक़्त न जाने आए",
+        "urdu": "تیری باتیں ہی سنانے آئے \nدوست بھی دل ہی دکھانے آئے \nپھول کھلتے ہیں تو ہم سوچتے ہیں \nتیرے آنے کے زمانے آئے \nایسی کچھ چپ سی لگی ہے جیسے \nہم تجھے حال سنانے آئے \nعشق تنہا ہے سر منزل غم \nکون یہ بوجھ اٹھانے آئے \nاجنبی دوست ہمیں دیکھ کہ ہم \nکچھ تجھے یاد دلانے آئے \nدل دھڑکتا ہے سفر کے ہنگام \nکاش پھر کوئی بلانے آئے \nاب تو رونے سے بھی دل دکھتا ہے \nشاید اب ہوش ٹھکانے آئے \nکیا کہیں پھر کوئی بستی اجڑی \nلوگ کیوں جشن منانے آئے \nسو رہو موت کے پہلو میں فرازؔ \nنیند کس وقت نہ جانے آئے",
+        "english": "terī bāteñ hī sunāne aa.e \ndost bhī dil hī dukhāne aa.e \nphuul khilte haiñ to ham sochte haiñ \ntere aane ke zamāne aa.e \naisī kuchh chup sī lagī hai jaise \nham tujhe haal sunāne aa.e \nishq tanhā hai sar-e-manzil-e-ġham \nkaun ye bojh uThāne aa.e \najnabī dost hameñ dekh ki ham \nkuchh tujhe yaad dilāne aa.e \ndil dhaḌaktā hai safar ke hañgām \nkaash phir koī bulāne aa.e \nab to rone se bhī dil dukhtā hai \nshāyad ab hosh Thikāne aa.e \nkyā kahīñ phir koī bastī ujḌī \nlog kyuuñ jashn manāne aa.e \nso raho maut ke pahlū meñ 'farāz' \nniiñd kis vaqt na jaane aa.e"
+    }
+}

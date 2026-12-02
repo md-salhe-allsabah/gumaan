@@ -1,0 +1,11 @@
+{
+    "poem_id": 456,
+    "poem_title": "Miir O Gaalib Bane Yagaanaa Bane",
+    "poet_id": 12,
+    "poet": "Habib Jalib",
+    "poem": {
+        "hindi": "'मीर'-ओ-'ग़ालिब' बने 'यगाना' बने \nआदमी ऐ ख़ुदा ख़ुदा न बने \nमौत की दस्तरस में कब से हैं \nज़िंदगी का कोई बहाना बने \nअपना शायद यही था जुर्म ऐ दोस्त \nबा-वफ़ा बन के बे-वफ़ा न बने \nहम पे इक ए'तिराज़ ये भी है \nबे-नवा हो के बे-नवा न बने \nये भी अपना क़ुसूर क्या कम है \nकिसी क़ातिल के हम-नवा न बने \nक्या गिला संग-दिल ज़माने का \nआश्ना ही जब आश्ना न बने \nछोड़ कर उस गली को ऐ 'जालिब' \nइक हक़ीक़त से हम फ़साना बने",
+        "urdu": "میرؔ و غالبؔ بنے یگانہؔ بنے \nآدمی اے خدا خدا نہ بنے \nموت کی دسترس میں کب سے ہیں \nزندگی کا کوئی بہانہ بنے \nاپنا شاید یہی تھا جرم اے دوست \nبا وفا بن کے بے وفا نہ بنے \nہم پہ اک اعتراض یہ بھی ہے \nبے نوا ہو کے بے نوا نہ بنے \nیہ بھی اپنا قصور کیا کم ہے \nکسی قاتل کے ہم نوا نہ بنے \nکیا گلہ سنگ دل زمانے کا \nآشنا ہی جب آشنا نہ بنے \nچھوڑ کر اس گلی کو اے جالبؔ \nاک حقیقت سے ہم فسانہ بنے",
+        "english": "'mīr'-o-'ġhālib' bane 'yagānā' bane \naadmī ai ḳhudā ḳhudā na bane \nmaut kī dastaras meñ kab se haiñ \nzindagī kā koī bahāna bane \napnā shāyad yahī thā jurm ai dost \nbā-vafā ban ke be-vafā na bane \nham pe ik e'tirāz ye bhī hai \nbe-navā ho ke be-navā na bane \nye bhī apnā qusūr kyā kam hai \nkisī qātil ke ham-navā na bane \nkyā gila sañg-dil zamāne kā \nāshnā hī jab āshnā na bane \nchhoḌ kar us galī ko ai 'jālib' \nik haqīqat se ham fasāna bane"
+    }
+}

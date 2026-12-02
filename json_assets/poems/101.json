@@ -1,0 +1,11 @@
+{
+    "poem_id": 101,
+    "poem_title": "Aalam E Aab O Khaak O Baad Sirr E Ayaan Hai Tuu Ki Main",
+    "poet_id": 3,
+    "poet": "Allama Iqbal",
+    "poem": {
+        "hindi": "आलम-ए-आब-ओ-ख़ाक-ओ-बाद सिर्र-ए-अयाँ है तू कि मैं \nवो जो नज़र से है निहाँ उस का जहाँ है तू कि मैं \nवो शब-ए-दर्द-ओ-सोज़-ओ-ग़म कहते हैं ज़िंदगी जिसे \nउस की सहर है तू कि मैं उस की अज़ाँ है तू कि मैं \nकिस की नुमूद के लिए शाम ओ सहर हैं गर्म-ए-सैर \nशाना-ए-रोज़गार पर बार-ए-गिराँ है तू कि मैं \nतू कफ़-ए-ख़ाक ओ बे-बसर मैं कफ़-ए-ख़ाक ओ ख़ुद-निगर \nकिश्त-ए-वजूद के लिए आब-ए-रवाँ है तू कि मैं",
+        "urdu": "عالم آب و خاک و باد سر عیاں ہے تو کہ میں \nوہ جو نظر سے ہے نہاں اس کا جہاں ہے تو کہ میں \nوہ شب درد و سوز و غم کہتے ہیں زندگی جسے \nاس کی سحر ہے تو کہ میں اس کی اذاں ہے تو کہ میں \nکس کی نمود کے لیے شام و سحر ہیں گرم سیر \nشانۂ روزگار پر نار گراں ہے تو کہ میں \nتو کف خاک و بے بصر میں کف خاک و خود نگر \nکشت وجود کے لیے آب رواں ہے تو کہ میں",
+        "english": "ālam-e-āb-o-ḳhāk-o-bād sirr-e-ayāñ hai tū ki maiñ \nvo jo nazar se hai nihāñ us kā jahāñ hai tū ki maiñ \nvo shab-e-dard-o-soz-o-ġham kahte haiñ zindagī jise \nus kī sahar hai tū ki maiñ us kī azaañ hai tū ki maiñ \nkis kī numūd ke liye shaam o sahar haiñ garm-e-sair \nshāna-e-rozgār par bār-e-girāñ hai tū ki maiñ \ntū kaf-e-ḳhāk o be-basar maiñ kaf-e-ḳhāk o ḳhud-nigar \nkisht-e-vajūd ke liye āb-e-ravāñ hai tū ki maiñ"
+    }
+}

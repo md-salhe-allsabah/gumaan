@@ -1,0 +1,367 @@
+{
+    "poet_id": 29,
+    "poet_name": "Wali Mohammad Wali",
+    "poem_counts": 40,
+    "poems": [
+        {
+            "poem_id": 1225,
+            "poem_title": "Aaj Distaa Hai Haal Kuchh Kaa Kuchh",
+            "poem": {
+                "hindi": "आज दिस्ता है हाल कुछ का कुछ \nक्यूँ न गुज़रे ख़याल कुछ का कुछ \nदिल-ए-बे-दिल कूँ आज करती है \nशोख़ चंचल की चाल कुछ का कुछ \nमुजको लगता है ऐ परी-पैकर \nआज तेरा जमाल कुछ का कुछ \nअसर-ए-बादा-ए-जवानी है \nकर गया हूँ सवाल कुछ का कुछ \nऐ 'वली' दिल कूँ आज करती है \nबू-ए-बाग़-ए-विसाल कुछ का कुछ",
+                "urdu": "آج دستا ہے حال کچھ کا کچھ \nکیوں نہ گزرے خیال کچھ کا کچھ \nدل بے دل کوں آج کرتی ہے \nشوخ چنچل کی چال کچھ کا کچھ \nمجکو لگتا ہے اے پری پیکر \nآج تیرا جمال کچھ کا کچھ \nاثر بادۂ جوانی ہے \nکر گیا ہوں سوال کچھ کا کچھ \nاے ولیؔ دل کوں آج کرتی ہے \nبوئے باغ وصال کچھ کا کچھ",
+                "english": "aaj distā hai haal kuchh kā kuchh \nkyuuñ na guzre ḳhayāl kuchh kā kuchh \ndil-e-be-dil kuuñ aaj kartī hai \nshoḳh chanchal kī chaal kuchh kā kuchh \nmujko lagtā hai ai parī-paikar \naaj terā jamāl kuchh kā kuchh \nasar-e-bāda-e-javānī hai \nkar gayā huuñ savāl kuchh kā kuchh \nai 'valī' dil kuuñ aaj kartī hai \nbū-e-bāġh-e-visāl kuchh kā kuchh"
+            }
+        },
+        {
+            "poem_id": 1226,
+            "poem_title": "Aaj Sarsabz Koh O Sahraa Hai",
+            "poem": {
+                "hindi": "आज सरसब्ज़ कोह ओ सहरा है \nहर तरफ़ सैर है तमाशा है \nचेहरा-ए-यार ओ क़ामत-ए-ज़ेबा \nगुल-ए-रंगीन ओ सर्व-ए-रअना है \nमअ'नी-ए-हुस्न ओ मअ'नी-ए-ख़ूबी \nसूरत-ए-यार सूँ हुवैदा है \nदम-ए-जाँ-बख़्श नौ-ख़ताँ मुज कूँ \nचश्मा-ए-ख़िज़्र है मसीहा है \nकमर-ए-नाज़ुक ओ दहान-ए-सनम \nफ़िक्र बारीक है मुअम्मा है \nमू-ब-मू उस कूँ है परेशानी \nज़ुल्फ़-ए-मुश्कीं का जिस कूँ सौदा है \nक्या हक़ीक़त है तुझ तवाज़ो की \nयू तलत्तुफ़ है या मुदावा है \nसबब-ए-दिलरुबाई-ए-आशिक़ \nमेहर है लुत्फ़ है दिलासा है \nजूँ 'वली' रात दिन है मह्व-ए-ख़याल \nजिस कूँ तुझ वस्ल की तमन्ना है",
+                "urdu": "آج سر سبز کوہ و صحرا ہے \nہر طرف سیر ہے تماشا ہے \nچہرۂ یار و قامت زیبا \nگل رنگین و سرو رعنا ہے \nمعنی حسن و معنی خوبی \nصورت یار سوں ہویدا ہے \nدم جاں بخش نو خطاں مج کوں \nچشمۂ خضر ہے مسیحا ہے \nکمر نازک و دہان صنم \nفکر باریک ہے معما ہے \nمو بہ مو اس کوں ہے پریشانی \nزلف مشکیں کا جس کوں سودا ہے \nکیا حقیقت ہے تجھ تواضع کی \nیو تلطف ہے یا مداوا ہے \nسبب دل ربائی عاشق \nمہر ہے لطف ہے دلاسا ہے \nجوں ولیؔ رات دن ہے محو خیال \nجس کوں تجھ وصل کی تمنا ہے",
+                "english": "aaj sarsabz koh o sahrā hai \nhar taraf sair hai tamāshā hai \nchehra-e-yār o qāmat-e-zebā \ngul-e-rañgīn o sarv-e-ra.anā hai \nma.ani-e-husn o ma.ani-e-ḳhūbī \nsūrat-e-yār suuñ huvaidā hai \ndam-e-jāñ-baḳhsh nau-ḳhatāñ muj kuuñ \nchashma-e-ḳhizr hai masīhā hai \nkamar-e-nāzuk o dahān-e-sanam \nfikr bārīk hai muammā hai \nmū-ba-mū us kuuñ hai pareshānī \nzulf-e-mushkīñ kā jis kuuñ saudā hai \nkyā haqīqat hai tujh tavāzo kī \nyū talattuf hai yā mudāvā hai \nsabab-e-dilrubā.i-e-āshiq \nmehr hai lutf hai dilāsā hai \njuuñ 'valī' raat din hai mahv-e-ḳhayāl \njis kuuñ tujh vasl kī tamannā hai"
+            }
+        },
+        {
+            "poem_id": 1227,
+            "poem_title": "Aashiq Ke Mukh Pe Nain Ke Paanii Ko Dekh Tuun",
+            "poem": {
+                "hindi": "आशिक़ के मुख पे नैन के पानी को देख तूँ \nइस आरसी में राज़-ए-निहानी कूँ देख तूँ \nसुन बे-क़रार दिल की अवल आह-ए-शोला-ख़ेज़ \nतब इस हरफ़ में दिल के मआनी कूँ देख तूँ \nख़ूबी सूँ तुझ हुज़ूर ओ शमा दम-ज़नी में है \nउस बे-हया की चर्ब-ज़बानी कूँ देख तूँ \nदरिया पे जा के मौज-ए-रवाँ पर नज़र न कर \nअंझुवाँ की मेरे आ के रवानी कूँ देख तूँ \nतुझ शौक़ का जो दाग़ 'वली' के जिगर में है \nबे-ताक़ती में उस की निशानी कूँ देख तूँ",
+                "urdu": "عاشق کے مکھ پہ نین کے پانی کو دیکھ توں \nاس آرسی میں راز نہانی کوں دیکھ توں \nسن بے قرار دل کی اول آہ شعلہ خیز \nتب اس حرف میں دل کے معانی کوں دیکھ توں \nخوبی سوں تجھ حضور و شمع دم زنی میں ہے \nاس بے حیا کی چرب زبانی کوں دیکھ توں \nدریا پہ جا کے موج رواں پر نظر نہ کر \nانجھواں کی میرے آ کے روانی کوں دیکھ توں \nتجھ شوق کا جو داغ ولیؔ کے جگر میں ہے \nبے طاقتی میں اس کی نشانی کوں دیکھ توں",
+                "english": "āshiq ke mukh pe nain ke paanī ko dekh tuuñ \nis ārasī meñ rāz-e-nihānī kuuñ dekh tuuñ \nsun be-qarār dil kī aval āh-e-shola-ḳhez \ntab is haraf meñ dil ke ma.ānī kuuñ dekh tuuñ \nḳhūbī suuñ tujh huzūr o shama dam-zanī meñ hai \nus be-hayā kī charb-zabānī kuuñ dekh tuuñ \ndariyā pe jā ke mauj-e-ravāñ par nazar na kar \nañjhuvāñ kī mere aa ke ravānī kuuñ dekh tuuñ \ntujh shauq kā jo daaġh 'valī' ke jigar meñ hai \nbe-tāqatī meñ us kī nishānī kuuñ dekh tuuñ"
+            }
+        },
+        {
+            "poem_id": 1228,
+            "poem_title": "Agar Gulshan Taraf Vo Nau Khat E Rangiin Adaa Nikle",
+            "poem": {
+                "hindi": "अगर गुलशन तरफ़ वो नौ-ख़त-ए-रंगीं-अदा निकले \nगुल ओ रैहाँ सूँ रंग-ओ-बू शिताबी पेशवा निकले \nखिले हर ग़ुंचा-ए-दिल ज्यूँ गुल-ए-शादाब शादी सूँ \nअगर टुक घर सूँ बाहर वो बहार-दिल-कुशा निकले \nग़नीम-ए-ग़म किया है फ़ौज-बंदी इश्क़-बाज़ां पर \nबजा है आज वो राजा अगर नौबत बजा निकले \nनिसार उस के क़दम ऊपर करूँ अंझुवाँ के गौहर सब \nअगर करने कूँ दिल-जूई वो सर्व-ए-ख़ुश-अदा निकले \nसनम आए करूँगा नाला-ए-जाँ-सोज़ कूँ ज़ाहिर \nमगर उस संग-दिल सूँ मेहरबानी की सदा निकले \nरहे मानिंद-ए-लाल-ए-बे-बहा शाहाँ के ताज ऊपर \nमोहब्बत में जो कुइ अस्बाब ज़ाहिर कूँ बहा निकले \nबख़ीली दर्स की हरगिज़ न कीजो ऐ परी-पैकर \n'वली' तेरी गली में जब कि मानिंद-ए-गदा निकले",
+                "urdu": "اگر گلشن طرف وو نو خط رنگیں ادا نکلے \nگل و ریحاں سوں رنگ و بو شتابی پیشوا نکلے \nکھلے ہر غنچۂ دل جیوں گل شاداب شادی سوں \nاگر ٹک گھر سوں باہر وو بہار دل کشا نکلے \nغنیم غم کیا ہے فوج بندی عشق بازاں پر \nبجا ہے آج وو راجہ اگر نوبت بجا نکلے \nنثار اس کے قدم اوپر کروں انجھواں کے گوہر سب \nاگر کرنے کوں دل جوئی وو سرو خوش ادا نکلے \nصنم آئے کروں گا نالۂ جاں سوز کوں ظاہر \nمگر اس سنگ دل سوں مہربانی کی صدا نکلے \nرہے مانند لعل بے بہا شاہاں کے تاج اوپر \nمحبت میں جو کوئی اسباب ظاہر کوں بہا نکلے \nبخیلی درس کی ہرگز نہ کیجو اے پری پیکر \nولیؔ تیری گلی میں جب کہ مانند گدا نکلے",
+                "english": "agar gulshan taraf vo nau-ḳhat-e-rañgīñ-adā nikle \ngul o raihāñ suuñ rañg-o-bū shitābī peshvā nikle \nkhile har ġhuncha-e-dil jyuuñ gul-e-shādāb shādī suuñ \nagar Tuk ghar suuñ bāhar vo bahār-dil-kushā nikle \nġhanīm-e-ġham kiyā hai fauj-bandī ishq-bāzāñ par \nbajā hai aaj vo raaja agar naubat bajā nikle \nnisār us ke qadam uupar karūñ añjhuvāñ ke gauhar sab \nagar karne kuuñ dil-jūī vo sarv-e-ḳhush-adā nikle \nsanam aa.e karūñgā nāla-e-jāñ-soz kuuñ zāhir \nmagar us sañg-dil suuñ mehrbānī kī sadā nikle \nrahe mānind-e-la.al-e-be-bahā shāhāñ ke taaj uupar \nmohabbat meñ jo kui asbāb zāhir kuuñ bahā nikle \nbaḳhīlī dars kī hargiz na kiijo ai parī-paikar \n'valī' terī galī meñ jab ki mānind-e-gadā nikle"
+            }
+        },
+        {
+            "poem_id": 1229,
+            "poem_title": "Bhadke Hai Dil Kii Aatish Tujh Neh Kii Havaa Suun",
+            "poem": {
+                "hindi": "भड़के है दिल की आतिश तुझ नेह की हवा सूँ \nशोला नमत जला दिल तुझ हुस्न-ए-शोला-ज़ा सूँ \nगुल के चराग़ गुल हो यक बार झड़ पड़ें सब \nमुझ आह की हिकायत बोलें अगर सबा सूँ \nनिकली है जस्त कर कर हर संग-दिल सूँ आतिश \nचक़माक़ जब पलक की झाड़ा है तूँ अदा सूँ \nसज्दा बदल रखे सर सर-ता-क़दम अरक़ हो \nतुझ बा-हया के पग पर आ कर हिना हया सूँ \nयाँ दर्द है परम का बेहूदा सर कहे मत \nये बात सुन 'वली' की जा कर कहो दवा सूँ",
+                "urdu": "بھڑکے ہے دل کی آتش تجھ نیہ کی ہوا سوں \nشعلہ نمط جلا دل تجھ حسن شعلہ زا سوں \nگل کے چراغ گل ہو یک بار جھڑ پڑیں سب \nمجھ آہ کی حکایت بولیں اگر صبا سوں \nنکلی ہے جست کر کر ہر سنگ دل سوں آتش \nچقماق جب پلک کی جھاڑا ہے توں ادا سوں \nسجدہ بدل رکھے سر سر تا قدم عرق ہو \nتجھ با حیا کے پگ پر آ کر حنا حیا سوں \nیاں درد ہے پرم کا بیہودہ سر کہے مت \nیہ بات سن ولیؔ کی جا کر کہو دوا سوں",
+                "english": "bhaḌke hai dil kī ātish tujh neh kī havā suuñ \nsho.ala namat jalā dil tujh husn-e-sho.ala-zā suuñ \ngul ke charāġh gul ho yak baar jhaḌ paḌeñ sab \nmujh aah kī hikāyat boleñ agar sabā suuñ \nniklī hai jast kar kar har sañg-dil suuñ ātish \nchaqmāq jab palak kī jhāḌā hai tuuñ adā suuñ \nsajda badal rakhe sar sar-tā-qadam araq ho \ntujh bā-hayā ke pag par aa kar hinā hayā suuñ \nyaañ dard hai param kā behūda sar kahe mat \nye baat sun 'valī' kī jā kar kaho davā suuñ"
+            }
+        },
+        {
+            "poem_id": 1230,
+            "poem_title": "Chhupaa Huun Main Sadaa E Baansulii Men",
+            "poem": {
+                "hindi": "छुपा हूँ मैं सदा-ए-बाँसुली में \nकि ता जाऊँ परी-रू की गली में \nन थी ताक़त मुझे आने की लेकिन \nब-ज़ोर-ए-आह पहुँचा तुझ गली में \nअयाँ है रंग की शोख़ी सूँ ऐ शोख़ \nबदन तेरा क़बा-ए-संदली में \nजो है तेरे दहन में रंग ओ ख़ूबी \nकहाँ ये रंग ये ख़ूबी कली में \nकिया जियूँ लफ़्ज़ में मअ'नी सिरीजन \nमक़ाम अपना दिल-ओ-जान-ए-'वली' में",
+                "urdu": "چھپا ہوں میں صدائے بانسلی میں \nکہ تا جاؤں پری رو کی گلی میں \nنہ تھی طاقت مجھے آنے کی لیکن \nبزور آہ پہنچا تجھ گلی میں \nعیاں ہے رنگ کی شوخی سوں اے شوخ \nبدن تیرا قبائے صندلی میں \nجو ہے تیرے دہن میں رنگ و خوبی \nکہاں یہ رنگ یہ خوبی کلی میں \nکیا جیوں لفظ میں معنی سریجن \nمقام اپنا دل و جان ولیؔ میں",
+                "english": "chhupā huuñ maiñ sadā-e-bāñsulī meñ \nki tā jā.ūñ parī-rū kī galī meñ \nna thī tāqat mujhe aane kī lekin \nba-zor-e-āh pahuñchā tujh galī meñ \nayaañ hai rañg kī shoḳhī suuñ ai shoḳh \nbadan terā qabā-e-sañdalī meñ \njo hai tere dahan meñ rañg o ḳhūbī \nkahāñ ye rañg ye ḳhūbī kalī meñ \nkiyā jiyūñ lafz meñ ma.anī sirījan \nmaqām apnā dil-o-jān-e-'valī' meñ"
+            }
+        },
+        {
+            "poem_id": 1231,
+            "poem_title": "Dekhnaa Har Subh Tujh Rukhsaar Kaa",
+            "poem": {
+                "hindi": "देखना हर सुब्ह तुझ रुख़्सार का \nहै मुताला मतला-ए-अनवार का \nबुलबुल ओ परवाना करना दिल के तईं \nकाम है तुझ चेहरा-ए-गुल-नार का \nसुब्ह तेरा दर्स पाया था सनम \nशौक़-ए-दिल मोहताज है तकरार का \nमाह के सीने उपर ऐ शम्अ-रू \nदाग़ है तुझ हुस्न की झलकार का \nदिल कूँ देता है हमारे पेच-ओ-ताब \nपेच तेरे तुर्रा-ए-तर्रार का \nजो सुन्या तेरे दहन सूँ यक बचन \nभेद पाया नुस्ख़ा-ए-असरार का \nचाहता है इस जहाँ में गर बहिश्त \nजा तमाशा देख उस रुख़्सार का \nआरसी के हाथ सूँ डरता है ख़त \nचोर कूँ है ख़ौफ़ चौकीदार का \nसर-कशी आतिश-मिज़ाजी है सबब \nनासेहों को गर्मी-ए-बाज़ार का \nऐ 'वली' क्यूँ सुन सके नासेह की बात \nजो दिवाना है परी-रुख़्सार का",
+                "urdu": "دیکھنا ہر صبح تجھ رخسار کا \nہے مطالعہ مطلع انوار کا \nبلبل و پروانہ کرنا دل کے تئیں \nکام ہے تجھ چہرۂ گل نار کا \nصبح تیرا درس پایا تھا صنم \nشوق دل محتاج ہے تکرار کا \nماہ کے سینے اپر اے شمع رو \nداغ ہے تجھ حسن کی جھلکار کا \nدل کوں دیتا ہے ہمارے پیچ و تاب \nپیچ تیرے طرۂ طرار کا \nجو سنیا تیرے دہن سوں یک بچن \nبھید پایا نسخۂ اسرار کا \nچاہتا ہے اس جہاں میں گر بہشت \nجا تماشا دیکھ اس رخسار کا \nآرسی کے ہاتھ سوں ڈرتا ہے خط \nچور کوں ہے خوف چوکیدار کا \nسرکشی آتش مزاجی ہے سبب \nناصحوں کو گرمئ بازار کا \nاے ولیؔ کیوں سن سکے ناصح کی بات \nجو دوانا ہے پری رخسار کا",
+                "english": "dekhnā har sub.h tujh ruḳhsār kā \nhai mutāla matla-e-anvār kā \nbulbul o parvāna karnā dil ke ta.iiñ \nkaam hai tujh chehra-e-gul-nār kā \nsub.h terā dars paayā thā sanam \nshauq-e-dil mohtāj hai takrār kā \nmaah ke siine upar ai sham.a-rū \ndaaġh hai tujh husn kī jhalkār kā \ndil kuuñ detā hai hamāre pech-o-tāb \npech tere turra-e-tarrār kā \njo sunyā tere dahan suuñ yak bachan \nbhed paayā nusḳha-e-asrār kā \nchāhtā hai is jahāñ meñ gar bahisht \njā tamāshā dekh us ruḳhsār kā \naarsī ke haath suuñ Dartā hai ḳhat \nchor kuuñ hai ḳhauf chaukīdār kā \nsar-kashī ātish-mizājī hai sabab \nnāsehoñ ko garmi-e-bāzār kā \nai 'valī' kyuuñ sun sake nāseh kī baat \njo divānā hai parī-ruḳhsār kā"
+            }
+        },
+        {
+            "poem_id": 1232,
+            "poem_title": "Dil Huaa Hai Miraa Kharaab E Sukhan",
+            "poem": {
+                "hindi": "दिल हुआ है मिरा ख़राब-ए-सुख़न \nदेख कर हुस्न-ए-बे-हिजाब-ए-सुख़न \nबज़्म-ए-मा'नी में सरख़ुशी है उसे \nजिस कूँ है नश्शा-ए-शराब-ए-सुख़न \nराह-ए-मज़मून-ए-ताज़ा बंद नहीं \nता-क़यामत खुला है बाब-ए-सुख़न \nजल्वा-पैरा हो शाहिद-ए-मा'नी \nजब ज़बाँ सूँ उठे नक़ाब-ए-सुख़न \nगौहर उस की नज़र में जा न करे \nजिन ने देखा है आब-ओ-ताब-ए-सुख़न \nहर्जा़-गोयाँ की बात क्यूँकि सुने \nजो सुना नग़्मा-ए-रबाब-ए-सुख़न \nहै तिरी बात ऐ नज़ाकत-ए-फ़हम \nलौह-ए-दीबाचा-ए-किताब-ए-सुख़न \nहै सुख़न जग मनीं अदीम-उल-मिसाल \nजुज़ सुख़न नीं दुजा जवाब-ए-सुख़न \nऐ 'वली' दर्द-ए-सर कभू न रहे \nजब मिले सन्दल-ओ-गुलाब-ए-सुख़न",
+                "urdu": "دل ہوا ہے مرا خراب‌ سخن \nدیکھ کر حسن بے حجاب سخن \nبزم معنی میں سر خوشی ہے اسے \nجس کوں ہے نشۂ شراب سخن \nراہ مضمون تازہ بند نہیں \nتا قیامت کھلا ہے باب سخن \nجلوہ پیرا ہو شاہد معنی \nجب زباں سوں اٹھے نقاب سخن \nگوہر اس کی نظر میں جا نہ کرے \nجن نے دیکھا ہے آب و تاب سخن \nہرجا‌ گویاں کی بات کیونکہ سنے \nجو سنا نغمۂ رباب سخن \nہے تری بات اے نزاکت فہم \nلوح دیباچۂ کتاب سخن \nہے سخن جگ منیں عدیم المثال \nجز سخن نیں دجا جواب سخن \nاے ولیؔ درد سر کبھو نہ رہے \nجب ملے صندل و گلاب سخن",
+                "english": "dil huā hai mirā ḳharāb-e-suḳhan \ndekh kar husn-e-behijāb-e-suḳhan \nbazm-e-ma.anī meñ sarḳhushī hai use \njis kuuñ hai nashsha-e-sharāb-e-suḳhan \nrāh-e-mazmūn-e-tāza band nahīñ \ntā-qayāmat khulā hai bāb-e-suḳhan \njalva-pairā ho shāhid-e-ma.anī \njab zabāñ suuñ uThe naqāb-e-suḳhan \ngauhar us kī nazar meñ jā na kare \njin ne dekhā hai āb-o-tāb-e-suḳhan \nharjā-goyāñ kī baat kyūñki sune \njo sunā naġhma-e-rabāb-e-suḳhan \nhai tirī baat ai nazākat-e-fahm \nlauh-e-dībācha-e-kitāb-e-suḳhan \nhai suḳhan jag manīñ adīm-ul-misāl \njuz suḳhan niiñ dujā javāb-e-suḳhan \nai 'valī' dard-e-sar kabhū na rahe \njab mile sandal-o-gulāb-e-suḳhan"
+            }
+        },
+        {
+            "poem_id": 1233,
+            "poem_title": "Dil Kuun Tujh Baaj Be Qaraarii Hai",
+            "poem": {
+                "hindi": "दिल कूँ तुझ बाज बे-क़रारी है \nचश्म का काम अश्क-बारी है \nशब-ए-फ़ुर्क़त में मोनिस ओ हमदम \nबे-क़रारों कूँ आह-ओ-ज़ारी है \nऐ अज़ीज़ाँ मुझे नहीं बर्दाश्त \nसंग-दिल का फ़िराक़ भारी है \nफ़ैज़ सूँ तुझ फ़िराक़ के साजन \nचश्म-ए-गिर्यां का काम जारी है \nफ़ौक़ियत ले गया हूँ बुलबुल सूँ \nगरचे मंसब में दो-हज़ारी है \nइश्क़-बाज़ों के हक़ में क़ातिल की \nहर निगह ख़ंजर ओ कटारी है \nआतिश-ए-हिज्र-ए-लाला-रू सूँ 'वली' \nदाग़ सीने में यादगारी है",
+                "urdu": "دل کوں تجھ باج بے قراری ہے \nچشم کا کام اشک باری ہے \nشب فرقت میں مونس و ہم دم \nبے قراروں کوں آہ و زاری ہے \nاے عزیزاں مجھے نہیں برداشت \nسنگ دل کا فراق بھاری ہے \nفیض سوں تجھ فراق کے ساجن \nچشم گریاں کا کام جاری ہے \nفوقیت لے گیا ہوں بلبل سوں \nگرچہ منصب میں دو ہزاری ہے \nعشق بازوں کے حق میں قاتل کی \nہر نگہ خنجر و کٹاری ہے \nآتش ہجر لالہ رو سوں ولیؔ \nداغ سینے میں یادگاری ہے",
+                "english": "dil kuuñ tujh baaj be-qarārī hai \nchashm kā kaam ashk-bārī hai \nshab-e-furqat meñ monis o hamdam \nbe-qarāroñ kuuñ āh-o-zārī hai \nai azīzāñ mujhe nahīñ bardāsht \nsañg-dil kā firāq bhārī hai \nfaiz suuñ tujh firāq ke sājan \nchashm-e-giryāñ kā kaam jaarī hai \nfauqiyat le gayā huuñ bulbul suuñ \ngarche mansab meñ do-hazārī hai \nishq-bāzoñ ke haq meñ qātil kī \nhar nigah ḳhanjar o kaTārī hai \nātish-e-hijr-e-lāla-rū suuñ 'valī' \ndaaġh siine meñ yādgārī hai"
+            }
+        },
+        {
+            "poem_id": 1234,
+            "poem_title": "Dil Talabgaar E Naaz E Mah Vash Hai",
+            "poem": {
+                "hindi": "दिल तलबगार-ए-नाज़-ए-मह-वश है \nलुत्फ़ उस का अगरचे दिलकश है \nमुझ सूँ क्यूँ कर मिलेगा हैराँ हूँ \nशोख़ है बेवफ़ा है सरकश है \nक्या तिरी ज़ुल्फ़ क्या तिरे अबरू \nहर तरफ़ सूँ मुझे कशाकश है \nतुझ बिन ऐ दाग़-बख़्श-ए-सीना ओ दिल \nचमन-ए-लाला दश्त-ए-आतश है \nऐ 'वली' तजरबे सूँ पाया हूँ \nशोला-ए-आह-ए-शौक़ बे-ग़श है",
+                "urdu": "دل طلب گار ناز مہوش ہے \nلطف اس کا اگرچہ دل کش ہے \nمجھ سوں کیوں کر ملے گا حیراں ہوں \nشوخ ہے بے وفا ہے سرکش ہے \nکیا تری زلف کیا ترے ابرو \nہر طرف سوں مجھے کشاکش ہے \nتجھ بن اے داغ بخش سینہ و دل \nچمن لالہ دشت آتش ہے \nاے ولیؔ تجربے سوں پایا ہوں \nشعلۂ آہ شوق بے غش ہے",
+                "english": "dil talabgār-e-nāz-e-mah-vash hai \nlutf us kā agarche dilkash hai \nmujh suuñ kyuuñ kar milegā hairāñ huuñ \nshoḳh hai bevafā hai sarkash hai \nkyā tirī zulf kyā tire abrū \nhar taraf suuñ mujhe kashākash hai \ntujh bin ai dāġh-baḳhsh-e-sīna o dil \nchaman-e-lāla dasht-e-ātash hai \nai 'valī' tajrabe suuñ paayā huuñ \nshola-e-āh-e-shauq be-ġhash hai"
+            }
+        },
+        {
+            "poem_id": 1235,
+            "poem_title": "Fidaa E Dilbar E Rangiin Adaa Huun",
+            "poem": {
+                "hindi": "फ़िदा-ए-दिलबर-ए-रंगीं-अदा हूँ \nशहीद-ए-शाहिद-ए-गुल-गूँ-क़बा हूँ \nहर इक मह-रू के मिलने का नहीं ज़ौक़ \nसुख़न के आश्ना का आश्ना हूँ \nकिया हूँ तर्क नर्गिस का तमाशा \nतलबगार-ए-निगाह-ए-बा-हया हूँ \nन कर शमशाद की तारीफ़ मुझ पास \nकि मैं उस सर्व-क़द का मुब्तला हूँ \nकिया मैं अर्ज़ उस ख़ुर्शीद-रू सूँ \nतू शाह-ए-हुस्न मैं तेरा गदा हूँ \nसदा रखता हूँ शौक़ उस के सुख़न का \nहमेशा तिश्ना-ए-आब-ए-बक़ा हूँ \nक़दम पर उस के रखता हूँ सदा सर \n'वली' हम-मशरब-ए-रंग-ए-हिना हूँ",
+                "urdu": "فدائے دلبر رنگیں ادا ہوں \nشہید شاہد گل گوں قبا ہوں \nہر اک مہ رو کے ملنے کا نہیں ذوق \nسخن کے آشنا کا آشنا ہوں \nکیا ہوں ترک نرگس کا تماشا \nطلب گار نگاہ با‌ حیا ہوں \nنہ کر شمشاد کی تعریف مجھ پاس \nکہ میں اس سرو قد کا مبتلا ہوں \nکیا میں عرض اس خورشید رو سوں \nتو شاہ حسن میں تیرا گدا ہوں \nسدا رکھتا ہوں شوق اس کے سخن کا \nہمیشہ تشنۂ آب بقا ہوں \nقدم پر اس کے رکھتا ہوں سدا سر \nولیؔ ہم مشرب رنگ حنا ہوں",
+                "english": "fidā-e-dilbar-e-rañgīñ-adā huuñ \nshahīd-e-shāhid-e-gul-gūñ-qabā huuñ \nhar ik mah-rū ke milne kā nahīñ zauq \nsuḳhan ke āshnā kā āshnā huuñ \nkiyā huuñ tark nargis kā tamāshā \ntalab-gār-e-nigāh-e-bā-hayā huuñ \nna kar shamshād kī tārīf mujh paas \nki maiñ us sarv-qad kā mubtalā huuñ \nkiyā maiñ arz us ḳhurshīd-rū suuñ \ntū shāh-e-husn maiñ terā gadā huuñ \nsadā rakhtā huuñ shauq us ke suḳhan kā \nhamesha tishna-e-āb-e-baqā huuñ \nqadam par us ke rakhtā huuñ sadā sar \n'valī' ham-mashrab-e-rañg-e-hinā huuñ"
+            }
+        },
+        {
+            "poem_id": 1236,
+            "poem_title": "Huaa Zaahir Khat E Ruu E Nigaar Aahista Aahista",
+            "poem": {
+                "hindi": "हुआ ज़ाहिर ख़त-ए-रू-ए-निगार आहिस्ता-आहिस्ता \nकि ज्यूँ गुलशन में आती है बहार आहिस्ता-आहिस्ता \nकिया हूँ रफ़्ता रफ़्ता राम उस की चश्म-ए-वहशी कूँ \nकि ज्यूँ आहू कूँ करते हैं शिकार आहिस्ता-आहिस्ता \nजो अपने तन कूँ मिस्ल-ए-जूएबार अव्वल किया पानी \nहुआ उस सर्व-क़द सूँ हम-कनार आहिस्ता-आहिस्ता \nबरंग-ए-क़तरा-ए-सीमाब मेरे दिल की जुम्बिश सूँ \nहुआ है दिल सनम का बे-क़रार आहिस्ता-आहिस्ता \nउसे कहना बजा है इश्क़ के गुलज़ार का बुलबुल \nजो गुल-रूयाँ में पाया ए'तिबार आहिस्ता-आहिस्ता \nमिरा दिल अश्क हो पहुँचा है कूचे में सिरीजन के \nगया काबे में ये कश्ती-सवार आहिस्ता-आहिस्ता \n'वली' मत हासिदाँ की बात सूँ दिल कूँ मुकद्दर कर \nकि आख़िर दिल सूँ जावेगा ग़ुबार आहिस्ता-आहिस्ता",
+                "urdu": "ہوا ظاہر خط روئے نگار آہستہ آہستہ \nکہ جیوں گلشن میں آتی ہے بہار آہستہ آہستہ \nکیا ہوں رفتہ رفتہ رام اس کی چشم وحشی کوں \nکہ جیوں آہو کوں کرتے ہیں شکار آہستہ آہستہ \nجو اپنے تن کوں مثل جوئبار اول کیا پانی \nہوا اس سرو قد سوں ہم کنار آہستہ آہستہ \nبرنگ قطرۂ سیماب میرے دل کی جنبش سوں \nہوا ہے دل صنم کا بے قرار آہستہ آہستہ \nاسے کہنا بجا ہے عشق کے گل زار کا بلبل \nجو گل رویاں میں پایا اعتبار آہستہ آہستہ \nمرا دل اشک ہو پہنچا ہے کوچے میں سریجن کے \nگیا کعبے میں یہ کشتی سوار آہستہ آہستہ \nولیؔ مت حاسداں کی بات سوں دل کوں مکدر کر \nکہ آخر دل سوں جاوے گا غبار آہستہ آہستہ",
+                "english": "huā zāhir ḳhat-e-rū-e-nigār āhista-āhista \nki jyuuñ gulshan meñ aatī hai bahār āhista-āhista \nkiyā huuñ rafta rafta raam us kī chashm-e-vehsī kuuñ \nki jyuuñ aahū kuuñ karte haiñ shikār āhista-āhista \njo apne tan kuuñ misl-e-jūebār avval kiyā paanī \nhuā us sarv-qad suuñ ham-kanār āhista-āhista \nbarañg-e-qatra-e-sīmāb mere dil kī jumbish suuñ \nhuā hai dil sanam kā be-qarār āhista-āhista \nuse kahnā bajā hai ishq ke gulzār kā bulbul \njo gul-rūyāñ meñ paayā e'tibār āhista-āhista \nmirā dil ashk ho pahuñchā hai kūche meñ sirījan ke \ngayā ka.abe meñ ye kashtī-savār āhista-āhista \n'valī' mat hāsidāñ kī baat suuñ dil kuuñ mukaddar kar \nki āḳhir dil suuñ jāvegā ġhubār āhista-āhista"
+            }
+        },
+        {
+            "poem_id": 1237,
+            "poem_title": "Hue Hain Raam Piitam Ke Nayan Aahista Aahista",
+            "poem": {
+                "hindi": "हुए हैं राम पीतम के नयन आहिस्ता-आहिस्ता \nकि ज्यूँ फाँदे में आते हैं हिरन आहिस्ता-आहिस्ता \nमिरा दिल मिस्ल परवाने के था मुश्ताक़ जलने का \nलगी उस शम्अ सूँ आख़िर लगन आहिस्ता-आहिस्ता \nगिरेबाँ सब्र का मत चाक कर ऐ ख़ातिर-ए-मिस्कीं \nसुनेगा बात वो शीरीं-बचन आहिस्ता-आहिस्ता \nगुल ओ बुलबुल का गुलशन में ख़लल होवे तो बरजा है \nचमन में जब चले वो गुल-बदन आहिस्ता-आहिस्ता \n'वली' सीने में मेरे पंजा-ए-इश्क़-ए-सितमगर ने \nकिया है चाक दिल का पैरहन आहिस्ता-आहिस्ता",
+                "urdu": "ہوئے ہیں رام پیتم کے نین آہستہ آہستہ \nکہ جیوں پھاندے میں آتے ہیں ہرن آہستہ آہستہ \nمرا دل مثل پروانے کے تھا مشتاق جلنے کا \nلگی اس شمع سوں آخر لگن آہستہ آہستہ \nگریباں صبر کا مت چاک کر اے خاطر مسکیں \nسنے گا بات وو شیریں بچن آہستہ آہستہ \nگل و بلبل کا گلشن میں خلل ہووے تو برجا ہے \nچمن میں جب چلے وو گل بدن آہستہ آہستہ \nولیؔ سینے میں میرے پنجۂ عشق ستم گر نے \nکیا ہے چاک دل کا پیرہن آہستہ آہستہ",
+                "english": "hue haiñ raam pītam ke nayan āhista-āhista \nki jyuuñ phāñde meñ aate haiñ hiran āhista-āhista \nmirā dil misl parvāne ke thā mushtāq jalne kā \nlagī us sham.a suuñ āḳhir lagan āhista-āhista \ngirebāñ sabr kā mat chaak kar ai ḳhātir-e-miskīñ \nsunegā baat vo shīrīñ-bachan āhista-āhista \ngul o bulbul kā gulshan meñ ḳhalal hove to barjā hai \nchaman meñ jab chale vo gul-badan āhista-āhista \n'valī' siine meñ mere panja-e-ishq-e-sitamgar ne \nkiyā hai chaak dil kā pairahan āhista-āhista"
+            }
+        },
+        {
+            "poem_id": 1238,
+            "poem_title": "Ishq Betaab E Jaan Gudaazii Hai",
+            "poem": {
+                "hindi": "इश्क़ बेताब-ए-जाँ-गुदाज़ी है \nहुस्न मुश्ताक़-ए-दिल-नवाज़ी है \nअश्क ख़ूनीं सूँ जो किया है वज़ू \nमज़हब-ए-इश्क़ में नमाज़ी है \nजो हुआ राज़-ए-इश्क़ सूँ आगाह \nवो ज़माने का फ़ख़्र-ए-राज़ी है \nपाक-बाज़ाँ सूँ यूँ हुआ मफ़्हूम \nइश्क़ मज़मून-ए-पाक-बाज़ी है \nजा के पहुँची है हद्द-ए-ज़ुल्मत कूँ \nबस-कि तुझ ज़ुल्फ़ में दराज़ी है \nतजरबे सूँ हुआ मुझे ज़ाहिर \nनाज़ मफ़्हूम बे-नियाज़ी है \nऐ 'वली' ऐश-ए-ज़ाहिरी का सबब \nजल्वा-ए-शाहिद-ए-मजाज़ी है",
+                "urdu": "عشق بیتاب جاں گدازی ہے \nحسن مشتاق دل نوازی ہے \nاشک خونیں سوں جو کیا ہے وضو \nمذہب عشق میں نمازی ہے \nجو ہوا راز عشق سوں آگاہ \nوو زمانے کا فخر رازی ہے \nپاک بازاں سوں یوں ہوا مفہوم \nعشق مضمون پاک بازی ہے \nجا کے پہنچی ہے حد ظلمت کوں \nبسکہ تجھ زلف میں درازی ہے \nتجربے سوں ہوا مجھے ظاہر \nناز مفہوم بے نیازی ہے \nاے ولیؔ عیش ظاہری کا سبب \nجلوۂ شاہد مجازی ہے",
+                "english": "ishq betāb-e-jāñ-gudāzī hai \nhusn mushtāq-e-dil-navāzī hai \nashk ḳhūnīñ suuñ jo kiyā hai vazū \nmaz.hab-e-ishq meñ namāzī hai \njo huā rāz-e-ishq suuñ āgāh \nvo zamāne kā faḳhr-e-rāzī hai \npāk-bāzāñ suuñ yuuñ huā mafhūm \nishq mazmūn-e-pāk-bāzī hai \njā ke pahuñchī hai hadd-e-zulmat kuuñ \nbas-ki tujh zulf meñ darāzī hai \ntajrabe suuñ huā mujhe zāhir \nnaaz mafhūm be-niyāzī hai \nai 'valī' aish-e-zāhirī kā sabab \njalva-e-shāhid-e-majāzī hai"
+            }
+        },
+        {
+            "poem_id": 1239,
+            "poem_title": "Ishq Men Sabr O Razaa Darkaar Hai",
+            "poem": {
+                "hindi": "इश्क़ में सब्र-ओ-रज़ा दरकार है \nफ़िक्र-ए-असबाब-ए-वफ़ा दरकार है \nचाक करने जामा-ए-सब्र-ओ-क़रार \nदिलबर-ए-रंगीं क़बा दरकार है \nहर सनम तस्ख़ीर-ए-दिल क्यूँकर सके \nदिलरुबाई कूँ अदा दरकार है \nज़ुल्फ़ कूँ वा कर कि शाह-ए-इश्क़ कूँ \nसाया-ए-बाल-ए-हुमा दरकार है \nरख क़दम मुझ दीदा-ए-ख़ूँ-बार पर \nगर तुझे रंग-ए-हिना दरकार है \nदेख उस की चश्म-ए-शहला कूँ अगर \nनर्गिस-ए-बाग़-ए-हया दरकार है \nअज़्म उस के वस्ल का है ऐ 'वली' \nलेकिन इमदाद-ए-ख़ुदा दरकार है",
+                "urdu": "عشق میں صبر و رضا درکار ہے \nفکر اسباب وفا درکار ہے \nچاک کرنے جامۂ صبر و قرار \nدلبر رنگیں قبا درکار ہے \nہر صنم تسخیر دل کیونکر سکے \nدل ربائی کوں ادا درکار ہے \nزلف کوں وا کر کہ شاہ عشق کوں \nسایۂ بال ہما درکار ہے \nرکھ قدم مجھ دیدۂ خوں بار پر \nگر تجھے رنگ حنا درکار ہے \nدیکھ اس کی چشم شہلا کوں اگر \nنرگس باغ حیا درکار ہے \nعزم اس کے وصل کا ہے اے ولیؔ \nلیکن امداد خدا درکار ہے",
+                "english": "ishq meñ sabr-o-razā darkār hai \nfikr-e-asbāb-e-vafā darkār hai \nchaak karne jāma-e-sabr-o-qarār \ndilbar-e-rañgīñ qabā darkār hai \nhar sanam tasḳhīr-e-dil kyūñkar sake \ndilrubā.ī kuuñ adā darkār hai \nzulf kuuñ vā kar ki shāh-e-ishq kuuñ \nsāya-e-bāl-e-humā darkār hai \nrakh qadam mujh dīda-e-ḳhūñ-bār par \ngar tujhe rañg-e-hinā darkār hai \ndekh us kī chashm-e-shahlā kuuñ agar \nnargis-e-bāġh-e-hayā darkār hai \nazm us ke vasl kā hai ai 'valī' \nlekin imdād-e-ḳhudā darkār hai"
+            }
+        },
+        {
+            "poem_id": 1240,
+            "poem_title": "Jab Sanam Kuun Khayaal E Baag Huaa",
+            "poem": {
+                "hindi": "जब सनम कूँ ख़याल-ए-बाग़ हुआ \nतालिब-ए-नश्शा-ए-फ़राग़ हुआ \nफ़ौज-ए-उश्शाक़ देख हर जानिब \nनाज़नीं साहिब-ए-दिमाग़ हुआ \nरश्क सूँ तुझ लबाँ की सुर्ख़ी पर \nजिगर-ए-लाला दाग़-दाग़ हुआ \nदिल-ए-उश्शाक़ क्यूँ न हो रौशन \nजब ख़याल-ए-सनम चराग़ हुआ \nऐ 'वली' गुल-बदन कूँ बाग़ में देख \nदिल-ए-सद-चाक बाग़-बाग़ हुआ",
+                "urdu": "جب صنم کوں خیال باغ ہوا \nطالب نشۂ فراغ ہوا \nفوج عشاق دیکھ ہر جانب \nنازنیں صاحب دماغ ہوا \nرشک سوں تجھ لباں کی سرخی پر \nجگر لالہ داغ داغ ہوا \nدل عشاق کیوں نہ ہو روشن \nجب خیال صنم چراغ ہوا \nاے ولیؔ گل بدن کوں باغ میں دیکھ \nدل صد چاک باغ باغ ہوا",
+                "english": "jab sanam kuuñ ḳhayāl-e-bāġh huā \ntālib-e-nashsha-e-farāġh huā \nfauj-e-ushshāq dekh har jānib \nnāznīñ sāhib-e-dimāġh huā \nrashk suuñ tujh labāñ kī surḳhī par \njigar-e-lāla dāġh-dāġh huā \ndil-e-ushshāq kyuuñ na ho raushan \njab ḳhayāl-e-sanam charāġh huā \nai 'valī' gul-badan kuuñ baaġh meñ dekh \ndil-e-sad-chāk bāġh-bāġh huā"
+            }
+        },
+        {
+            "poem_id": 1241,
+            "poem_title": "Jab Tujh Araq Ke Vasf Men Jaarii Qalam Huaa",
+            "poem": {
+                "hindi": "जब तुझ अरक़ के वस्फ़ में जारी क़लम हुआ \nआलम में उस का नाँव जवाहर-रक़म हुआ \nनुक़्ते पे तेरे ख़ाल के बाँधा है जिन ने दिल \nवो दाएरे में इश्क़ के साबित-क़दम हुआ \nतुझ फ़ितरत-ए-बुलंद की ख़ूबी कूँ लिख क़लम \nमशहूर जग के बीच अतारद-रक़म हुआ \nताक़त नहीं कि हश्र में होवे वो दाद-ख़्वाह \nजिस बे-गुनह पे तेरी निगह सूँ सितम हुआ \nबे-मिन्नत-ए-शराब हूँ सरशार-ए-इम्बिसात \nतुझ नैन का ख़याल मुझे जाम-ए-जम हुआ \nजिन ने बयाँ लिखा है मिरे रंग-ए-ज़र्द का \nउस कूँ ख़िताब ग़ैब सूँ ज़र्रीं-रक़म हुआ \nशोहरत हुई है जब से तिरे शेर की 'वली' \nमुश्ताक़ तुझ सुख़न का अरब ता अजम हुआ",
+                "urdu": "جب تجھ عرق کے وصف میں جاری قلم ہوا \nعالم میں اس کا ناؤں جواہر رقم ہوا \nنقطے پہ تیرے خال کے باندھا ہے جن نے دل \nوو دائرہ میں عشق کے ثابت قدم ہوا \nتجھ فطرت بلند کی خوبی کوں لکھ قلم \nمشہور جگ کے بیچ عطارد رقم ہوا \nطاقت نہیں کہ حشر میں ہووے وو دادخواہ \nجس بے گنہ پہ تیری نگہ سوں ستم ہوا \nبے منت شراب ہوں سر شار انبساط \nتجھ نین کا خیال مجھے جام جم ہوا \nجن نے بیاں لکھا ہے مرے رنگ زرد کا \nاس کوں خطاب غیب سوں زریں رقم ہوا \nشہرت ہوئی ہے جب سے ترے شعر کی ولیؔ \nمشتاق تجھ سخن کا عرب تا عجم ہوا",
+                "english": "jab tujh araq ke vasf meñ jaarī qalam huā \naalam meñ us kā naañv javāhar-raqam huā \nnuqte pe tere ḳhaal ke bāñdhā hai jin ne dil \nvo dā.ere meñ ishq ke sābit-qadam huā \ntujh fitrat-e-buland kī ḳhūbī kuuñ likh qalam \nmash.hūr jag ke biich atārad-e-raqam huā \ntāqat nahīñ ki hashr meñ hove vo dād-ḳhvāh \njis be-gunah pe terī nigah suuñ sitam huā \nbe-minnat-e-sharāb huuñ sarshār-e-imbisāt \ntujh nain kā ḳhayāl mujhe jām-e-jam huā \njin ne bayāñ likhā hai mire rañg-e-zard kā \nus kuuñ ḳhitāb ġhaib suuñ zarrīñ-raqam huā \nshohrat huī hai jab se tire sher kī 'valī' \nmushtāq tujh suḳhan kā arab tā ajam huā"
+            }
+        },
+        {
+            "poem_id": 1242,
+            "poem_title": "Jis Dilrubaa Suun Dil Kuun Mire Ittihaad Hai",
+            "poem": {
+                "hindi": "जिस दिलरुबा सूँ दिल कूँ मिरे इत्तिहाद है \nदीदार उस का मेरी अँखाँ की मुराद है \nरखता है बर में दिलबर-ए-रंगीं ख़याल कूँ \nमानिंद आरसी के जो साफ़ ए'तिक़ाद है \nशायद कि दाम-ए-इश्क़ में ताज़ा हुआ है बंद \nवादे पे गुल-रुख़ाँ के जिसे ए'तिमाद है \nबाक़ी रहेगा जौर-ओ-सितम रोज़-ए-हश्र लग \nतुझ ज़ुल्फ़ की जफ़ा में निपट इम्तिदाद है \nमक़्सूद-ए-दिल है उस का ख़याल ऐ 'वली' मुझे \nज्यूँ मुझ ज़बाँ पे नाम-ए-मोहम्मद मुराद है",
+                "urdu": "جس دل ربا سوں دل کوں مرے اتحاد ہے \nدیدار اس کا میری انکھاں کی مراد ہے \nرکھتا ہے بر میں دلبر رنگیں خیال کوں \nمانند آرسی کے جو صاف اعتقاد ہے \nشاید کہ دام عشق میں تازہ ہوا ہے بند \nوعدے پہ گل رخاں کے جسے اعتماد ہے \nباقی رہے گا جور و ستم روز حشر لگ \nتجھ زلف کی جفا میں نپٹ امتداد ہے \nمقصود دل ہے اس کا خیال اے ولیؔ مجھے \nجیوں مجھ زباں پہ نام محمد مراد ہے",
+                "english": "jis dilrubā suuñ dil kuuñ mire ittihād hai \ndīdār us kā merī añkhāñ kī murād hai \nrakhtā hai bar meñ dilbar-e-rañgīñ ḳhayāl kuuñ \nmānind ārasī ke jo saaf e'tiqād hai \nshāyad ki dām-e-ishq meñ taaza huā hai band \nva.ade pe gul-ruḳhāñ ke jise e'timād hai \nbaaqī rahegā jaur-o-sitam roz-e-hashr lag \ntujh zulf kī jafā meñ nipaT imtidād hai \nmaqsūd-e-dil hai us kā ḳhayāl ai 'valī' mujhe \njyuuñ mujh zabāñ pe nām-e-mohamād murād hai"
+            }
+        },
+        {
+            "poem_id": 1243,
+            "poem_title": "Jise Ishq Kaa Tiir Kaarii Lage",
+            "poem": {
+                "hindi": "जिसे इश्क़ का तीर कारी लगे \nउसे ज़िंदगी क्यूँ न भारी लगे \nन छोड़े मोहब्बत दम-ए-मर्ग तक \nजिसे यार-ए-जानी सूँ यारी लगे \nन होवे उसे जग में हरगिज़ क़रार \nजिसे इश्क़ की बे-क़रारी लगे \nहर इक वक़्त मुझ आशिक़-ए-पाक कूँ \nप्यारे तिरी बात प्यारी लगे \n'वली' कूँ कहे तू अगर यक बचन \nरक़ीबाँ के दिल में कटारी लगे",
+                "urdu": "جسے عشق کا تیر کاری لگے \nاسے زندگی کیوں نہ بھاری لگے \nنہ چھوڑے محبت دم مرگ تک \nجسے یار جانی سوں یاری لگے \nنہ ہووے اسے جگ میں ہرگز قرار \nجسے عشق کی بے قراری لگے \nہر اک وقت مجھ عاشق پاک کوں \nپیارے تری بات پیاری لگے \nولیؔ کوں کہے تو اگر یک بچن \nرقیباں کے دل میں کٹاری لگے",
+                "english": "jise ishq kā tiir kaarī lage \nuse zindagī kyuuñ na bhārī lage \nna chhoḌe mohabbat dam-e-marg tak \njise yār-e-jānī suuñ yaarī lage \nna hove use jag meñ hargiz qarār \njise ishq kī be-qarārī lage \nhar ik vaqt mujh āshiq-e-pāk kuuñ \npyāre tirī baat pyārī lage \n'valī' kuuñ kahe tū agar yak bachan \nraqībāñ ke dil meñ kaTārī lage"
+            }
+        },
+        {
+            "poem_id": 1244,
+            "poem_title": "Kamar Us Dilrubaa Kii Dilrubaa Hai",
+            "poem": {
+                "hindi": "कमर उस दिलरुबा की दिलरुबा है \nनिगह उस ख़ुश-अदा की ख़ुश-अदा है \nसजन के हुस्न कूँ टुक फ़िक्र सूँ देख \nकि ये आईना-ए-मअ'नी-नुमा है \nये ख़त है जौहर-ए-आईना-राज़ \nइसे मुश्क-ए-ख़ुतन कहना बजा है \nहुआ मालूम तुझ ज़ुल्फ़ाँ सूँ ऐ शोख़ \nकि शाह-ए-हुस्न पर ज़िल्ल-ए-हुमा है \nन होवे कोहकन क्यूँ आ के आशिक़ \nजो वो शीरीं-अदा गुलगूँ-क़बा है \nन पूछो आह-ओ-ज़ारी की हक़ीक़त \nअज़ीज़ाँ आशिक़ी का मुक़तज़ा है \n'वली' कूँ मत मलामत कर ऐ वाइज़ \nमलामत आशिक़ों पर कब रवा है",
+                "urdu": "کمر اس دل ربا کی دل ربا ہے \nنگہ اس خوش ادا کی خوش ادا ہے \nسجن کے حسن کوں ٹک فکر سوں دیکھ \nکہ یہ آئینۂ معنی نما ہے \nیہ خط ہے جوہر آئینہ راز \nاسے مشک ختن کہنا بجا ہے \nہوا معلوم تجھ زلفاں سوں اے شوخ \nکہ شاہ حسن پر ظل ہما ہے \nنہ ہووے کوہ کن کیوں آ کے عاشق \nجو وو شیریں ادا گل گوں قبا ہے \nنہ پوچھو آہ و زاری کی حقیقت \nعزیزاں عاشقی کا مقتضا ہے \nولیؔ کوں مت ملامت کر اے واعظ \nملامت عاشقوں پر کب روا ہے",
+                "english": "kamar us dilrubā kī dilrubā hai \nnigah us ḳhush-adā kī ḳhush-adā hai \nsajan ke husn kuuñ Tuk fikr suuñ dekh \nki ye ā.īna-e-ma.anī-numā hai \nye ḳhat hai jauhar-e-ā.īna-rāz \nise mushk-e-ḳhutan kahnā bajā hai \nhuā ma.alūm tujh zulfāñ suuñ ai shoḳh \nki shāh-e-husn par zill-e-humā hai \nna hove kohkan kyuuñ aa ke āshiq \njo vo shīrīñ-adā gulgūñ-qabā hai \nna pūchho āh-o-zārī kī haqīqat \nazīzāñ āshiqī kā muqtazā hai \n'valī' kuuñ mat malāmat kar ai vaa.iz \nmalāmat āshiqoñ par kab ravā hai"
+            }
+        },
+        {
+            "poem_id": 1245,
+            "poem_title": "Khuub Ruu Khuub Kaam Karte Hain",
+            "poem": {
+                "hindi": "ख़ूब-रू ख़ूब काम करते हैं \nयक निगह में ग़ुलाम करते हैं \nदेख ख़ूबाँ कूँ वक़्त मिलने के \nकिस अदा सूँ सलाम करते हैं \nक्या वफ़ादार हैं कि मिलने में \nदिल सूँ सब राम-राम करते हैं \nकम-निगाही सों देखते हैं वले \nकाम अपना तमाम करते हैं \nखोलते हैं जब अपनी ज़ुल्फ़ाँ कूँ \nसुब्ह-ए-आशिक़ कूँ शाम करते हैं \nसाहिब-ए-लफ़्ज़ उस कूँ कह सकिए \nजिस सूँ ख़ूबाँ कलाम करते हैं \nदिल लजाते हैं ऐ 'वली' मेरा \nसर्व-क़द जब ख़िराम करते हैं",
+                "urdu": "خوب رو خوب کام کرتے ہیں \nیک نگہ میں غلام کرتے ہیں \nدیکھ خوباں کوں وقت ملنے کے \nکس ادا سوں سلام کرتے ہیں \nکیا وفادار ہیں کہ ملنے میں \nدل سوں سب رام رام کرتے ہیں \nکم نگاہی سوں دیکھتے ہیں ولے \nکام اپنا تمام کرتے ہیں \nکھولتے ہیں جب اپنی زلفاں کوں \nصبح عاشق کوں شام کرتے ہیں \nصاحب لفظ اس کوں کہہ سکیے \nجس سوں خوباں کلام کرتے ہیں \nدل لجاتے ہیں اے ولیؔ میرا \nسرو قد جب خرام کرتے ہیں",
+                "english": "ḳhūb-rū ḳhuub kaam karte haiñ \nyak nigah meñ ġhulām karte haiñ \ndekh ḳhūbāñ kuuñ vaqt milne ke \nkis adā suuñ salām karte haiñ \nkyā vafādār haiñ ki milne meñ \ndil suuñ sab rām-rām karte haiñ \nkam-nigāhī soñ dekhte haiñ vale \nkaam apnā tamām karte haiñ \nkholte haiñ jab apnī zulfāñ kuuñ \nsub.h-e-āshiq kuuñ shaam karte haiñ \nsāhib-e-lafz us kuuñ kah sakiye \njis suuñ ḳhūbāñ kalām karte haiñ \ndil lajāte haiñ ai 'valī' merā \nsarv-qad jab ḳhirām karte haiñ"
+            }
+        },
+        {
+            "poem_id": 1246,
+            "poem_title": "Kiyaa Mujh Ishq Ne Zaalim Kuun Aab Aahista Aahista",
+            "poem": {
+                "hindi": "किया मुझ इश्क़ ने ज़ालिम कूँ आब आहिस्ता आहिस्ता \nकि आतिश गुल कूँ करती है गुलाब आहिस्ता आहिस्ता \nवफ़ादारी ने दिलबर की बुझाया आतिश-ए-ग़म कूँ \nकि गर्मी दफ़ा करता है गुलाब आहिस्ता आहिस्ता \nअजब कुछ लुत्फ़ रखता है शब-ए-ख़ल्वत में गुल-रू सूँ \nख़िताब आहिस्ता आहिस्ता जवाब आहिस्ता आहिस्ता \nमिरे दिल कूँ किया बे-ख़ुद तिरी अँखियाँ ने आख़िर कूँ \nकि ज्यूँ बेहोश करती है शराब आहिस्ता आहिस्ता \nहुआ तुझ इश्क़ सूँ ऐ आतिशीं-रू दिल मिरा पानी \nकि ज्यूँ गलता है आतिश सूँ गुलाब आहिस्ता आहिस्ता \nअदा ओ नाज़ सूँ आता है वो रौशन-जबीं घर सूँ \nकि ज्यूँ मशरिक़ सूँ निकले आफ़्ताब आहिस्ता आहिस्ता \n'वली' मुझ दिल में आता है ख़याल-ए-यार-ए-बे-परवा \nकि ज्यूँ अँखियाँ मनीं आता है ख़्वाब आहिस्ता आहिस्ता",
+                "urdu": "کیا مجھ عشق نے ظالم کوں آب آہستہ آہستہ \nکہ آتش گل کوں کرتی ہے گلاب آہستہ آہستہ \nوفاداری نے دل بر کی بجھایا آتش غم کوں \nکہ گرمی دفع کرتا ہے گلاب آہستہ آہستہ \nعجب کچھ لطف رکھتا ہے شب خلوت میں گل رو سوں \nخطاب آہستہ آہستہ جواب آہستہ آہستہ \nمرے دل کوں کیا بے خود تری انکھیاں نے آخر کوں \nکہ جیوں بے ہوش کرتی ہے شراب آہستہ آہستہ \nہوا تجھ عشق سوں اے آتشیں رو دل مرا پانی \nکہ جیوں گلتا ہے آتش سوں گلاب آہستہ آہستہ \nادا و ناز سوں آتا ہے وو روشن جبیں گھر سوں \nکہ جیوں مشرق سوں نکلے آفتاب آہستہ آہستہ \nولیؔ مجھ دل میں آتا ہے خیال یار بے پروا \nکہ جیوں انکھیاں منیں آتا ہے خواب آہستہ آہستہ",
+                "english": "kiyā mujh ishq ne zālim kuuñ aab āhista āhista \nki ātish gul kuuñ kartī hai gulāb āhista āhista \nvafādārī ne dilbar kī bujhāyā ātish-e-ġham kuuñ \nki garmī dafa.a kartā hai gulāb āhista āhista \najab kuchh lutf rakhtā hai shab-e-ḳhalvat meñ gul-rū suuñ \nḳhitāb āhista āhista javāb āhista āhista \nmire dil kuuñ kiyā be-ḳhud tirī añkhiyāñ ne āḳhir kuuñ \nki jyuuñ behosh kartī hai sharāb āhista āhista \nhuā tujh ishq suuñ ai ātishīñ-rū dil mirā paanī \nki jyuuñ galtā hai ātish suuñ gulāb āhista āhista \nadā o naaz suuñ aatā hai vo raushan-jabīñ ghar suuñ \nki jyuuñ mashriq suuñ nikle āftāb āhista āhista \n'valī' mujh dil meñ aatā hai ḳhayāl-e-yār-e-be-parvā \nki jyuuñ añkhiyāñ manīñ aatā hai ḳhvāb āhista āhista"
+            }
+        },
+        {
+            "poem_id": 1247,
+            "poem_title": "Kuucha E Yaar Ain Kaasii Hai",
+            "poem": {
+                "hindi": "कूचा-ए-यार ऐन कासी है \nजोगी-ए-दिल वहाँ का बासी है \nपी के बैराग की उदासी सूँ \nदिल पे मेरे सदा उदासी है \nऐ सनम तुझ जबीं उपर ये ख़ाल \nहिंदवी हर-द्वार बासी है \nज़ुल्फ़ तेरी है मौज जमुना की \nतिल नज़िक उस के जियूँ सनासी है \nघर तिरा है ये रश्क-ए-देवल-ए-चीं \nउस में मुद्दत सूँ दिल उपासी है \nये सियह-ज़ुल्फ़ तुझ ज़नख़दाँ पर \nनागनी ज्यूँ कुँवे पे प्यासी है \nतास-ए-ख़ुर्शीद ग़र्क़ है जब सूँ \nबर में तेरे लिबास-ए-तासी है \nजिस की गुफ़्तार में नहीं है मज़ा \nसुख़न उस का तआ'म बासी है \nऐ 'वली' जो लिबास तन पे रखा \nआशिक़ाँ के नज़िक लिबासी है",
+                "urdu": "کوچۂ یار عین کاسی ہے \nجوگئی دل وہاں کا باسی ہے \nپی کے بیراگ کی اداسی سوں \nدل پہ میرے سدا اداسی ہے \nاے صنم تجھ جبیں اپر یہ خال \nہندوی ہر دوار باسی ہے \nزلف تیری ہے موج جمنا کی \nتل نزک اس کے جیوں سناسی ہے \nگھر ترا ہے یہ رشک دیول چیں \nاس میں مدت سوں دل اپاسی ہے \nیہ سیہ زلف تجھ زنخداں پر \nناگنی جیوں کنوے پہ پیاسی ہے \nطاس خورشید غرق ہے جب سوں \nبر میں تیرے لباس تاسی ہے \nجس کی گفتار میں نہیں ہے مزا \nسخن اس کا طعام باسی ہے \nاے ولیؔ جو لباس تن پہ رکھا \nعاشقاں کے نزک لباسی ہے",
+                "english": "kūcha-e-yār ain kaasī hai \njogī-e-dil vahāñ kā baasī hai \npī ke bairāg kī udāsī suuñ \ndil pe mere sadā udāsī hai \nai sanam tujh jabīñ upar ye ḳhaal \nhindavī har-dvār baasī hai \nzulf terī hai mauj jamunā kī \ntil nazik us ke jiyūñ sanāsī hai \nghar tirā hai ye rashk-e-deval-e-chīñ \nus meñ muddat suuñ dil upāsī hai \nye siyah-zulf tujh zanaḳhdāñ par \nnāganī jyuuñ kūñve pe pyāsī hai \ntās-e-ḳhurshīd ġharq hai jab suuñ \nbar meñ tere libās-e-tāsī hai \njis kī guftār meñ nahīñ hai mazā \nsuḳhan us kā ta.aam baasī hai \nai 'valī' jo libās tan pe rakhā \nāshiqāñ ke nazik libāsī hai"
+            }
+        },
+        {
+            "poem_id": 1248,
+            "poem_title": "Main Aashiqii Men Tab Suun Afsaana Ho Rahaa Huun",
+            "poem": {
+                "hindi": "मैं आशिक़ी में तब सूँ अफ़्साना हो रहा हूँ \nतेरी निगह का जब सूँ दीवाना हो रहा हूँ \nऐ आश्ना करम सूँ यक बार आ दरस दे \nतुझ बाज सब जहाँ सूँ बेगाना हो रहा हूँ \nबाताँ लगन की मत पूछ ऐ शम-ए-बज़्म-ए-ख़ूबी \nमुद्दत से तुझ झलक का परवाना हो रहा हूँ \nशायद वो गंज-ए-ख़ूबी आवे किसी तरफ़ सूँ \nइस वास्ते सरापा वीराना हो रहा हूँ \nसौदा-ए-ज़ुल्फ़-ए-ख़ूबाँ रखता हूँ दिल में दाइम \nज़ंजीर-ए-आशिक़ी का दीवाना हो रहा हूँ \nबरजा है गर सुनूँ नईं नासेह तिरी नसीहत \nमैं जाम-ए-इश्क़ पी कर मस्ताना हो रहा हूँ \nकिस सूँ 'वली' अपस का अहवाल जा कहूँ मैं \nसर-ता-क़दम मैं ग़म सूँ ग़म-ख़ाना हो रहा हूँ",
+                "urdu": "میں عاشقی میں تب سوں افسانہ ہو رہا ہوں \nتیری نگہ کا جب سوں دیوانہ ہو رہا ہوں \nاے آشنا کرم سوں یک بار آ درس دے \nتجھ باج سب جہاں سوں بیگانہ ہو رہا ہوں \nباتاں لگن کی مت پوچھ اے شمع بزم خوبی \nمدت سے تجھ جھلک کا پروانہ ہو رہا ہوں \nشاید وو گنج خوبی آوے کسی طرف سوں \nاس واسطے سراپا ویرانہ ہو رہا ہوں \nسودائے زلف خوباں رکھتا ہوں دل میں دائم \nزنجیر عاشقی کا دیوانہ ہو رہا ہوں \nبرجا ہے گر سنوں نئیں ناصح تری نصیحت \nمیں جام عشق پی کر مستانہ ہو رہا ہوں \nکس سوں ولیؔ اپس کا احوال جا کہوں میں \nسر تا قدم میں غم سوں غم خانہ ہو رہا ہوں",
+                "english": "maiñ āshiqī meñ tab suuñ afsāna ho rahā huuñ \nterī nigah kā jab suuñ dīvāna ho rahā huuñ \nai āshnā karam suuñ yak baar aa daras de \ntujh baaj sab jahāñ suuñ begāna ho rahā huuñ \nbātāñ lagan kī mat pūchh ai sham-e-bazm-e-ḳhūbī \nmuddat se tujh jhalak kā parvāna ho rahā huuñ \nshāyad vo ganj-e-ḳhūbī aave kisī taraf suuñ \nis vāste sarāpā vīrāna ho rahā huuñ \nsaudā-e-zulf-e-ḳhūbāñ rakhtā huuñ dil meñ daa.im \nzanjīr-e-āshiqī kā dīvāna ho rahā huuñ \nbarjā hai gar sunūñ na.iiñ nāseh tirī nasīhat \nmaiñ jām-e-ishq pī kar mastāna ho rahā huuñ \nkis suuñ 'valī' apas kā ahvāl jā kahūñ maiñ \nsar-tā-qadam maiñ ġham suuñ ġham-ḳhāna ho rahā huuñ"
+            }
+        },
+        {
+            "poem_id": 1249,
+            "poem_title": "Main Tujhe Aayaa Huun Iimaan Buujh Kar",
+            "poem": {
+                "hindi": "मैं तुझे आया हूँ ईमाँ बूझ कर \nबाइ'स-ए-जमइय्यत-ए-जाँ बूझ कर \nबुलबुल-ए-शीराज़ कूँ करता हूँ याद \nहुस्न कूँ तेरे गुलिस्ताँ बूझ कर \nदिल चला है इश्क़ का हो जौहरी \nलब तिरे ला'ल-ए-बदख़्शाँ बूझ कर \nहर न करती है नज़ारे की मशक़ \nख़त कूँ तेरे ख़त्त-ए-रैहाँ बूझ कर \nऐ सजन आया हूँ हो बे-इख़्तियार \nतुझ कूँ अपना राहत-ए-जाँ बूझ कर \nज़ुल्फ़ तेरी क्यूँ न खाए पेच-ओ-ताब \nहाल मुझ दिल का परेशाँ बूझ कर \nरहम कर उस पर कि आया है 'वली' \nदर्द-ए-दिल का तुझ कूँ दरमाँ बूझ कर",
+                "urdu": "میں تجھے آیا ہوں ایماں بوجھ کر \nباعث جمعیت جاں بوجھ کر \nبلبل شیراز کوں کرتا ہوں یاد \nحسن کوں تیرے گلستاں بوجھ کر \nدل چلا ہے عشق کا ہو جوہری \nلب ترے لعل بدخشاں بوجھ کر \nہر نہ کرتی ہے نظارے کی مشق \nخط کوں تیرے خط ریحاں بوجھ کر \nاے سجن آیا ہوں ہو بے اختیار \nتجھ کوں اپنا راحت جاں بوجھ کر \nزلف تیری کیوں نہ کھائے پیچ و تاب \nحال مجھ دل کا پریشاں بوجھ کر \nرحم کر اس پر کہ آیا ہے ولیؔ \nدرد دل کا تجھ کوں درماں بوجھ کر",
+                "english": "maiñ tujhe aayā huuñ īmāñ buujh kar \nbā.is-e-jam.iyyat-e-jāñ buujh kar \nbulbul-e-shīrāz kuuñ kartā huuñ yaad \nhusn kuuñ tere gulistāñ buujh kar \ndil chalā hai ishq kā ho jauharī \nlab tire la.al-e-badaḳhshāñ buujh kar \nhar na kartī hai nazāre kī mashaq \nḳhat kuuñ tere ḳhatt-e-raihāñ buujh kar \nai sajan aayā huuñ ho be-iḳhtiyār \ntujh kuuñ apnā rāhat-e-jāñ buujh kar \nzulf terī kyuuñ na khaa.e pech-o-tāb \nhaal mujh dil kā pareshāñ buujh kar \nrahm kar us par ki aayā hai 'valī' \ndard-e-dil kā tujh kuuñ darmāñ buujh kar"
+            }
+        },
+        {
+            "poem_id": 1250,
+            "poem_title": "Mat Gusse Ke Shoale Suun Jalte Kuun Jalaatii Jaa",
+            "poem": {
+                "hindi": "मत ग़ुस्से के शो'ले सूँ जलते कूँ जलाती जा \nटुक मेहर के पानी सूँ तू आग बुझाती जा \nतुझ चाल की क़ीमत सूँ दिल नीं है मिरा वाक़िफ़ \nऐ मान भरी चंचल टुक भाव बताती जा \nइस रात अँधारी में मत भूल पड़ूँ तुझ सूँ \nटुक पाँव के झाँझर की झंकार सुनाती जा \nमुझ दिल के कबूतर कूँ बाँधा है तिरी लट ने \nये काम धरम का है टुक उस को छुड़ाती जा \nतुझ मुख की परस्तिश में गई उम्र मिरी सारी \nऐ बुत की पुजनहारी टुक उस को पुजाती जा \nतुझ इश्क़ में जल जल कर सब तन कूँ किया काजल \nये रौशनी अफ़ज़ा है अँखिया को लगाती जा \nतुझ नेह में दिल जल जल जोगी की लिया सूरत \nयक बार उसे मोहन छाती सूँ लगाती जा \nतुझ घर की तरफ़ सुंदर आता है 'वली' दाएम \nमुश्ताक़ दरस का है टुक दर्स दिखाती जा",
+                "urdu": "مت غصہ کے شعلے سوں جلتے کوں جلاتی جا \nٹک مہر کے پانی سوں تو آگ بجھاتی جا \nتجھ چال کی قیمت سوں دل نیں ہے مرا واقف \nاے مان بھری چنچل ٹک بھاؤ بتاتی جا \nاس رات اندھاری میں مت بھول پڑوں تجھ سوں \nٹک پاؤں کے جھانجھر کی جھنکار سناتی جا \nمجھ دل کے کبوتر کوں باندھا ہے تری لٹ نے \nیہ کام دھرم کا ہے ٹک اس کو چھڑاتی جا \nتجھ مکھ کی پرستش میں گئی عمر مری ساری \nاے بت کی پجن‌ ہاری ٹک اس کو پجاتی جا \nتجھ عشق میں جل جل کر سب تن کوں کیا کاجل \nیہ روشنی افزا ہے انکھیا کو لگاتی جا \nتجھ نیہ میں دل جل جل جوگی کی لیا صورت \nیک بار اسے موہن چھاتی سوں لگاتی جا \nتجھ گھر کی طرف سندر آتا ہے ولیؔ دائم \nمشتاق درس کا ہے ٹک درس دکھاتی جا",
+                "english": "mat ġhusse ke sho.ale suuñ jalte kuuñ jalātī jā \nTuk mehr ke paanī suuñ tū aag bujhātī jā \ntujh chaal kī qīmat suuñ dil niiñ hai mirā vāqif \nai maan bharī chanchal Tuk bhaav batātī jā \nis raat añdhārī meñ mat bhuul paḌūñ tujh suuñ \nTuk paañv ke jhāñjhar kī jhankār sunātī jā \nmujh dil ke kabūtar kuuñ bāñdhā hai tirī laT ne \nye kaam dharam kā hai Tuk us ko chhuḌātī jā \ntujh mukh kī parastish meñ ga.ī umr mirī saarī \nai but kī pujan-hārī Tuk us ko pujātī jā \ntujh ishq meñ jal jal kar sab tan kuuñ kiyā kājal \nye raushnī afzā hai añkhiyā ko lagātī jā \ntujh neh meñ dil jal jal jogī kī liyā sūrat \nyak baar use mohan chhātī suuñ lagātī jā \ntujh ghar kī taraf sundar aatā hai 'valī' daa.em \nmushtāq daras kā hai Tuk dars dikhātī jā"
+            }
+        },
+        {
+            "poem_id": 1251,
+            "poem_title": "Muflisii Sab Bahaar Khotii Hai",
+            "poem": {
+                "hindi": "मुफ़्लिसी सब बहार खोती है \nमर्द का ए'तिबार खोती है \nक्यूँके हासिल हो मुज को जमइय्यत \nज़ुल्फ़ तेरी क़रार खोती है \nहर सहर शोख़ की निगह की शराब \nमुझ अँखाँ का ख़ुमार खोती है \nक्यूँके मिलना सनम का तर्क करूँ \nदिलबरी इख़्तियार खोती है \nऐ 'वली' आब उस परी-रू की \nमुझ सिने का ग़ुबार खोती है",
+                "urdu": "مفلسی سب بہار کھوتی ہے \nمرد کا اعتبار کھوتی ہے \nکیونکے حاصل ہو مج کو جمعیت \nزلف تیری قرار کھوتی ہے \nہر سحر شوخ کی نگہ کی شراب \nمجھ انکھاں کا خمار کھوتی ہے \nکیونکے ملنا صنم کا ترک کروں \nدلبری اختیار کھوتی ہے \nاے ولیؔ آب اس پری رو کی \nمجھ سنے کا غبار کھوتی ہے",
+                "english": "muflisī sab bahār khotī hai \nmard kā e'tibār khotī hai \nkyūñke hāsil ho muj ko jam.iyyat \nzulf terī qarār khotī hai \nhar sahar shoḳh kī nigah kī sharāb \nmujh añkhāñ kā ḳhumār khotī hai \nkyūñke milnā sanam kā tark karūñ \ndilbarī iḳhtiyār khotī hai \nai 'valī' aab us parī-rū kī \nmujh sine kā ġhubār khotī hai"
+            }
+        },
+        {
+            "poem_id": 1252,
+            "poem_title": "Mushtaaq Hain Ushshaaq Tirii Baankii Adaa Ke",
+            "poem": {
+                "hindi": "मुश्ताक़ हैं उश्शाक़ तिरी बाँकी अदा के \nज़ख़्मी हैं मोहिब्बाँ तिरी शमशीर-ए-जफ़ा के \nहर पेच में चीरे के तिरे लिपटे हैं आशिक़ \nआलम के दिलाँ बंद हैं तुझ बंद-ए-क़बा के \nलर्ज़ां है तिरे दस्त अगे पंजा-ए-ख़ुर्शीद \nतुझ हुस्न अगे मात मलाएक हैं समा के \nतुझ ज़ुल्फ़ के हल्क़े में है दिल बे-सर ओ बे-पा \nटुक मेहर करो हाल उपर बे-सर-ओ-पा के \nतन्हा न 'वली' जग मुनीं लिखता है तिरे वस्फ़ \nदफ़्तर लिखे आलम ने तिरी मद्ह-ओ-सना के",
+                "urdu": "مشتاق ہیں عشاق تری بانکی ادا کے \nزخمی ہیں محباں تری شمشیر جفا کے \nہر پیچ میں چیرے کے ترے لپٹے ہیں عاشق \nعالم کے دلاں بند ہیں تجھ بند قبا کے \nلرزاں ہے ترے دست اگے پنجۂ خورشید \nتجھ حسن اگے مات ملائک ہیں سما کے \nتجھ زلف کے حلقے میں ہے دل بے سر و بے پا \nٹک مہر کرو حال اپر بے سر و پا کے \nتنہا نہ ولیؔ جگ منیں لکھتا ہے ترے وصف \nدفتر لکھے عالم نے تری مدح و ثنا کے",
+                "english": "mushtāq haiñ ushshāq tirī bāñkī adā ke \nzaḳhmī haiñ mohibbāñ tirī shamshīr-e-jafā ke \nhar pech meñ chīre ke tire lipTe haiñ āshiq \naalam ke dilāñ band haiñ tujh band-e-qabā ke \nlarzāñ hai tire dast age panja-e-ḳhurshīd \ntujh husn age maat malā.ek haiñ samā ke \ntujh zulf ke halqe meñ hai dil be-sar o be-pā \nTuk mehr karo haal upar be-sar-o-pā ke \ntanhā na 'valī' jag munīñ likhtā hai tire vasf \ndaftar likhe aalam ne tirī mad.h-o-sanā ke"
+            }
+        },
+        {
+            "poem_id": 1253,
+            "poem_title": "Ruuh Bakhshii Hai Kaam Tujh Lab Kaa",
+            "poem": {
+                "hindi": "रूह बख़्शी है काम तुझ लब का \nदम-ए-ईसा है नाम तुझ लब का \nहुस्न के ख़िज़्र ने किया लबरेज़ \nआब-ए-हैवाँ सूँ जाम तुझ लब का \nमंतिक़-ओ-हिक्मत-ओ-मआ'नी पर \nमुश्तमिल है कलाम तुझ लब का \nजन्नत-ए-हुस्न में किया हक़ ने \nहौज़-ए-कौसर मक़ाम तुझ लब का \nरग-ए-याक़ूत के क़लम सूँ लिखें \nख़त परिस्ताँ पयाम तुझ लब का \nसब्ज़ा-ओ-बर्ग-ओ-लाला रखते हैं \nशौक़ दिल में दवाम तुझ लब का \nग़र्क़-ए-शक्कर हुए हैं काम-ओ-ज़बाँ \nजब लिया हूँ मैं नाम तुझ लब का \nमिस्ल-ए-याक़ूत ख़त में है शागिर्द \nसाग़र-ए-मय मुदाम तुझ लब का \nहै 'वली' की ज़बाँ को लज़्ज़त-बख़्श \nज़िक्र हर सुब्ह-ओ-शाम तुझ लब का",
+                "urdu": "روح بخشی ہے کام تجھ لب کا \nدم عیسیٰ ہے نام تجھ لب کا \nحسن کے خضر نے کیا لبریز \nآب حیواں سوں جام تجھ لب کا \nمنطق و حکمت و معانی پر \nمشتمل ہے کلام تجھ لب کا \nجنت حسن میں کیا حق نے \nحوض کوثر مقام تجھ لب کا \nرگ یاقوت کے قلم سوں لکھیں \nخط پرستاں پیام تجھ لب کا \nسبزہ و برگ و لالہ رکھتے ہیں \nشوق دل میں دوام تجھ لب کا \nغرق شکر ہوئے ہیں کام و زباں \nجب لیا ہوں میں نام تجھ لب کا \nمثل یاقوت خط میں ہے شاگرد \nساغر مے مدام تجھ لب کا \nہے ولیؔ کی زباں کو لذت بخش \nذکر ہر صبح و شام تجھ لب کا",
+                "english": "ruuh baḳhshī hai kaam tujh lab kā \ndam-e-īsā hai naam tujh lab kā \nhusn ke ḳhizr ne kiyā labrez \nāb-e-haivāñ suuñ jaam tujh lab kā \nmantiq-o-hikmat-o-ma.ānī par \nmushtamil hai kalām tujh lab kā \njannat-e-husn meñ kiyā haq ne \nhauz-e-kausar maqām tujh lab kā \nrag-e-yāqūt ke qalam suuñ likheñ \nḳhat paristāñ payām tujh lab kā \nsabza-o-barg-o-lāla rakhte haiñ \nshauq dil meñ davām tujh lab kā \nġharq-e-shakkar hue haiñ kām-o-zabāñ \njab liyā huuñ maiñ naam tujh lab kā \nmisl-e-yāqūt ḳhat meñ hai shāgird \nsāġhar-e-mai mudām tujh lab kā \nhai 'valī' kī zabāñ ko lazzat-baḳhsh \nzikr har sub.h-o-shām tujh lab kā"
+            }
+        },
+        {
+            "poem_id": 1254,
+            "poem_title": "Sajan Tuk Naaz Suun Mujh Paas Aa Aahista Aahista",
+            "poem": {
+                "hindi": "सजन टुक नाज़ सूँ मुझ पास आ आहिस्ता आहिस्ता \nछुपी बातें अपस दिल की सुना आहिस्ता आहिस्ता \nग़रज़ गोयाँ की बाताँ कूँ न ला ख़ातिर मनीं हरगिज़ \nसजन इस बात कूँ ख़ातिर में ला आहिस्ता आहिस्ता \nहर इक की बात सुनने पर तवज्जोह मत कर ऐ ज़ालिम \nरक़ीबाँ उस सीं होवेंगे जुदा आहिस्ता आहिस्ता \nमबादा मोहतसिब बदमस्त सुन कर तान में आवे \nतम्बूरा आह का ऐ दिल बजा आहिस्ता आहिस्ता \n'वली' हरगिज़ अपस के दिल कूँ सीने में न रख ग़म-गीं \nकि बर लावेगा मतलब कूँ ख़ुदा आहिस्ता आहिस्ता",
+                "urdu": "سجن ٹک ناز سوں مجھ پاس آ آہستہ آہستہ \nچھپی باتیں اپس دل کی سنا آہستہ آہستہ \nغرض گویاں کی باتاں کوں نہ لا خاطر منیں ہرگز \nسجن اس بات کوں خاطر میں لا آہستہ آہستہ \nہر اک کی بات سننے پر توجہ مت کر اے ظالم \nرقیباں اس سیں ہوئیں گے جدا آہستہ آہستہ \nمبادا محتسب بدمست سن کر تان میں آوے \nطنبورہ آہ کا اے دل بجا آہستہ آہستہ \nولیؔ ہرگز اپس کے دل کوں سینے میں نہ رکھ غمگیں \nکہ بر لاوے گا مطلب کوں خدا آہستہ آہستہ",
+                "english": "sajan Tuk naaz suuñ mujh paas aa āhista āhista \nchhupī bāteñ apas dil kī sunā āhista āhista \nġharaz goyāñ kī bātāñ kuuñ na lā ḳhātir manīñ hargiz \nsajan is baat kuuñ ḳhātir meñ lā āhista āhista \nhar ik kī baat sunñe par tavajjoh mat kar ai zālim \nraqībāñ us siiñ hoveñge judā āhista āhista \nmabādā mohtasib badmast sun kar taan meñ aave \ntambūra aah kā ai dil bajā āhista āhista \n'valī' hargiz apas ke dil kuuñ siine meñ na rakh ġham-gīñ \nki bar lāvegā matlab kuuñ ḳhudā āhista āhista"
+            }
+        },
+        {
+            "poem_id": 1255,
+            "poem_title": "Shagl Behtar Hai Ishq Baazii Kaa",
+            "poem": {
+                "hindi": "शग़्ल बेहतर है इश्क़-बाज़ी का \nक्या हक़ीक़ी ओ क्या मजाज़ी का \nहर ज़बाँ पर है मिस्ल-ए-शाना मुदाम \nज़िक्र तुझ ज़ुल्फ़ की दराज़ी का \nआज तेरी भवाँ ने मस्जिद में \nहोश खोया है हर नमाज़ी का \nगर नईं राज़-ए-इश्क़ सूँ आगाह \nफ़ख़्र बेजा है फ़ख़्र-ए-राज़ी का \nऐ 'वली' सर्व-क़द को देखूँगा \nवक़्त आया है सरफ़राज़ी का",
+                "urdu": "شغل بہتر ہے عشق بازی کا \nکیا حقیقی و کیا مجازی کا \nہر زباں پر ہے مثل شانہ مدام \nذکر تجھ زلف کی درازی کا \nآج تیری بھواں نے مسجد میں \nہوش کھویا ہے ہر نمازی کا \nگر نئیں راز عشق سوں آگاہ \nفخر بے جا ہے فخر رازی کا \nاے ولیؔ سرو قد کو دیکھوں گا \nوقت آیا ہے سرفرازی کا",
+                "english": "shaġhl behtar hai ishq-bāzī kā \nkyā haqīqī o kyā majāzī kā \nhar zabāñ par hai misl-e-shāna mudām \nzikr tujh zulf kī darāzī kā \naaj terī bhavāñ ne masjid meñ \nhosh khoyā hai har namāzī kā \ngar na.iiñ rāz-e-ishq suuñ āgāh \nfaḳhr bejā hai faḳhr-e-rāzī kā \nai 'valī' sarv-qad ko dekhūñgā \nvaqt aayā hai sarfarāzī kā"
+            }
+        },
+        {
+            "poem_id": 1256,
+            "poem_title": "Sharaab E Shauq Sen Sarshaar Hain Ham",
+            "poem": {
+                "hindi": "शराब-ए-शौक़ सें सरशार हैं हम \nकभू बे-ख़ुद कभू हुशियार हैं हम \nदो-रंगी सूँ तिरी ऐ सर्व-ए-रा'ना \nकभू राज़ी कभू बेज़ार हैं हम \nतिरे तस्ख़ीर करने में सिरीजन \nकभी नादाँ कभी अय्यार हैं हम \nसनम तेरे नयन की आरज़ू में \nकभू सालिम कभी बीमार हैं हम \n'वली' वस्ल-ओ-जुदाई सूँ सजन की \nकभू सहरा कभू गुलज़ार हैं हम",
+                "urdu": "شراب شوق سیں سرشار ہیں ہم \nکبھو بے خود کبھو ہشیار ہیں ہم \nدو رنگی سوں تری اے سرو رعنا \nکبھو راضی کبھو بیزار ہیں ہم \nترے تسخیر کرنے میں سریجن \nکبھی ناداں کبھی عیار ہیں ہم \nصنم تیرے نین کی آرزو میں \nکبھو سالم کبھی بیمار ہیں ہم \nولیؔ وصل و جدائی سوں سجن کی \nکبھو صحرا کبھو گل زار ہیں ہم",
+                "english": "sharāb-e-shauq señ sarshār haiñ ham \nkabhū be-ḳhud kabhū hushiyār haiñ ham \ndo-rañgī suuñ tirī ai sarv-e-ra.anā \nkabhū raazī kabhū bezār haiñ ham \ntire tasḳhīr karne meñ sirījan \nkabhī nādāñ kabhī ayyār haiñ ham \nsanam tere nayan kī aarzū meñ \nkabhū sālim kabhī bīmār haiñ ham \n'valī' vasl-o-judā.ī suuñ sajan kī \nkabhū sahrā kabhū gulzār haiñ ham"
+            }
+        },
+        {
+            "poem_id": 1257,
+            "poem_title": "Sohbat E Gair Muun Jaayaa Na Karo",
+            "poem": {
+                "hindi": "सोहबत-ए-ग़ैर मूं जाया न करो \nदर्द-मंदाँ कूँ कुढ़ाया न करो \nहक़-परस्ती का अगर दावा है \nबे-गुनाहाँ कूँ सताया न करो \nअपनी ख़ूबी के अगर तालिब हो \nअपने तालिब कूँ जलाया न करो \nहै अगर ख़ातिर-ए-उश्शाक़ अज़ीज़ \nग़ैर कूँ दर्स दिखाया न करो \nमुझ को तुरशी का है परहेज़ सनम \nचीन-ए-अबरू कूँ दिखाया न करो \nदिल कूँ होती है सजन बेताबी \nज़ुल्फ़ कूँ हाथ लगाया न करो \nनिगह-ए-तल्ख़ सूँ अपनी ज़ालिम \nज़हर का जाम पिलाया न करो \nहम कूँ बर्दाश्त नहीं ग़ुस्से की \nबे-सबब ग़ुस्से में आया न करो \nपाक-बाज़ाँ में है मशहूर 'वली' \nउस सूँ चेहरे कूँ छुपाया न करो",
+                "urdu": "صحبت غیر موں جایا نہ کرو \nدرد منداں کوں کڑھایا نہ کرو \nحق پرستی کا اگر دعویٰ ہے \nبے گناہاں کوں ستایا نہ کرو \nاپنی خوبی کے اگر طالب ہو \nاپنے طالب کوں جلایا نہ کرو \nہے اگر خاطر عشاق عزیز \nغیر کوں درس دکھایا نہ کرو \nمجھ کو ترشی کا ہے پرہیز صنم \nچین ابرو کوں دکھایا نہ کرو \nدل کوں ہوتی ہے سجن، بیتابی \nزلف کوں ہاتھ لگایا نہ کرو \nنگہ تلخ سوں اپنی ظالم \nزہر کا جام پلایا نہ کرو \nہم کوں برداشت نہیں غصے کی \nبے سبب غصے میں آیا نہ کرو \nپاک بازاں میں ہے مشہور ولیؔ \nاس سوں چہرے کوں چھپایا نہ کرو",
+                "english": "sohbat-e-ġhair muuñ jaayā na karo \ndard-mandāñ kuuñ kuḌhāyā na karo \nhaq-parastī kā agar daavā hai \nbe-gunāhāñ kuuñ satāyā na karo \napnī ḳhūbī ke agar tālib ho \napne tālib kuuñ jalāyā na karo \nhai agar ḳhātir-e-ushshāq aziiz \nġhair kuuñ dars dikhāyā na karo \nmujh ko turshī kā hai parhez sanam \nchīn-e-abrū kuuñ dikhāyā na karo \ndil kuuñ hotī hai sajan betābī \nzulf kuuñ haath lagāyā na karo \nnigah-e-talḳh suuñ apnī zālim \nzahr kā jaam pilāyā na karo \nham kuuñ bardāsht nahīñ ġhusse kī \nbe-sabab ġhusse meñ aayā na karo \npāk-bāzāñ meñ hai mash.hūr 'valī' \nus suuñ chehre kuuñ chhupāyā na karo"
+            }
+        },
+        {
+            "poem_id": 1258,
+            "poem_title": "Takht Jis Be Khaanamaan Kaa Dast E Viiraanii Huaa",
+            "poem": {
+                "hindi": "तख़्त जिस बे-ख़ानमाँ का दस्त-ए-वीरानी हुआ \nसर उपर उस के बगूला ताज-ए-सुल्तानी हुआ \nक्यूँ न साफ़ी उस कूँ हासिल हो जो मिस्ल-ए-आरसी \nअपने जौहर की हया सूँ सर-ब-सर पानी हुआ \nज़िंदगी है जिस कूँ दाइम आलम-ए-बाक़ी मुनीं \nजल्वा-गर कब उस अंगे यू आलम-ए-फ़ानी हुआ \nबेकसी के हाल में यक आन मैं तन्हा नहीं \nग़म तिरा सीने में मेरे हमदम-ए-जानी हुआ \nऐ 'वली' ग़ैरत सूँ सूरज क्यूँ जले नईं रात-दिन \nजग मुनीं वो माह रश्क-ए-माह-ए-कनआनी हुआ",
+                "urdu": "تخت جس بے خانماں کا دشت ویرانی ہوا \nسر اپر اس کے بگولا تاج سلطانی ہوا \nکیوں نہ صافی اس کوں حاصل ہو جو مثل آرسی \nاپنے جوہر کی حیا سوں سر بسر پانی ہوا \nزندگی ہے جس کوں دائم عالم باقی منیں \nجلوہ گر کب اس انگے یو عالم فانی ہوا \nبیکسی کے حال میں یک آن میں تنہا نہیں \nغم ترا سینے میں میرے ہمدم جانی ہوا \nاے ولیؔ غیرت سوں سورج کیوں جلے نئیں رات دن \nجگ منیں وو ماہ رشک ماہ کنعانی ہوا",
+                "english": "taḳht jis be-ḳhānamāñ kā dast-e-vīrānī huā \nsar upar us ke bagūlā tāj-e-sultānī huā \nkyuuñ na saafī us kuuñ hāsil ho jo misl-e-ārsī \napne jauhar kī hayā suuñ sar-ba-sar paanī huā \nzindagī hai jis kuuñ daa.im ālam-e-bāqī munīñ \njalva-gar kab us añge yū ālam-e-fānī huā \nbekasī ke haal meñ yak aan maiñ tanhā nahīñ \nġham tirā siine meñ mere hamdam-e-jānī huā \nai 'valī' ġhairat suuñ sūraj kyuuñ jale na.iiñ rāt-din \njag munīñ vo maah rashk-e-māh-e-kan.ānī huā"
+            }
+        },
+        {
+            "poem_id": 1259,
+            "poem_title": "Tiraa Lab Dekh Haivaan Yaad Aave",
+            "poem": {
+                "hindi": "तिरा लब देख हैवाँ याद आवे \nतिरा मुख देख कनआँ याद आवे \nतिरे दो नैन जब देखूँ नज़र भर \nमुझे तब नर्गिसिस्ताँ याद आवे \nतिरी ज़ुल्फ़ाँ की तूलानी कूँ देखे \nमुझे लैल-ए-ज़मिस्ताँ याद आवे \nतिरे ख़त का ज़मुर्रद-रंग देखे \nबहार-ए-सुंबुलिस्ताँ याद आवे \nतिरे मुख के चमन के देखने सूँ \nमुझे फ़िरदौस-ए-रिज़वाँ याद आवे \nतिरी ज़ुल्फ़ाँ में यू मुख जो कि देखे \nउसे शम-ए-शबिस्ताँ याद आवे \nजो कुइ देखे मिरी अँखियाँ को रोते \nउसे अब्र-ए-बहाराँ याद आवे \nजो मेरे हाल की गर्दिश कूँ देखे \nउसे गिर्दाब-ए-गर्दां याद आवे \n'वली' मेरा जुनूँ जो कुइ कि देखे \nउसे कोह ओ बयाबाँ याद आवे",
+                "urdu": "ترا لب دیکھ حیواں یاد آوے \nترا مکھ دیکھ کنعاں یاد آوے \nترے دو نین جب دیکھوں نظر بھر \nمجھے تب نرگسستاں یاد آوے \nتری زلفاں کی طولانی کوں دیکھے \nمجھے لیل زمستاں یاد آوے \nترے خط کا زمرد رنگ دیکھے \nبہار سنبلستاں یاد آوے \nترے مکھ کے چمن کے دیکھنے سوں \nمجھے فردوس رضواں یاد آوے \nتری زلفاں میں یو مکھ جو کہ دیکھے \nاسے شمع شبستاں یاد آوے \nجو کوئی دیکھے مری انکھیاں کو روتے \nاسے ابر بہاراں یاد آوے \nجو میرے حال کی گردش کوں دیکھے \nاسے گرداب گرداں یاد آوے \nولیؔ میرا جنوں جو کوئی کہ دیکھے \nاسے کوہ و بیاباں یاد آوے",
+                "english": "tirā lab dekh haivāñ yaad aave \ntirā mukh dekh kan.āñ yaad aave \ntire do nain jab dekhūñ nazar bhar \nmujhe tab nargisistāñ yaad aave \ntirī zulfāñ kī tūlānī kuuñ dekhe \nmujhe lail-e-zamistāñ yaad aave \ntire ḳhat kā zamurrad-rañg dekhe \nbahār-e-sumbulistāñ yaad aave \ntire mukh ke chaman ke dekhne suuñ \nmujhe firdaus-e-rizvāñ yaad aave \ntirī zulfāñ meñ yū mukh jo ki dekhe \nuse sham-e-shabistāñ yaad aave \njo kui dekhe mirī añkhiyāñ ko rote \nuse abr-e-bahārāñ yaad aave \njo mere haal kī gardish kuuñ dekhe \nuse girdāb-e-gardāñ yaad aave \n'valī' merā junūñ jo kui ki dekhe \nuse koh o bayābāñ yaad aave"
+            }
+        },
+        {
+            "poem_id": 1260,
+            "poem_title": "Tiraa Majnuun Huun Sahraa Kii Qasam Hai",
+            "poem": {
+                "hindi": "तिरा मजनूँ हूँ सहरा की क़सम है \nतलब में हूँ तमन्ना की क़सम है \nसरापा नाज़ है तू ऐ परी-रू \nमुझे तेरे सरापा की क़सम है \nदिया हक़ हुस्न-ए-बाला-दस्त तुजकूं \nमुझे तुझ सर्व-ए-बाला की क़सम है \nकिया तुझ ज़ुल्फ़ ने जग कूँ दिवाना \nतिरी ज़ुल्फ़ाँ के सौदा की क़सम है \nदो-रंगी तर्क कर हर इक से मत मिल \nतुझे तुझ क़द्द-ए-राना की क़सम है \nकिया तुझ इश्क़ ने आलम कूँ मजनूँ \nमुझे तुझ रश्क-ए-लैला की क़सम है \n'वली' मुश्ताक़ है तेरी निगह का \nमुझे तुझ चश्म-ए-शहला की क़सम है",
+                "urdu": "ترا مجنوں ہوں صحرا کی قسم ہے \nطلب میں ہوں تمنا کی قسم ہے \nسراپا ناز ہے تو اے پری رو \nمجھے تیرے سراپا کی قسم ہے \nدیا حق حسن بالا دست تجکوں \nمجھے تجھ سرو بالا کی قسم ہے \nکیا تجھ زلف نے جگ کوں دوانا \nتری زلفاں کے سودا کی قسم ہے \nدو رنگی ترک کر ہر اک سے مت مل \nتجھے تجھ قد رعنا کی قسم ہے \nکیا تجھ عشق نے عالم کوں مجنوں \nمجھے تجھ رشک لیلیٰ کی قسم ہے \nولیؔ مشتاق ہے تیری نگہ کا \nمجھے تجھ چشم شہلا کی قسم ہے",
+                "english": "tirā majnūñ huuñ sahrā kī qasam hai \ntalab meñ huuñ tamannā kī qasam hai \nsarāpā naaz hai tū ai parī-rū \nmujhe tere sarāpā kī qasam hai \ndiyā haq husn-e-bālā-dast tujkūñ \nmujhe tujh sarv-e-bālā kī qasam hai \nkiyā tujh zulf ne jag kuuñ divānā \ntirī zulfāñ ke saudā kī qasam hai \ndo-rañgī tark kar har ik se mat mil \ntujhe tujh qadd-e-rānā kī qasam hai \nkiyā tujh ishq ne aalam kuuñ majnūñ \nmujhe tujh rashk-e-lailā kī qasam hai \n'valī' mushtāq hai terī nigah kā \nmujhe tujh chashm-e-shahlā kī qasam hai"
+            }
+        },
+        {
+            "poem_id": 1261,
+            "poem_title": "Tujh Lab Kii Sifat Laal E Badakhshaan Suun Kahuungaa",
+            "poem": {
+                "hindi": "तुझ लब की सिफ़त लाल-ए-बदख़्शाँ सूँ कहूँगा \nजादू हैं तिरे नैन ग़ज़ालाँ सूँ कहूँगा \nदी बादशही हक़ ने तुझे हुस्न-नगर की \nयू किश्वर-ए-ईराँ में सुलैमाँ सूँ कहूँगा \nतारीफ़ तिरे क़द की अलिफ़-वार सिरीजन \nजा सर्व-ए-गुलिस्ताँ कूँ ख़ुश-अल्हाँ सूँ कहूँगा \nमुझ पर न करो ज़ुल्म तुम ऐ लैली-ए-ख़ूबाँ \nमजनूँ हूँ तिरे ग़म कूँ बयाबाँ सूँ कहूँगा \nदेखा हूँ तुझे ख़्वाब में ऐ माया-ए-ख़ूबी \nइस ख़्वाब को जा यूसुफ़-ए-कनआँ सूँ कहूँगा \nजलता हूँ शब-ओ-रोज़ तिरे ग़म में ऐ साजन \nये सोज़ तिरा मशअल-ए-सोज़ाँ सूँ कहूँगा \nयक नुक़्ता तिरे सफ़्हा-ए-रुख़ पर नईं बेजा \nइस मुख को तिरे सफ़्हा-ए-क़ुरआँ सूँ कहूँगा \nक़ुर्बान परी मुख पे हुई चोब सी जल कर \nये बात अजाइब मह-ए-ताबाँ सूँ कहूँगा \nबे-सब्र न हो ऐ 'वली' इस दर्द सूँ हरगिज़ \nजलता हूँ तिरे दर्द में दरमाँ सूँ कहूँगा",
+                "urdu": "تجھ لب کی صفت لعل بدخشاں سوں کہوں گا \nجادو ہیں ترے نین غزالاں سوں کہوں گا \nدی بادشہی حق نے تجھے حسن نگر کی \nیو کشور ایراں میں سلیماں سوں کہوں گا \nتعریف ترے قد کی الف وار سریجن \nجا سرو گلستاں کوں خوش الحاں سوں کہوں گا \nمجھ پر نہ کرو ظلم تم اے لیلی خوباں \nمجنوں ہوں ترے غم کوں بیاباں سوں کہوں گا \nدیکھا ہوں تجھے خواب میں اے مایۂ خوبی \nاس خواب کو جا یوسف کنعاں سوں کہوں گا \nجلتا ہوں شب و روز ترے غم میں اے ساجن \nیہ سوز ترا مشعل سوزاں سوں کہوں گا \nیک نقطہ ترے صفحۂ رخ پر نئیں بے جا \nاس مکھ کو ترے صفحۂ قرآں سوں کہوں گا \nقربان پری مکھ پہ ہوئی چوب سی جل کر \nیہ بات عجائب مہ تاباں سوں کہوں گا \nبے صبر نہ ہو اے ولیؔ اس درد سوں ہرگز \nجلتا ہوں ترے درد میں درماں سوں کہوں گا",
+                "english": "tujh lab kī sifat la.al-e-badaḳhshāñ suuñ kahūñgā \njaadū haiñ tire nain ġhazālāñ suuñ kahūñgā \ndī bādshahī haq ne tujhe husn-nagar kī \nyū kishvar-e-īrāñ meñ sulaimāñ suuñ kahūñgā \ntārīf tire qad kī alif-vār sirījan \njā sarv-e-gulistāñ kuuñ ḳhush-alhāñ suuñ kahūñgā \nmujh par na karo zulm tum ai laili-e-ḳhūbāñ \nmajnūñ huuñ tire ġham kuuñ bayābāñ suuñ kahūñgā \ndekhā huuñ tujhe ḳhvāb meñ ai māya-e-ḳhūbī \nis ḳhvāb ko jā yūsuf-e-kan.āñ suuñ kahūñgā \njaltā huuñ shab-o-roz tire ġham meñ ai sājan \nye soz tirā mash.al-e-sozāñ suuñ kahūñgā \nyak nuqta tire safha-e-ruḳh par na.iiñ bejā \nis mukh ko tire safha-e-qur.āñ suuñ kahūñgā \nqurbān parī mukh pe huī chob sī jal kar \nye baat ajā.ib mah-e-tābāñ suuñ kahūñgā \nbe-sabr na ho ai 'valī' is dard suuñ hargiz \njaltā huuñ tire dard meñ darmāñ suuñ kahūñgā"
+            }
+        },
+        {
+            "poem_id": 1262,
+            "poem_title": "Vo Naazniin Adaa Men Ejaaz Hai Saraapaa",
+            "poem": {
+                "hindi": "वो नाज़नीं अदा में एजाज़ है सरापा \nख़ूबी में गुल-रुख़ाँ सूँ मुम्ताज़ है सरापा \nऐ शोख़ तुझ नयन में देखा निगाह कर कर \nआशिक़ के मारने का अंदाज़ है सरापा \nजग के अदा-शनासाँ है जिन की फ़िक्र आली \nतुझ क़द कूँ देख बोले यू नाज़ है सरापा \nक्यूँ हो सकें जगत के दिलबर तिरे बराबर \nतू हुस्न हौर अदा में एजाज़ है सरापा \nगाहे ऐ ईसवी-दम यक बात लुत्फ़ सूँ कर \nजाँ-बख़्श मुझ को तेरा आवाज़ है सरापा \nमुझ पर 'वली' हमेशा दिलदार मेहरबाँ है \nहर-चंद हस्ब-ए-ज़ाहिर तन्नाज़ है सरापा",
+                "urdu": "وہ نازنیں ادا میں اعجاز ہے سراپا \nخوبی میں گل رخاں سوں ممتاز ہے سراپا \nاے شوخ تجھ نین میں دیکھا نگاہ کر کر \nعاشق کے مارنے کا انداز ہے سراپا \nجگ کے ادا شناساں ہے جن کی فکر عالی \nتجھ قد کوں دیکھ بولے یو ناز ہے سراپا \nکیوں ہو سکیں جگت کے دل بر ترے برابر \nتو حسن ہور ادا میں اعجاز ہے سراپا \nگاہے اے عیسوی دم یک بات لطف سوں کر \nجاں بخش مجھ کو تیرا آواز ہے سراپا \nمجھ پر ولیؔ ہمیشہ دل دار مہرباں ہے \nہر چند حسب ظاہر طناز ہے سراپا",
+                "english": "vo nāznīñ adā meñ ejaaz hai sarāpā \nḳhūbī meñ gul-ruḳhāñ suuñ mumtāz hai sarāpā \nai shoḳh tujh nayan meñ dekhā nigāh kar kar \nāshiq ke mārne kā andāz hai sarāpā \njag ke adā-shanāsāñ hai jin kī fikr aalī \ntujh qad kuuñ dekh bole yū naaz hai sarāpā \nkyuuñ ho sakeñ jagat ke dilbar tire barābar \ntū husn haur adā meñ ejaaz hai sarāpā \ngaahe ai īsvī-dam yak baat lutf suuñ kar \njāñ-baḳhsh mujh ko terā āvāz hai sarāpā \nmujh par 'valī' hamesha dildār mehrbāñ hai \nhar-chand hasb-e-zāhir tannāz hai sarāpā"
+            }
+        },
+        {
+            "poem_id": 1263,
+            "poem_title": "Vo Sanam Jab Suun Basaa Diida E Hairaan Men Aa",
+            "poem": {
+                "hindi": "वो सनम जब सूँ बसा दीदा-ए-हैरान में आ \nआतिश-ए-इश्क़ पड़ी अक़्ल के सामान में आ \nनाज़ देता नहीं गर रुख़्सत-ए-गुल-गश्त-ए-चमन \nऐ चमन-ज़ार-ए-हया दिल के गुलिस्तान में आ \nऐश है ऐश कि उस मह का ख़याल-ए-रौशन \nशम्अ' रौशन किया मुझ दिल के शबिस्ताँ में आ \nयाद आता है मुझे वो दो गुल-ए-बाग़-ए-वफ़ा \nअश्क करते हैं मकाँ गोशा-ए-दामान में आ \nमौज-ए-बे-ताबी-ए-दिल अश्क में हुई जल्वा-नुमा \nजब बसी ज़ुल्फ़-ए-सनम तब-ए-परेशान में आ \nनाला-ओ-आह की तफ़्सील न पूछो मुझ सूँ \nदफ़्तर-ए-दर्द बसा इश्क़ के दीवान में आ \nपंजा-ए-इश्क़ ने बेताब किया जब सूँ मुझे \nचाक-ए-दिल तब सूँ बसा चाक-ए-गरेबान में आ \nदेख ऐ अहल-ए-नज़र सब्ज़ा-ए-ख़त में लब-ए-लाल \nरंग-ए-याक़ूत छुपा है ख़त-ए-रैहान में आ \nहुस्न था पर्दा-ए-तजरीद में सब सूँ आज़ाद \nतालिब-ए-इश्क़ हुआ सूरत-ए-इंसान में आ \nशैख़ यहाँ बात तिरी पेश न जावे हरगिज़ \nअक़्ल कूँ छोड़ के मत मज्लिस-ए-रिंदान में आ \nदर्द-मंदाँ को ब-जुज़ दर्द नहीं सैद मुराद \nऐ शह-ए-मुल्क-ए-जुनूँ ग़म के बयाबान में आ \nहाकिम-ए-वक़्त है तुझ घर में रक़ीब-ए-बद-ख़ू \nदेव मुख़्तार हुआ मुल्क-ए-सुलैमान में आ \nचश्मा-ए-आब-ए-बक़ा जग में किया है हासिल \nयूसुफ़-ए-हुस्न तिरे चाह-ए-ज़नख़दान में आ \nजग के ख़ूबाँ का नमक हो के नमक-पर्वर्दा \nछुप रहा आ के तिरे लब के नमक-दान में आ \nबस कि मुझ हाल सूँ हम-सर है परेशानी में \nदर्द कहती है मिरा ज़ुल्फ़ तिरे कान में आ \nग़म सूँ तेरे है तरह्हुम का महल हाल-ए-'वली' \nज़ुल्म को छोड़ सजन शेवा-ए-एहसान में आ",
+                "urdu": "وو صنم جب سوں بسا دیدۂ حیران میں آ \nآتش عشق پڑی عقل کے سامان میں آ \nناز دیتا نہیں گر رخصت گل گشت چمن \nاے چمن‌‌ زار حیا دل کے گلستان میں آ \nعیش ہے عیش کہ اس مہ کا خیال روشن \nشمع روشن کیا مجھ دل کے شبستاں میں آ \nیاد آتا ہے مجھے وو دو گل باغ وفا \nاشک کرتے ہیں مکاں گوشۂ دامان میں آ \nموج بے تابیٔ دل اشک میں ہوئی جلوہ نما \nجب بسی زلف صنم طبع پریشان میں آ \nنالہ و آہ کی تفصیل نہ پوچھو مجھ سوں \nدفتر درد بسا عشق کے دیوان میں آ \nپنجۂ عشق نے بیتاب کیا جب سوں مجھے \nچاک دل تب سوں بسا چاک گریبان میں آ \nدیکھ اے اہل نظر سبزۂ خط میں لب لعل \nرنگ یاقوت چھپا ہے خط ریحاں میں آ \nحسن تھا پردۂ تجرید میں سب سوں آزاد \nطالب عشق ہوا صورت انسان میں آ \nشیخ یہاں بات تری پیش نہ جاوے ہرگز \nعقل کوں چھوڑ کے مت مجلس رندان میں آ \nدرد منداں کو بجز درد نہیں صید مراد \nاے شہ ملک جنوں غم کے بیابان میں آ \nحاکم وقت ہے تجھ گھر میں رقیب بد خو \nدیو مختار ہوا ملک سلیمان میں آ \nچشمۂ آب بقا جگ میں کیا ہے حاصل \nیوسف حسن ترے چاہ زنخدان میں آ \nجگ کے خوباں کا نمک ہو کے نمک پروردہ \nچھپ رہا آ کے ترے لب کے نمک دان میں آ \nبس کہ مجھ حال سوں ہمسر ہے پریشانی میں \nدرد کہتی ہے مرا زلف ترے کان میں آ \nغم سوں تیرے ہے ترحم کا محل حال ولیؔ \nظلم کو چھوڑ سجن شیوۂ احسان میں آ",
+                "english": "vo sanam jab suuñ basā dīda-e-hairān meñ aa \nātish-e-ishq paḌī aql ke sāmān meñ aa \nnaaz detā nahīñ gar ruḳhsat-e-gul-gasht-e-chaman \nai chaman-zār-e-hayā dil ke gulistān meñ aa \naish hai aish ki us mah kā ḳhayāl-e-raushan \nsham.a raushan kiyā mujh dil ke shabistāñ meñ aa \nyaad aatā hai mujhe vo do gul-e-bāġh-e-vafā \nashk karte haiñ makāñ gosha-e-dāmān meñ aa \nmauj-e-betābī-e-dil ashk meñ huī jalva-numā \njab basī zulf-e-sanam tab-e-pareshān meñ aa \nnāla-o-āh kī tafsīl na pūchho mujh suuñ \ndaftar-e-dard basā ishq ke dīvān meñ aa \npanja-e-ishq ne betāb kiyā jab suuñ mujhe \nchāk-e-dil tab suuñ basā chāk-e-garebān meñ aa \ndekh ai ahl-e-nazar sabza-e-ḳhat meñ lab-e-lāl \nrañg-e-yāqūt chhupā hai ḳhat-e-raihān meñ aa \nhusn thā parda-e-tajrīd meñ sab suuñ āzād \ntālib-e-ishq huā sūrat-e-insān meñ aa \nshaiḳh yahāñ baat tirī pesh na jaave hargiz \naql kuuñ chhoḌ ke mat majlis-e-rindān meñ aa \ndard-mandāñ ko ba-juz dard nahīñ said murād \nai shah-e-malk-e-junūñ ġham ke bayābān meñ aa \nhākim-e-vaqt hai tujh ghar meñ raqīb-e-bad-ḳhū \ndev muḳhtār huā mulk-e-sulaimān meñ aa \nchashma-e-āb-e-baqā jag meñ kiyā hai hāsil \nyūsuf-e-husn tire chāh-e-zanaḳhdān meñ aa \njag ke ḳhūbāñ kā namak ho ke namak-parvarda \nchhup rahā aa ke tire lab ke namak-dān meñ aa \nbas ki mujh haal suuñ ham-sar hai pareshānī meñ \ndard kahtī hai mirā zulf tire kaan meñ aa \nġham suuñ tere hai tarahhum kā mahal hāl-e-'valī' \nzulm ko chhoḌ sajan sheva-e-ehsān meñ aa"
+            }
+        },
+        {
+            "poem_id": 1264,
+            "poem_title": "Yaad Karnaa Har Ghadii Us Yaar Kaa",
+            "poem": {
+                "hindi": "याद करना हर घड़ी उस यार का \nहै वज़ीफ़ा मुझ दिल-ए-बीमार का \nआरज़ू-ए-चश्मा-ए-कौसर नईं \nतिश्ना-लब हूँ शर्बत-ए-दीदार का \nआक़िबत क्या होवेगा मालूम नईं \nदिल हुआ है मुब्तिला दिलदार का \nक्या कहे तारीफ़ दिल है बे-नज़ीर \nहर्फ़ हर्फ़ उस मख़्ज़न-ए-असरार का \nगर हुआ है तालिब-ए-आज़ादगी \nबंद मत हो सुब्हा ओ ज़ुन्नार का \nमसनद-ए-गुल मंज़िल-ए-शबनम हुई \nदेख रुत्बा दीदा-ए-बेदार का \nऐ 'वली' होना सिरीजन पर निसार \nमुद्दआ है चश्म-ए-गौहर-बार का",
+                "urdu": "یاد کرنا ہر گھڑی اس یار کا \nہے وظیفہ مجھ دل بیمار کا \nآرزوئے چشمۂ کوثر نئیں \nتشنہ لب ہوں شربت دیدار کا \nعاقبت کیا ہووے گا معلوم نئیں \nدل ہوا ہے مبتلا دل دار کا \nکیا کہے تعریف دل ہے بے نظیر \nحرف حرف اس مخزن اسرار کا \nگر ہوا ہے طالب آزادگی \nبند مت ہو سبحہ و زنار کا \nمسند گل منزل شبنم ہوئی \nدیکھ رتبہ دیدۂ بیدار کا \nاے ولیؔ ہونا سریجن پر نثار \nمدعا ہے چشم گوہر بار کا",
+                "english": "yaad karnā har ghaḌī us yaar kā \nhai vazīfa mujh dil-e-bīmār kā \nārzū-e-chashma-e-kausar na.iiñ \ntishna-lab huuñ sharbat-e-dīdār kā \nāqibat kyā hovegā ma.alūm na.iiñ \ndil huā hai mubtilā dildār kā \nkyā kahe tārīf dil hai be-nazīr \nharf harf us maḳhzan-e-asrār kā \ngar huā hai tālib-e-āzādgī \nband mat ho sub.ha o zunnār kā \nmasnad-e-gul manzil-e-shabnam huī \ndekh rutba dīda-e-bedār kā \nai 'valī' honā sirījan par nisār \nmudda.ā hai chashm-e-gauhar-bār kā"
+            }
+        }
+    ]
+}

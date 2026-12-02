@@ -1,0 +1,161 @@
+<style>
+  @import url('https://googleapis.com');
+
+  body {
+    background-color: #F0F8FF !important; /* Alice Blue canvas */
+    color: #5C4033 !important; /* Warm Wood Brown text */
+    font-family: 'IBM Plex Mono', monospace !important;
+  }
+
+  /* Topbar styling */
+  .swagger-ui .topbar {
+    background-color: #5C4033 !important; /* Rich Wood Brown header */
+    border-bottom: 3px solid #FFB6C1; /* Light Pink accent line */
+    padding: 14px 0;
+  }
+  .swagger-ui .topbar a span {
+    display: none;
+  }
+  .swagger-ui .topbar a::after {
+    content: "گماں  //  GUMAAN.API";
+    font-family: 'Space Mono', 'Noto Nastaliq Urdu', monospace;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #F0F8FF; /* Alice Blue logo */
+    letter-spacing: 2px;
+  }
+
+  /* Title & modern poetic mono typography */
+  .swagger-ui .info .title {
+    font-family: 'Space Mono', 'Noto Nastaliq Urdu', monospace !important;
+    font-size: 2.5rem !important;
+    font-weight: 700 !important;
+    color: #5C4033 !important; /* Wood Brown */
+    letter-spacing: -0.5px;
+  }
+  .swagger-ui .info .title small {
+    background: #FFB6C1 !important; /* Light Pink version badge */
+    color: #4A3222 !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-weight: 700;
+    border-radius: 4px;
+  }
+  .swagger-ui .info blockquote {
+    border-left: 3px solid #FFB6C1 !important;
+    background-color: rgba(135, 206, 235, 0.14) !important;
+    padding: 10px 16px !important;
+    border-radius: 0 6px 6px 0;
+  }
+  .swagger-ui .info p, .swagger-ui .info li {
+    font-family: 'IBM Plex Mono', monospace !important;
+    color: #6E4F3A !important;
+    font-size: 0.95rem;
+    line-height: 1.8;
+  }
+  .swagger-ui .info strong {
+    color: #4A3222 !important;
+  }
+  .swagger-ui .info h3 {
+    font-family: 'Space Mono', monospace !important;
+    color: #5C4033 !important;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+  }
+
+  /* Endpoint blocks & tags */
+  .swagger-ui .opblock-tag {
+    font-family: 'Space Mono', monospace !important;
+    font-size: 1.4rem !important;
+    color: #5C4033 !important;
+    border-bottom: 1px solid #87CEEB !important;
+  }
+  .swagger-ui .opblock.opblock-get {
+    background: rgba(135, 206, 235, 0.16) !important;
+    border: 1px solid #87CEEB !important;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(92, 64, 51, 0.05);
+  }
+  .swagger-ui .opblock.opblock-get .opblock-summary {
+    border-bottom-color: #87CEEB !important;
+  }
+  .swagger-ui .opblock.opblock-get .opblock-summary-method {
+    font-family: 'JetBrains Mono', monospace !important;
+    background: #87CEEB !important;
+    color: #4A3222 !important;
+    font-weight: 700;
+    border-radius: 4px;
+  }
+  .swagger-ui .opblock .opblock-summary-path {
+    font-family: 'JetBrains Mono', monospace !important;
+    color: #4A3222 !important;
+    font-weight: 600;
+  }
+  .swagger-ui .opblock .opblock-summary-description,
+  .swagger-ui .tab li,
+  .swagger-ui table thead tr th,
+  .swagger-ui .response-col_status,
+  .swagger-ui .response-col_description,
+  .swagger-ui code {
+    font-family: 'IBM Plex Mono', monospace !important;
+    color: #5C4033 !important;
+  }
+  .swagger-ui code {
+    background: rgba(135, 206, 235, 0.25) !important; /* Clean Sky Blue pill instead of pink */
+    border-radius: 4px;
+    padding: 2px 5px;
+  }
+
+  /* Code blocks, cURL & JSON responses (Fixes default pink syntax highlight) */
+  .swagger-ui pre.microlight,
+  .swagger-ui .curl-command pre {
+    font-family: 'JetBrains Mono', 'Noto Nastaliq Urdu', monospace !important;
+    background-color: #4A3222 !important; /* Deep Wood Brown container */
+    color: #F0F8FF !important; /* Crisp Alice Blue default text */
+    border: 1px solid #87CEEB !important;
+    border-radius: 6px;
+    padding: 16px !important;
+    line-height: 1.75 !important;
+  }
+  .swagger-ui pre.microlight span,
+  .swagger-ui .curl-command pre span {
+    background: transparent !important; /* Removes any pink/white span background */
+    color: #F0F8FF !important; /* Alice Blue for all strings & poetry */
+  }
+  .swagger-ui pre.microlight .hljs-attr {
+    color: #87CEEB !important; /* Sky Blue for JSON keys ("poem_id", "urdu", etc.) */
+    font-weight: 600;
+  }
+  .swagger-ui pre.microlight .hljs-number,
+  .swagger-ui pre.microlight .hljs-literal {
+    color: #FFB6C1 !important; /* Soft Light Pink only for numbers/booleans */
+    font-weight: 700;
+  }
+
+  /* Buttons & Schemas */
+  .swagger-ui .btn {
+    font-family: 'JetBrains Mono', monospace !important;
+  }
+  .swagger-ui .btn.try-out__btn {
+    background-color: #F0F8FF !important;
+    border-color: #5C4033 !important;
+    color: #5C4033 !important;
+  }
+  .swagger-ui .btn.try-out__btn:hover {
+    background-color: #FFB6C1 !important;
+  }
+  .swagger-ui .btn.execute {
+    background-color: #87CEEB !important;
+    color: #4A3222 !important;
+    border: 1px solid #5C4033 !important;
+    font-weight: 700;
+  }
+  .swagger-ui section.models {
+    background-color: rgba(135, 206, 235, 0.1) !important;
+    border-color: #87CEEB !important;
+    border-radius: 8px;
+  }
+  .swagger-ui section.models h4 {
+    font-family: 'Space Mono', monospace !important;
+    color: #5C4033 !important;
+  }
+</style>

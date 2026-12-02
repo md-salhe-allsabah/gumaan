@@ -1,0 +1,11 @@
+{
+    "poem_id": 123,
+    "poem_title": "Khudii Ho Ilm Se Mohkam To Gairat E Jibriil",
+    "poet_id": 3,
+    "poet": "Allama Iqbal",
+    "poem": {
+        "hindi": "ख़ुदी हो इल्म से मोहकम तो ग़ैरत-ए-जिब्रील \nअगर हो इश्क़ से मोहकम तो सूर-ए-इस्राफ़ील \nअज़ाब-ए-दानिश-ए-हाज़िर से बा-ख़बर हूँ मैं \nकि मैं इस आग में डाला गया हूँ मिस्ल-ए-ख़लील \nफ़रेब-ख़ुर्दा-ए-मंज़िल है कारवाँ वर्ना \nज़ियादा राहत-ए-मंज़िल से है नशात-ए-रहील \nनज़र नहीं तो मिरे हल्क़ा-ए-सुख़न में न बैठ \nकि नुक्ता-हा-ए-ख़ुदी हैं मिसाल-ए-तेग़-ए-असील \nमुझे वो दर्स-ए-फ़रंग आज याद आते हैं \nकहाँ हुज़ूर की लज़्ज़त कहाँ हिजाब-ए-दलील \nअँधेरी शब है जुदा अपने क़ाफ़िले से है तू \nतिरे लिए है मिरा शोला-ए-नवा क़िंदील \nग़रीब ओ सादा ओ रंगीं है दस्तान-ए-हरम \nनिहायत इस की हुसैन इब्तिदा है इस्माईल",
+        "urdu": "خودی ہو علم سے محکم تو غیرت جبریل \nاگر ہو عشق سے محکم تو صور اسرافیل \nعذاب دانش حاضر سے با خبر ہوں میں \nکہ میں اس آگ میں ڈالا گیا ہوں مثل خلیل \nفریب خوردۂ منزل ہے کارواں ورنہ \nزیادہ راحت منزل سے ہے نشاط رحیل \nنظر نہیں تو مرے حلقۂ سخن میں نہ بیٹھ \nکہ نکتہ ہائے خودی ہیں مثال تیغ اصیل \nمجھے وہ درس فرنگ آج یاد آتے ہیں \nکہاں حضور کی لذت کہاں حجاب دلیل \nاندھیری شب ہے جدا اپنے قافلے سے ہے تو \nترے لیے ہے مرا شعلۂ نوا قندیل \nغریب و سادہ و رنگیں ہے داستان حرم \nنہایت اس کی حسین ابتدا ہے اسماعیل",
+        "english": "ḳhudī ho ilm se mohkam to ġhairat-e-jibrīl \nagar ho ishq se mohkam to sūr-e-isrāfīl \nazāb-e-dānish-e-hāzir se bā-ḳhabar huuñ maiñ \nki maiñ is aag meñ Daalā gayā huuñ misl-e-ḳhalīl \nfareb-ḳhurda-e-manzil hai kārvāñ varna \nziyāda rāhat-e-manzil se hai nashāt-e-rahīl \nnazar nahīñ to mire halqa-e-suḳhan meñ na baiTh \nki nukta-hā-e-ḳhudī haiñ misāl-e-teġh-e-asīl \nmujhe vo dars-e-farñg aaj yaad aate haiñ \nkahāñ huzūr kī lazzat kahāñ hijāb-e-dalīl \nañdherī shab hai judā apne qāfile se hai tū \ntire liye hai mirā shola-e-navā qindīl \nġharīb o saada o rañgīñ hai dāstān-e-haram \nnihāyat is kī husain ibtidā hai ismā.īl"
+    }
+}

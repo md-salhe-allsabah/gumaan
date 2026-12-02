@@ -1,0 +1,11 @@
+{
+    "poem_id": 22,
+    "poem_title": "Jab Bhii Dil Khol Ke Roe Honge",
+    "poet_id": 1,
+    "poet": "Ahmad Faraz",
+    "poem": {
+        "hindi": "जब भी दिल खोल के रोए होंगे \nलोग आराम से सोए होंगे \nबाज़ औक़ात ब-मजबूरी-ए-दिल \nहम तो क्या आप भी रोए होंगे \nसुब्ह तक दस्त-ए-सबा ने क्या क्या \nफूल काँटों में पिरोए होंगे \nवो सफ़ीने जिन्हें तूफ़ाँ न मिले \nना-ख़ुदाओं ने डुबोए होंगे \nरात भर हँसते हुए तारों ने \nउन के आरिज़ भी भिगोए होंगे \nक्या अजब है वो मिले भी हों 'फ़राज़' \nहम किसी ध्यान में खोए होंगे",
+        "urdu": "جب بھی دل کھول کے روئے ہوں گے \nلوگ آرام سے سوئے ہوں گے \nبعض اوقات بہ مجبوریٔ دل \nہم تو کیا آپ بھی روئے ہوں گے \nصبح تک دست صبا نے کیا کیا \nپھول کانٹوں میں پروئے ہوں گے \nوہ سفینے جنہیں طوفاں نہ ملے \nناخداؤں نے ڈبوئے ہوں گے \nرات بھر ہنستے ہوئے تاروں نے \nان کے عارض بھی بھگوئے ہوں گے \nکیا عجب ہے وہ ملے بھی ہوں فرازؔ \nہم کسی دھیان میں کھوئے ہوں گے",
+        "english": "jab bhī dil khol ke ro.e hoñge \nlog ārām se so.e hoñge \nba.az auqāt ba-majbūrī-e-dil \nham to kyā aap bhī ro.e hoñge \nsub.h tak dast-e-sabā ne kyā kyā \nphuul kāñToñ meñ piro.e hoñge \nvo safīne jinheñ tūfāñ na mile \nnā-ḳhudāoñ ne Dubo.e hoñge \nraat bhar hañste hue tāroñ ne \nun ke aariz bhī bhigo.e hoñge \nkyā ajab hai vo mile bhī hoñ 'farāz' \nham kisī dhyān meñ kho.e hoñge"
+    }
+}

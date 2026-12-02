@@ -1,0 +1,457 @@
+{
+    "poet_id": 9,
+    "poet_name": "Faiz Ahmad Faiz",
+    "poem_counts": 50,
+    "poems": [
+        {
+            "poem_id": 286,
+            "poem_title": "Aae Kuchh Abr Kuchh Sharaab Aae",
+            "poem": {
+                "hindi": "आए कुछ अब्र कुछ शराब आए \nइस के बा'द आए जो अज़ाब आए \nबाम-ए-मीना से माहताब उतरे \nदस्त-ए-साक़ी में आफ़्ताब आए \nहर रग-ए-ख़ूँ में फिर चराग़ाँ हो \nसामने फिर वो बे-नक़ाब आए \nउम्र के हर वरक़ पे दिल की नज़र \nतेरी मेहर-ओ-वफ़ा के बाब आए \nकर रहा था ग़म-ए-जहाँ का हिसाब \nआज तुम याद बे-हिसाब आए \nन गई तेरे ग़म की सरदारी \nदिल में यूँ रोज़ इंक़लाब आए \nजल उठे बज़्म-ए-ग़ैर के दर-ओ-बाम \nजब भी हम ख़ानुमाँ-ख़राब आए \nइस तरह अपनी ख़ामुशी गूँजी \nगोया हर सम्त से जवाब आए \n'फ़ैज़' थी राह सर-ब-सर मंज़िल \nहम जहाँ पहुँचे कामयाब आए",
+                "urdu": "آئے کچھ ابر کچھ شراب آئے \nاس کے بعد آئے جو عذاب آئے \nبام مینا سے ماہتاب اترے \nدست ساقی میں آفتاب آئے \nہر رگ خوں میں پھر چراغاں ہو \nسامنے پھر وہ بے نقاب آئے \nعمر کے ہر ورق پہ دل کی نظر \nتیری مہر و وفا کے باب آئے \nکر رہا تھا غم جہاں کا حساب \nآج تم یاد بے حساب آئے \nنہ گئی تیرے غم کی سرداری \nدل میں یوں روز انقلاب آئے \nجل اٹھے بزم غیر کے در و بام \nجب بھی ہم خانماں خراب آئے \nاس طرح اپنی خامشی گونجی \nگویا ہر سمت سے جواب آئے \nفیضؔ تھی راہ سر بسر منزل \nہم جہاں پہنچے کامیاب آئے",
+                "english": "aa.e kuchh abr kuchh sharāb aa.e \nis ke ba.ad aa.e jo azaab aa.e \nbām-e-mīnā se māhtāb utre \ndast-e-sāqī meñ āftāb aa.e \nhar rag-e-ḳhūñ meñ phir charāġhāñ ho \nsāmne phir vo be-naqāb aa.e \numr ke har varaq pe dil kī nazar \nterī mehr-o-vafā ke baab aa.e \nkar rahā thā ġham-e-jahāñ kā hisāb \naaj tum yaad be-hisāb aa.e \nna ga.ī tere ġham kī sardārī \ndil meñ yuuñ roz inqalāb aa.e \njal uThe bazm-e-ġhair ke dar-o-bām \njab bhī ham ḳhānumāñ-ḳharāb aa.e \nis tarah apnī ḳhāmushī gūñjī \ngoyā har samt se javāb aa.e \n'faiz' thī raah sar-ba-sar manzil \nham jahāñ pahuñche kāmyāb aa.e"
+            }
+        },
+        {
+            "poem_id": 287,
+            "poem_title": "Aaj Yuun Mauj Dar Mauj Gam Tham Gayaa Is Tarah Gam Zadon Ko Qaraar Aa Gayaa",
+            "poem": {
+                "hindi": "आज यूँ मौज-दर-मौज ग़म थम गया इस तरह ग़म-ज़दों को क़रार आ गया \nजैसे ख़ुश-बू-ए-ज़ुल्फ़-ए-बहार आ गई जैसे पैग़ाम-ए-दीदार-ए-यार आ गया \nजिस की दीद-ओ-तलब वहम समझे थे हम रू-ब-रू फिर सर-ए-रहगुज़ार आ गया \nसुब्ह-ए-फ़र्दा को फिर दिल तरसने लगा उम्र-ए-रफ़्ता तिरा ए'तिबार आ गया \nरुत बदलने लगी रंग-ए-दिल देखना रंग-ए-गुलशन से अब हाल खुलता नहीं \nज़ख़्म छलका कोई या कोई गुल खिला अश्क उमडे कि अब्र-ए-बहार आ गया \nख़ून-ए-उश्शाक़ से जाम भरने लगे दिल सुलगने लगे दाग़ जलने लगे \nमहफ़िल-ए-दर्द फिर रंग पर आ गई फिर शब-ए-आरज़ू पर निखार आ गया \nसरफ़रोशी के अंदाज़ बदले गए दावत-ए-क़त्ल पर मक़्तल-ए-शहर में \nडाल कर कोई गर्दन में तौक़ आ गया लाद कर कोई काँधे पे दार आ गया \n'फ़ैज़' क्या जानिए यार किस आस पर मुंतज़िर हैं कि लाएगा कोई ख़बर \nमय-कशों पर हुआ मोहतसिब मेहरबाँ दिल-फ़िगारों पे क़ातिल को प्यार आ गया",
+                "urdu": "آج یوں موج در موج غم تھم گیا اس طرح غم زدوں کو قرار آ گیا \nجیسے خوشبوئے زلف بہار آ گئی جیسے پیغام دیدار یار آ گیا \nجس کی دید و طلب وہم سمجھے تھے ہم رو بہ رو پھر سر رہ گزار آ گیا \nصبح فردا کو پھر دل ترسنے لگا عمر رفتہ ترا اعتبار آ گیا \nرت بدلنے لگی رنگ دل دیکھنا رنگ گلشن سے اب حال کھلتا نہیں \nزخم چھلکا کوئی یا کوئی گل کھلا اشک امڈے کہ ابر بہار آ گیا \nخون عشاق سے جام بھرنے لگے دل سلگنے لگے داغ جلنے لگے \nمحفل درد پھر رنگ پر آ گئی پھر شب آرزو پر نکھار آ گیا \nسرفروشی کے انداز بدلے گئے دعوت قتل پر مقتل شہر میں \nڈال کر کوئی گردن میں طوق آ گیا لاد کر کوئی کاندھے پہ دار آ گیا \nفیضؔ کیا جانیے یار کس آس پر منتظر ہیں کہ لائے گا کوئی خبر \nمے کشوں پر ہوا محتسب مہرباں دل فگاروں پہ قاتل کو پیار آ گیا",
+                "english": "aaj yuuñ mauj-dar-mauj ġham tham gayā is tarah ġham-zadoñ ko qarār aa gayā \njaise ḳhush-bū-e-zulf-e-bahār aa ga.ī jaise paiġhām-e-dīdār-e-yār aa gayā \njis kī dīd-o-talab vahm samjhe the ham rū-ba-rū phir sar-e-rahguzār aa gayā \nsub.h-e-fardā ko phir dil tarasne lagā umr-e-rafta tirā e'tibār aa gayā \nrut badalne lagī rañg-e-dil dekhnā rañg-e-gulshan se ab haal khultā nahīñ \nzaḳhm chhalkā koī yā koī gul khilā ashk umDe ki abr-e-bahār aa gayā \nḳhūn-e-ushshāq se jaam bharne lage dil sulagne lage daaġh jalne lage \nmahfil-e-dard phir rañg par aa ga.ī phir shab-e-ārzū par nikhār aa gayā \nsarfaroshī ke andāz badle ga.e dāvat-e-qatl par maqtal-e-shahr meñ \nDaal kar koī gardan meñ tauq aa gayā laad kar koī kāñdhe pe daar aa gayā \n'faiz' kyā jāniye yaar kis aas par muntazir haiñ ki lā.egā koī ḳhabar \nmai-kashoñ par huā mohtasib mehrbāñ dil-figāroñ pe qātil ko pyaar aa gayā"
+            }
+        },
+        {
+            "poem_id": 288,
+            "poem_title": "Aap Kii Yaad Aatii Rahii Raat Bhar",
+            "poem": {
+                "hindi": "''आप की याद आती रही रात भर'' \nचाँदनी दिल दुखाती रही रात भर \nगाह जलती हुई गाह बुझती हुई \nशम-ए-ग़म झिलमिलाती रही रात भर \nकोई ख़ुशबू बदलती रही पैरहन \nकोई तस्वीर गाती रही रात भर \nफिर सबा साया-ए-शाख़-ए-गुल के तले \nकोई क़िस्सा सुनाती रही रात भर \nजो न आया उसे कोई ज़ंजीर-ए-दर \nहर सदा पर बुलाती रही रात भर \nएक उम्मीद से दिल बहलता रहा \nइक तमन्ना सताती रही रात भर",
+                "urdu": "''آپ کی یاد آتی رہی رات بھر'' \nچاندنی دل دکھاتی رہی رات بھر \nگاہ جلتی ہوئی گاہ بجھتی ہوئی \nشمع غم جھلملاتی رہی رات بھر \nکوئی خوشبو بدلتی رہی پیرہن \nکوئی تصویر گاتی رہی رات بھر \nپھر صبا سایۂ شاخ گل کے تلے \nکوئی قصہ سناتی رہی رات بھر \nجو نہ آیا اسے کوئی زنجیر در \nہر صدا پر بلاتی رہی رات بھر \nایک امید سے دل بہلتا رہا \nاک تمنا ستاتی رہی رات بھر",
+                "english": "''aap kī yaad aatī rahī raat bhar'' \nchāñdnī dil dukhātī rahī raat bhar \ngaah jaltī huī gaah bujhtī huī \nsham-e-ġham jhilmilātī rahī raat bhar \nkoī ḳhushbū badaltī rahī pairahan \nkoī tasvīr gaatī rahī raat bhar \nphir sabā sāya-e-shāḳh-e-gul ke tale \nkoī qissa sunātī rahī raat bhar \njo na aayā use koī zanjīr-e-dar \nhar sadā par bulātī rahī raat bhar \nek ummīd se dil bahaltā rahā \nik tamannā satātī rahī raat bhar"
+            }
+        },
+        {
+            "poem_id": 289,
+            "poem_title": "Ab Jo Koii Puuchhe Bhii To Us Se Kyaa Sharh E Haalaat Karen",
+            "poem": {
+                "hindi": "अब जो कोई पूछे भी तो उस से क्या शरह-ए-हालात करें \nदिल ठहरे तो दर्द सुनाएँ दर्द थमे तो बात करें \nशाम हुई फिर जोश-ए-क़दह ने बज़्म-ए-हरीफ़ाँ रौशन की \nघर को आग लगाएँ हम भी रौशन अपनी रात करें \nक़त्ल-ए-दिल-ओ-जाँ अपने सर है अपना लहू अपनी गर्दन पे \nमोहर-ब-लब बैठे हैं किस का शिकवा किस के साथ करें \nहिज्र में शब भर दर्द-ओ-तलब के चाँद सितारे साथ रहे \nसुब्ह की वीरानी में यारो कैसे बसर औक़ात करें",
+                "urdu": "اب جو کوئی پوچھے بھی تو اس سے کیا شرح حالات کریں \nدل ٹھہرے تو درد سنائیں درد تھمے تو بات کریں \nشام ہوئی پھر جوش قدح نے بزم حریفاں روشن کی \nگھر کو آگ لگائیں ہم بھی روشن اپنی رات کریں \nقتل دل و جاں اپنے سر ہے اپنا لہو اپنی گردن پہ \nمہر بہ لب بیٹھے ہیں کس کا شکوہ کس کے ساتھ کریں \nہجر میں شب بھر درد و طلب کے چاند ستارے ساتھ رہے \nصبح کی ویرانی میں یارو کیسے بسر اوقات کریں",
+                "english": "ab jo koī pūchhe bhī to us se kyā sharh-e-hālāt kareñ \ndil Thahre to dard sunā.eñ dard thame to baat kareñ \nshaam huī phir josh-e-qadah ne bazm-e-harīfāñ raushan kī \nghar ko aag lagā.eñ ham bhī raushan apnī raat kareñ \nqatl-e-dil-o-jāñ apne sar hai apnā lahū apnī gardan pe \nmohr-ba-lab baiThe haiñ kis kā shikva kis ke saath kareñ \nhijr meñ shab bhar dard-o-talab ke chāñd sitāre saath rahe \nsub.h kī vīrānī meñ yaaro kaise basar auqāt kareñ"
+            }
+        },
+        {
+            "poem_id": 290,
+            "poem_title": "Ab Ke Baras Dastuur E Sitam Men Kyaa Kyaa Baab Iizaad Hue",
+            "poem": {
+                "hindi": "अब के बरस दस्तूर-ए-सितम में क्या क्या बाब ईज़ाद हुए \nजो क़ातिल थे मक़्तूल हुए जो सैद थे अब सय्याद हुए \nपहले भी ख़िज़ाँ में बाग़ उजड़े पर यूँ नहीं जैसे अब के बरस \nसारे बूटे पत्ता पत्ता रविश रविश बर्बाद हुए \nपहले भी तवाफ़-ए-शम्-ए-वफ़ा थी रस्म मोहब्बत वालों की \nहम तुम से पहले भी यहाँ 'मंसूर' हुए 'फ़रहाद' हुए \nइक गुल के मुरझाने पर क्या गुलशन में कोहराम मचा \nइक चेहरा कुम्हला जाने से कितने दिल नाशाद हुए \n'फ़ैज़' न हम 'यूसुफ़' न कोई 'याक़ूब' जो हम को याद करे \nअपनी क्या कनआँ में रहे या मिस्र में जा आबाद हुए",
+                "urdu": "اب کے برس دستور ستم میں کیا کیا باب ایزاد ہوئے \nجو قاتل تھے مقتول ہوئے جو صید تھے اب صیاد ہوئے \nپہلے بھی خزاں میں باغ اجڑے پر یوں نہیں جیسے اب کے برس \nسارے بوٹے پتہ پتہ روش روش برباد ہوئے \nپہلے بھی طواف شمع وفا تھی رسم محبت والوں کی \nہم تم سے پہلے بھی یہاں منصورؔ ہوئے فرہادؔ ہوئے \nاک گل کے مرجھانے پر کیا گلشن میں کہرام مچا \nاک چہرہ کمھلا جانے سے کتنے دل ناشاد ہوئے \nفیضؔ نہ ہم یوسفؔ نہ کوئی یعقوبؔ جو ہم کو یاد کرے \nاپنی کیا کنعاں میں رہے یا مصر میں جا آباد ہوئے",
+                "english": "ab ke baras dastūr-e-sitam meñ kyā kyā baab īzād hue \njo qātil the maqtūl hue jo said the ab sayyād hue \npahle bhī ḳhizāñ meñ baaġh ujḌe par yuuñ nahīñ jaise ab ke baras \nsaare buuTe patta patta ravish ravish barbād hue \npahle bhī tavāf-e-sham-e-vafā thī rasm mohabbat vāloñ kī \nham tum se pahle bhī yahāñ 'mansūr' hue 'farhād' hue \nik gul ke murjhāne par kyā gulshan meñ kohrām machā \nik chehra kumhlā jaane se kitne dil nāshād hue \n'faiz' na ham 'yūsuf' na koī 'yāqūb' jo ham ko yaad kare \napnī kyā kan.āñ meñ rahe yā misr meñ jā ābād hue"
+            }
+        },
+        {
+            "poem_id": 291,
+            "poem_title": "Ab Vahii Harf E Junuun Sab Kii Zabaan Thahrii Hai",
+            "poem": {
+                "hindi": "अब वही हर्फ़-ए-जुनूँ सब की ज़बाँ ठहरी है \nजो भी चल निकली है वो बात कहाँ ठहरी है \nआज तक शैख़ के इकराम में जो शय थी हराम \nअब वही दुश्मन-ए-दीं राहत-ए-जाँ ठहरी है \nहै ख़बर गर्म कि फिरता है गुरेज़ाँ नासेह \nगुफ़्तुगू आज सर-ए-कू-ए-बुताँ ठहरी है \nहै वही आरिज़-ए-लैला वही शीरीं का दहन \nनिगह-ए-शौक़ घड़ी भर को जहाँ ठहरी है \nवस्ल की शब थी तो किस दर्जा सुबुक गुज़री थी \nहिज्र की शब है तो क्या सख़्त गिराँ ठहरी है \nबिखरी इक बार तो हाथ आई है कब मौज-ए-शमीम \nदिल से निकली है तो कब लब पे फ़ुग़ाँ ठहरी है \nदस्त-ए-सय्याद भी आजिज़ है कफ़-ए-गुल-चीं भी \nबू-ए-गुल ठहरी न बुलबुल की ज़बाँ ठहरी है \nआते आते यूँही दम भर को रुकी होगी बहार \nजाते जाते यूँही पल भर को ख़िज़ाँ ठहरी है \nहम ने जो तर्ज़-ए-फ़ुग़ाँ की है क़फ़स में ईजाद \n'फ़ैज़' गुलशन में वही तर्ज़-ए-बयाँ ठहरी है",
+                "urdu": "اب وہی حرف جنوں سب کی زباں ٹھہری ہے \nجو بھی چل نکلی ہے وہ بات کہاں ٹھہری ہے \nآج تک شیخ کے اکرام میں جو شے تھی حرام \nاب وہی دشمن دیں راحت جاں ٹھہری ہے \nہے خبر گرم کہ پھرتا ہے گریزاں ناصح \nگفتگو آج سر کوئے بتاں ٹھہری ہے \nہے وہی عارض لیلیٰ وہی شیریں کا دہن \nنگہ شوق گھڑی بھر کو جہاں ٹھہری ہے \nوصل کی شب تھی تو کس درجہ سبک گزری تھی \nہجر کی شب ہے تو کیا سخت گراں ٹھہری ہے \nبکھری اک بار تو ہاتھ آئی ہے کب موج شمیم \nدل سے نکلی ہے تو کب لب پہ فغاں ٹھہری ہے \nدست صیاد بھی عاجز ہے کف گلچیں بھی \nبوئے گل ٹھہری نہ بلبل کی زباں ٹھہری ہے \nآتے آتے یوں ہی دم بھر کو رکی ہوگی بہار \nجاتے جاتے یوں ہی پل بھر کو خزاں ٹھہری ہے \nہم نے جو طرز فغاں کی ہے قفس میں ایجاد \nفیضؔ گلشن میں وہی طرز بیاں ٹھہری ہے",
+                "english": "ab vahī harf-e-junūñ sab kī zabāñ Thahrī hai \njo bhī chal niklī hai vo baat kahāñ Thahrī hai \naaj tak shaiḳh ke ikrām meñ jo shai thī harām \nab vahī dushman-e-dīñ rāhat-e-jāñ Thahrī hai \nhai ḳhabar garm ki phirtā hai gurezāñ nāseh \nguftugū aaj sar-e-kū-e-butāñ Thahrī hai \nhai vahī āriz-e-lailā vahī shīrīñ kā dahan \nnigah-e-shauq ghaḌī bhar ko jahāñ Thahrī hai \nvasl kī shab thī to kis darja subuk guzrī thī \nhijr kī shab hai to kyā saḳht girāñ Thahrī hai \nbikhrī ik baar to haath aa.ī hai kab mauj-e-shamīm \ndil se niklī hai to kab lab pe fuġhāñ Thahrī hai \ndast-e-sayyād bhī aajiz hai kaf-e-gul-chīñ bhī \nbū-e-gul Thahrī na bulbul kī zabāñ Thahrī hai \naate aate yūñhī dam bhar ko rukī hogī bahār \njaate jaate yūñhī pal bhar ko ḳhizāñ Thahrī hai \nham ne jo tarz-e-fuġhāñ kī hai qafas meñ ījād \n'faiz' gulshan meñ vahī tarz-e-bayāñ Thahrī hai"
+            }
+        },
+        {
+            "poem_id": 292,
+            "poem_title": "Baat Bas Se Nikal Chalii Hai",
+            "poem": {
+                "hindi": "बात बस से निकल चली है \nदिल की हालत सँभल चली है \nअब जुनूँ हद से बढ़ चला है \nअब तबीअ'त बहल चली है \nअश्क ख़ूनाब हो चले हैं \nग़म की रंगत बदल चली है \nया यूँही बुझ रही हैं शमएँ \nया शब-ए-हिज्र टल चली है \nलाख पैग़ाम हो गए हैं \nजब सबा एक पल चली है \nजाओ अब सो रहो सितारो \nदर्द की रात ढल चली है",
+                "urdu": "بات بس سے نکل چلی ہے \nدل کی حالت سنبھل چلی ہے \nاب جنوں حد سے بڑھ چلا ہے \nاب طبیعت بہل چلی ہے \nاشک خوناب ہو چلے ہیں \nغم کی رنگت بدل چلی ہے \nیا یوں ہی بجھ رہی ہیں شمعیں \nیا شب ہجر ٹل چلی ہے \nلاکھ پیغام ہو گئے ہیں \nجب صبا ایک پل چلی ہے \nجاؤ اب سو رہو ستارو \nدرد کی رات ڈھل چلی ہے",
+                "english": "baat bas se nikal chalī hai \ndil kī hālat sambhal chalī hai \nab junūñ had se baḌh chalā hai \nab tabī.at bahal chalī hai \nashk ḳhūnāb ho chale haiñ \nġham kī rañgat badal chalī hai \nyā yūñhī bujh rahī haiñ sham.eñ \nyā shab-e-hijr Tal chalī hai \nlaakh paiġhām ho ga.e haiñ \njab sabā ek pal chalī hai \njaao ab so raho sitāro \ndard kī raat Dhal chalī hai"
+            }
+        },
+        {
+            "poem_id": 293,
+            "poem_title": "Chaand Nikle Kisii Jaanib Tirii Zebaaii Kaa",
+            "poem": {
+                "hindi": "चाँद निकले किसी जानिब तिरी ज़ेबाई का \nरंग बदले किसी सूरत शब-ए-तन्हाई का \nदौलत-ए-लब से फिर ऐ ख़ुसरव-ए-शीरीं-दहनाँ \nआज अर्ज़ां हो कोई हर्फ़ शनासाई का \nगर्मी-ए-रश्क से हर अंजुमन-ए-गुल-बदनाँ \nतज़्किरा छेड़े तिरी पैरहन-आराई का \nसेहन-ए-गुलशन में कभी ऐ शह-ए-शमशाद-क़दाँ \nफिर नज़र आए सलीक़ा तिरी रानाई का \nएक बार और मसीहा-ए-दिल-ए-दिल-ज़दगाँ \nकोई वा'दा कोई इक़रार मसीहाई का \nदीदा ओ दिल को सँभालो कि सर-ए-शाम-ए-फ़िराक़ \nसाज़-ओ-सामान बहम पहुँचा है रुस्वाई का",
+                "urdu": "چاند نکلے کسی جانب تری زیبائی کا \nرنگ بدلے کسی صورت شب تنہائی کا \nدولت لب سے پھر اے خسرو شیریں دہناں \nآج ارزاں ہو کوئی حرف شناسائی کا \nگرمئی رشک سے ہر انجمن گل بدناں \nتذکرہ چھیڑے تری پیرہن آرائی کا \nصحن گلشن میں کبھی اے شہ شمشاد قداں \nپھر نظر آئے سلیقہ تری رعنائی کا \nایک بار اور مسیحائے دل دل زدگاں \nکوئی وعدہ کوئی اقرار مسیحائی کا \nدیدہ و دل کو سنبھالو کہ سر شام فراق \nساز و سامان بہم پہنچا ہے رسوائی کا",
+                "english": "chāñd nikle kisī jānib tirī zebā.ī kā \nrañg badle kisī sūrat shab-e-tanhā.ī kā \ndaulat-e-lab se phir ai ḳhusrav-e-shīrīñ-dahanāñ \naaj arzāñ ho koī harf shanāsā.ī kā \ngarmi-e-rashk se har anjuman-e-gul-badanāñ \ntazkira chheḌe tirī pairahan-ārā.ī kā \nsehn-e-gulshan meñ kabhī ai shah-e-shamshād-qadāñ \nphir nazar aa.e salīqa tirī ra.anā.ī kā \nek baar aur masīhā-e-dil-e-dil-zadagāñ \nkoī va.ada koī iqrār masīhā.ī kā \ndiida o dil ko sambhālo ki sar-e-shām-e-firāq \nsāz-o-sāmān baham pahuñchā hai rusvā.ī kā"
+            }
+        },
+        {
+            "poem_id": 294,
+            "poem_title": "Chashm E Maiguun Zaraa Idhar Kar De",
+            "poem": {
+                "hindi": "चश्म-ए-मयगूँ ज़रा इधर कर दे \nदस्त-ए-क़ुदरत को बे-असर कर दे \nतेज़ है आज दर्द-ए-दिल साक़ी \nतल्ख़ी-ए-मय को तेज़-तर कर दे \nजोश-ए-वहशत है तिश्ना-काम अभी \nचाक-ए-दामन को ता जिगर कर दे \nमेरी क़िस्मत से खेलने वाले \nमुझ को क़िस्मत से बे-ख़बर कर दे \nलुट रही है मिरी मता-ए-नियाज़ \nकाश वो इस तरफ़ नज़र कर दे \n'फ़ैज़' तकमील-ए-आरज़ू मालूम \nहो सके तो यूँही बसर कर दे",
+                "urdu": "چشم میگوں ذرا ادھر کر دے \nدست قدرت کو بے اثر کر دے \nتیز ہے آج درد دل ساقی \nتلخی مے کو تیز تر کر دے \nجوش وحشت ہے تشنہ کام ابھی \nچاک دامن کو تا جگر کر دے \nمیری قسمت سے کھیلنے والے \nمجھ کو قسمت سے بے خبر کر دے \nلٹ رہی ہے مری متاع نیاز \nکاش وہ اس طرف نظر کر دے \nفیضؔ تکمیل آرزو معلوم \nہو سکے تو یوں ہی بسر کر دے",
+                "english": "chashm-e-maigūñ zarā idhar kar de \ndast-e-qudrat ko be-asar kar de \ntez hai aaj dard-e-dil saaqī \ntalḳhi-e-mai ko tez-tar kar de \njosh-e-vahshat hai tishna-kām abhī \nchāk-e-dāman ko tā jigar kar de \nmerī qismat se khelne vaale \nmujh ko qismat se be-ḳhabar kar de \nluT rahī hai mirī matā-e-niyāz \nkaash vo is taraf nazar kar de \n'faiz' takmīl-e-ārzū mālūm \nho sake to yūñhī basar kar de"
+            }
+        },
+        {
+            "poem_id": 295,
+            "poem_title": "Darbaar Men Ab Satvat E Shaahii Kii Alaamat",
+            "poem": {
+                "hindi": "दरबार में अब सतवत-ए-शाही की अलामत \nदरबाँ का असा है कि मुसन्निफ़ का क़लम है \nआवारा है फिर कोह-ए-निदा पर जो बशारत \nतम्हीद-ए-मसर्रत है कि तूल-ए-शब-ए-ग़म है \nजिस धज्जी को गलियों में लिए फिरते हैं तिफ़्लाँ \nये मेरा गरेबाँ है कि लश्कर का अलम है \nजिस नूर से है शहर की दीवार दरख़्शाँ \nये ख़ून-ए-शहीदाँ है कि ज़र-ख़ाना-ए-जम है \nहल्क़ा किए बैठे रहो इक शम्अ को यारो \nकुछ रौशनी बाक़ी तो है हर-चंद कि कम है",
+                "urdu": "دربار میں اب سطوت شاہی کی علامت \nدرباں کا عصا ہے کہ مصنف کا قلم ہے \nآوارہ ہے پھر کوہ ندا پر جو بشارت \nتمہید مسرت ہے کہ طول شب غم ہے \nجس دھجی کو گلیوں میں لیے پھرتے ہیں طفلاں \nیہ میرا گریباں ہے کہ لشکر کا علم ہے \nجس نور سے ہے شہر کی دیوار درخشاں \nیہ خون شہیداں ہے کہ زر خانۂ جم ہے \nحلقہ کیے بیٹھے رہو اک شمع کو یارو \nکچھ روشنی باقی تو ہے ہر چند کہ کم ہے",
+                "english": "darbār meñ ab satvat-e-shāhī kī alāmat \ndarbāñ kā asā hai ki musannif kā qalam hai \nāvāra hai phir koh-e-nidā par jo bashārat \ntamhīd-e-masarrat hai ki tūl-e-shab-e-ġham hai \njis dhajjī ko galiyoñ meñ liye phirte haiñ tiflāñ \nye merā garebāñ hai ki lashkar kā alam hai \njis nuur se hai shahr kī dīvār daraḳhshāñ \nye ḳhūn-e-shahīdāñ hai ki zar-ḳhāna-e-jam hai \nhalqa kiye baiThe raho ik sham.a ko yaaro \nkuchh raushnī baaqī to hai har-chand ki kam hai"
+            }
+        },
+        {
+            "poem_id": 296,
+            "poem_title": "Dil Men Ab Yuun Tire Bhuule Hue Gam Aate Hain",
+            "poem": {
+                "hindi": "दिल में अब यूँ तिरे भूले हुए ग़म आते हैं \nजैसे बिछड़े हुए काबे में सनम आते हैं \nएक इक कर के हुए जाते हैं तारे रौशन \nमेरी मंज़िल की तरफ़ तेरे क़दम आते हैं \nरक़्स-ए-मय तेज़ करो साज़ की लय तेज़ करो \nसू-ए-मय-ख़ाना सफ़ीरान-ए-हरम आते हैं \nकुछ हमीं को नहीं एहसान उठाने का दिमाग़ \nवो तो जब आते हैं माइल-ब-करम आते हैं \nऔर कुछ देर न गुज़रे शब-ए-फ़ुर्क़त से कहो \nदिल भी कम दुखता है वो याद भी कम आते हैं",
+                "urdu": "دل میں اب یوں ترے بھولے ہوئے غم آتے ہیں \nجیسے بچھڑے ہوئے کعبہ میں صنم آتے ہیں \nایک اک کر کے ہوئے جاتے ہیں تارے روشن \nمیری منزل کی طرف تیرے قدم آتے ہیں \nرقص مے تیز کرو ساز کی لے تیز کرو \nسوئے مے خانہ سفیران حرم آتے ہیں \nکچھ ہمیں کو نہیں احسان اٹھانے کا دماغ \nوہ تو جب آتے ہیں مائل بہ کرم آتے ہیں \nاور کچھ دیر نہ گزرے شب فرقت سے کہو \nدل بھی کم دکھتا ہے وہ یاد بھی کم آتے ہیں",
+                "english": "dil meñ ab yuuñ tire bhūle hue ġham aate haiñ \njaise bichhḌe hue kaabe meñ sanam aate haiñ \nek ik kar ke hue jaate haiñ taare raushan \nmerī manzil kī taraf tere qadam aate haiñ \nraqs-e-mai tez karo saaz kī lai tez karo \nsū-e-mai-ḳhāna safīrān-e-haram aate haiñ \nkuchh hamīñ ko nahīñ ehsān uThāne kā dimāġh \nvo to jab aate haiñ mā.il-ba-karam aate haiñ \naur kuchh der na guzre shab-e-furqat se kaho \ndil bhī kam dukhtā hai vo yaad bhī kam aate haiñ"
+            }
+        },
+        {
+            "poem_id": 297,
+            "poem_title": "Donon Jahaan Terii Mohabbat Men Haar Ke",
+            "poem": {
+                "hindi": "दोनों जहान तेरी मोहब्बत में हार के \nवो जा रहा है कोई शब-ए-ग़म गुज़ार के \nवीराँ है मय-कदा ख़ुम-ओ-साग़र उदास हैं \nतुम क्या गए कि रूठ गए दिन बहार के \nइक फ़ुर्सत-ए-गुनाह मिली वो भी चार दिन \nदेखे हैं हम ने हौसले पर्वरदिगार के \nदुनिया ने तेरी याद से बेगाना कर दिया \nतुझ से भी दिल-फ़रेब हैं ग़म रोज़गार के \nभूले से मुस्कुरा तो दिए थे वो आज 'फ़ैज़' \nमत पूछ वलवले दिल-ए-ना-कर्दा-कार के",
+                "urdu": "دونوں جہان تیری محبت میں ہار کے \nوہ جا رہا ہے کوئی شب غم گزار کے \nویراں ہے مے کدہ خم و ساغر اداس ہیں \nتم کیا گئے کہ روٹھ گئے دن بہار کے \nاک فرصت گناہ ملی وہ بھی چار دن \nدیکھے ہیں ہم نے حوصلے پروردگار کے \nدنیا نے تیری یاد سے بیگانہ کر دیا \nتجھ سے بھی دل فریب ہیں غم روزگار کے \nبھولے سے مسکرا تو دیے تھے وہ آج فیضؔ \nمت پوچھ ولولے دل ناکردہ کار کے",
+                "english": "donoñ jahān terī mohabbat meñ haar ke \nvo jā rahā hai koī shab-e-ġham guzār ke \nvīrāñ hai mai-kada ḳhum-o-sāġhar udaas haiñ \ntum kyā ga.e ki ruuTh ga.e din bahār ke \nik fursat-e-gunāh milī vo bhī chaar din \ndekhe haiñ ham ne hausle parvardigār ke \nduniyā ne terī yaad se begāna kar diyā \ntujh se bhī dil-fareb haiñ ġham rozgār ke \nbhūle se muskurā to diye the vo aaj 'faiz' \nmat pūchh valvale dil-e-nā-kardā-kār ke"
+            }
+        },
+        {
+            "poem_id": 298,
+            "poem_title": "Garmi E Shauq E Nazaaraa Kaa Asar To Dekho",
+            "poem": {
+                "hindi": "गर्मी-ए-शौक़-ए-नज़ारा का असर तो देखो \nगुल खिले जाते हैं वो साया-ए-तर तो देखो \nऐसे नादाँ भी न थे जाँ से गुज़रने वाले \nनासेहो पंद-गरो राहगुज़र तो देखो \nवो तो वो है तुम्हें हो जाएगी उल्फ़त मुझ से \nइक नज़र तुम मिरे महबूब-ए-नज़र तो देखो \nवो जो अब चाक गरेबाँ भी नहीं करते हैं \nदेखने वालो कभी उन का जिगर तो देखो \nदामन-ए-दर्द को गुलज़ार बना रक्खा है \nआओ इक दिन दिल-ए-पुर-ख़ूँ का हुनर तो देखो \nसुब्ह की तरह झमकता है शब-ए-ग़म का उफ़ुक़ \n'फ़ैज़' ताबिंदगी-ए-दीदा-ए-तर तो देखो",
+                "urdu": "گرمئ شوق نظارہ کا اثر تو دیکھو \nگل کھلے جاتے ہیں وہ سایۂ تر تو دیکھو \nایسے ناداں بھی نہ تھے جاں سے گزرنے والے \nناصحو پند گرو راہ گزر تو دیکھو \nوہ تو وہ ہے تمہیں ہو جائے گی الفت مجھ سے \nاک نظر تم مرے محبوب نظر تو دیکھو \nوہ جو اب چاک گریباں بھی نہیں کرتے ہیں \nدیکھنے والو کبھی ان کا جگر تو دیکھو \nدامن درد کو گلزار بنا رکھا ہے \nآؤ اک دن دل پرخوں کا ہنر تو دیکھو \nصبح کی طرح جھمکتا ہے شب غم کا افق \nفیضؔ تابندگئ دیدۂ تر تو دیکھو",
+                "english": "garmī-e-shauq-e-nazārā kā asar to dekho \ngul khile jaate haiñ vo sāya-e-tar to dekho \naise nādāñ bhī na the jaañ se guzarne vaale \nnāseho pand-garo rāhguzar to dekho \nvo to vo hai tumheñ ho jā.egī ulfat mujh se \nik nazar tum mire mahbūb-e-nazar to dekho \nvo jo ab chaak garebāñ bhī nahīñ karte haiñ \ndekhne vaalo kabhī un kā jigar to dekho \ndāman-e-dard ko gulzār banā rakkhā hai \naao ik din dil-e-pur-ḳhūñ kā hunar to dekho \nsub.h kī tarah jhamaktā hai shab-e-ġham kā ufuq \n'faiz' tābindagi-e-dīda-e-tar to dekho"
+            }
+        },
+        {
+            "poem_id": 299,
+            "poem_title": "Go Sab Ko Baham Saagar O Baada To Nahiin Thaa",
+            "poem": {
+                "hindi": "गो सब को बहम साग़र ओ बादा तो नहीं था \nये शहर उदास इतना ज़ियादा तो नहीं था \nगलियों में फिरा करते थे दो चार दिवाने \nहर शख़्स का सद चाक लबादा तो नहीं था \nमंज़िल को न पहचाने रह-ए-इश्क़ का राही \nनादाँ ही सही ऐसा भी सादा तो नहीं था \nथक कर यूँही पल भर के लिए आँख लगी थी \nसो कर ही न उट्ठें ये इरादा तो नहीं था \nवाइ'ज़ से रह-ओ-रस्म रही रिंद से सोहबत \nफ़र्क़ इन में कोई इतना ज़ियादा तो नहीं था",
+                "urdu": "گو سب کو بہم ساغر و بادہ تو نہیں تھا \nیہ شہر اداس اتنا زیادہ تو نہیں تھا \nگلیوں میں پھرا کرتے تھے دو چار دوانے \nہر شخص کا صد چاک لبادہ تو نہیں تھا \nمنزل کو نہ پہچانے رہ عشق کا راہی \nناداں ہی سہی ایسا بھی سادہ تو نہیں تھا \nتھک کر یوں ہی پل بھر کے لیے آنکھ لگی تھی \nسو کر ہی نہ اٹھیں یہ ارادہ تو نہیں تھا \nواعظ سے رہ و رسم رہی رند سے صحبت \nفرق ان میں کوئی اتنا زیادہ تو نہیں تھا",
+                "english": "go sab ko baham sāġhar o baada to nahīñ thā \nye shahr udaas itnā ziyāda to nahīñ thā \ngaliyoñ meñ phirā karte the do chaar divāne \nhar shaḳhs kā sad chaak labāda to nahīñ thā \nmanzil ko na pahchāne rah-e-ishq kā raahī \nnādāñ hī sahī aisā bhī saada to nahīñ thā \nthak kar yūñhī pal bhar ke liye aañkh lagī thī \nso kar hī na uTTheñ ye irāda to nahīñ thā \nvaa.iz se rah-o-rasm rahī rind se sohbat \nfarq in meñ koī itnā ziyāda to nahīñ thā"
+            }
+        },
+        {
+            "poem_id": 300,
+            "poem_title": "Gulon Men Rang Bhare Baad E Nau Bahaar Chale",
+            "poem": {
+                "hindi": "गुलों में रंग भरे बाद-ए-नौ-बहार चले \nचले भी आओ कि गुलशन का कारोबार चले \nक़फ़स उदास है यारो सबा से कुछ तो कहो \nकहीं तो बहर-ए-ख़ुदा आज ज़िक्र-ए-यार चले \nकभी तो सुब्ह तिरे कुंज-ए-लब से हो आग़ाज़ \nकभी तो शब सर-ए-काकुल से मुश्क-बार चले \nबड़ा है दर्द का रिश्ता ये दिल ग़रीब सही \nतुम्हारे नाम पे आएँगे ग़म-गुसार चले \nजो हम पे गुज़री सो गुज़री मगर शब-ए-हिज्राँ \nहमारे अश्क तिरी आक़िबत सँवार चले \nहुज़ूर-ए-यार हुई दफ़्तर-ए-जुनूँ की तलब \nगिरह में ले के गरेबाँ का तार तार चले \nमक़ाम 'फ़ैज़' कोई राह में जचा ही नहीं \nजो कू-ए-यार से निकले तो सू-ए-दार चले",
+                "urdu": "گلوں میں رنگ بھرے باد نوبہار چلے \nچلے بھی آؤ کہ گلشن کا کاروبار چلے \nقفس اداس ہے یارو صبا سے کچھ تو کہو \nکہیں تو بہر خدا آج ذکر یار چلے \nکبھی تو صبح ترے کنج لب سے ہو آغاز \nکبھی تو شب سر کاکل سے مشکبار چلے \nبڑا ہے درد کا رشتہ یہ دل غریب سہی \nتمہارے نام پہ آئیں گے غم گسار چلے \nجو ہم پہ گزری سو گزری مگر شب ہجراں \nہمارے اشک تری عاقبت سنوار چلے \nحضور یار ہوئی دفتر جنوں کی طلب \nگرہ میں لے کے گریباں کا تار تار چلے \nمقام فیضؔ کوئی راہ میں جچا ہی نہیں \nجو کوئے یار سے نکلے تو سوئے دار چلے",
+                "english": "guloñ meñ rañg bhare bād-e-nau-bahār chale \nchale bhī aao ki gulshan kā kārobār chale \nqafas udaas hai yaaro sabā se kuchh to kaho \nkahīñ to bahr-e-ḳhudā aaj zikr-e-yār chale \nkabhī to sub.h tire kunj-e-lab se ho āġhāz \nkabhī to shab sar-e-kākul se mushk-bār chale \nbaḌā hai dard kā rishta ye dil ġharīb sahī \ntumhāre naam pe ā.eñge ġham-gusār chale \njo ham pe guzrī so guzrī magar shab-e-hijrāñ \nhamāre ashk tirī āqibat sañvār chale \nhuzūr-e-yār huī daftar-e-junūñ kī talab \ngirah meñ le ke garebāñ kā taar taar chale \nmaqām 'faiz' koī raah meñ jachā hī nahīñ \njo kū-e-yār se nikle to sū-e-dār chale"
+            }
+        },
+        {
+            "poem_id": 301,
+            "poem_title": "Hairaan Hai Jabiin Aaj Kidhar Sajda Ravaa Hai",
+            "poem": {
+                "hindi": "हैराँ है जबीं आज किधर सज्दा रवा है \nसर पर हैं ख़ुदावंद सर-ए-अर्श ख़ुदा है \nकब तक इसे सींचोगे तमन्ना-ए-समर में \nये सब्र का पौदा तो न फूला न फला है \nमिलता है ख़िराज उस को तिरी नान-ए-जवीं से \nहर बादशह-ए-वक़्त तिरे दर का गदा है \nहर एक उक़ूबत से है तल्ख़ी में सवा-तर \nवो रंग जो ना-कर्दा गुनाहों की सज़ा है \nएहसान लिए कितने मसीहा-नफ़सों के \nक्या कीजिए दिल का न जला है न बुझा है",
+                "urdu": "حیراں ہے جبیں آج کدھر سجدہ روا ہے \nسر پر ہیں خداوند سر عرش خدا ہے \nکب تک اسے سینچو گے تمنائے ثمر میں \nیہ صبر کا پودا تو نہ پھولا نہ پھلا ہے \nملتا ہے خراج اس کو تری نان جویں سے \nہر بادشہ وقت ترے در کا گدا ہے \nہر ایک عقوبت سے ہے تلخی میں سوا تر \nوہ رنگ جو ناکردہ گناہوں کی سزا ہے \nاحسان لیے کتنے مسیحا نفسوں کے \nکیا کیجیے دل کا نہ جلا ہے نہ بجھا ہے",
+                "english": "hairāñ hai jabīñ aaj kidhar sajda ravā hai \nsar par haiñ ḳhudāvand sar-e-arsh ḳhudā hai \nkab tak ise sīñchoge tamannā-e-samar meñ \nye sabr kā paudā to na phūlā na phalā hai \nmiltā hai ḳhirāj us ko tirī nān-e-javīñ se \nhar bādshah-e-vaqt tire dar kā gadā hai \nhar ek uqūbat se hai talḳhī meñ savā-tar \nvo rañg jo nā-karda gunāhoñ kī sazā hai \nehsān liye kitne masīhā-nafasoñ ke \nkyā kījiye dil kā na jalā hai na bujhā hai"
+            }
+        },
+        {
+            "poem_id": 302,
+            "poem_title": "Ham Musaafir Yuunhii Masruuf E Safar Jaaenge",
+            "poem": {
+                "hindi": "हम मुसाफ़िर यूँही मसरूफ़-ए-सफ़र जाएँगे \nबे-निशाँ हो गए जब शहर तो घर जाएँगे \nकिस क़दर होगा यहाँ मेहर-ओ-वफ़ा का मातम \nहम तिरी याद से जिस रोज़ उतर जाएँगे \nजौहरी बंद किए जाते हैं बाज़ार-ए-सुख़न \nहम किसे बेचने अलमास-ओ-गुहर जाएँगे \nनेमत-ए-ज़ीस्त का ये क़र्ज़ चुकेगा कैसे \nलाख घबरा के ये कहते रहें मर जाएँगे \nशायद अपना भी कोई बैत हुदी-ख़्वाँ बन कर \nसाथ जाएगा मिरे यार जिधर जाएँगे \n'फ़ैज़' आते हैं रह-ए-इश्क़ में जो सख़्त मक़ाम \nआने वालों से कहो हम तो गुज़र जाएँगे",
+                "urdu": "ہم مسافر یوں ہی مصروف سفر جائیں گے \nبے نشاں ہو گئے جب شہر تو گھر جائیں گے \nکس قدر ہوگا یہاں مہر و وفا کا ماتم \nہم تری یاد سے جس روز اتر جائیں گے \nجوہری بند کئے جاتے ہیں بازار سخن \nہم کسے بیچنے الماس و گہر جائیں گے \nنعمت زیست کا یہ قرض چکے گا کیسے \nلاکھ گھبرا کے یہ کہتے رہیں مر جائیں گے \nشاید اپنا بھی کوئی بیت حدی خواں بن کر \nساتھ جائے گا مرے یار جدھر جائیں گے \nفیضؔ آتے ہیں رہ عشق میں جو سخت مقام \nآنے والوں سے کہو ہم تو گزر جائیں گے",
+                "english": "ham musāfir yūñhī masrūf-e-safar jā.eñge \nbe-nishāñ ho ga.e jab shahr to ghar jā.eñge \nkis qadar hogā yahāñ mehr-o-vafā kā mātam \nham tirī yaad se jis roz utar jā.eñge \njauharī band kiye jaate haiñ bāzār-e-suḳhan \nham kise bechne almās-o-guhar jā.eñge \nnemat-e-zīst kā ye qarz chukegā kaise \nlaakh ghabrā ke ye kahte raheñ mar jā.eñge \nshāyad apnā bhī koī bait hudī-ḳhvāñ ban kar \nsaath jā.egā mire yaar jidhar jā.eñge \n'faiz' aate haiñ rah-e-ishq meñ jo saḳht maqām \naane vāloñ se kaho ham to guzar jā.eñge"
+            }
+        },
+        {
+            "poem_id": 303,
+            "poem_title": "Ham Ne Sab Sher Men Sanvaare The",
+            "poem": {
+                "hindi": "हम ने सब शेर में सँवारे थे \nहम से जितने सुख़न तुम्हारे थे \nरंग-ओ-ख़ुशबू के हुस्न-ओ-ख़ूबी के \nतुम से थे जितने इस्तिआरे थे \nतेरे क़ौल-ओ-क़रार से पहले \nअपने कुछ और भी सहारे थे \nजब वो लाल-ओ-गुहर हिसाब किए \nजो तिरे ग़म ने दिल पे वारे थे \nमेरे दामन में आ गिरे सारे \nजितने तश्त-ए-फ़लक में तारे थे \nउम्र-ए-जावेद की दुआ करते \n'फ़ैज़' इतने वो कब हमारे थे",
+                "urdu": "ہم نے سب شعر میں سنوارے تھے \nہم سے جتنے سخن تمہارے تھے \nرنگ و خوشبو کے حسن و خوبی کے \nتم سے تھے جتنے استعارے تھے \nتیرے قول و قرار سے پہلے \nاپنے کچھ اور بھی سہارے تھے \nجب وہ لعل و گہر حساب کیے \nجو ترے غم نے دل پہ وارے تھے \nمیرے دامن میں آ گرے سارے \nجتنے طشت فلک میں تارے تھے \nعمر جاوید کی دعا کرتے \nفیضؔ اتنے وہ کب ہمارے تھے",
+                "english": "ham ne sab sher meñ sañvāre the \nham se jitne suḳhan tumhāre the \nrañg-o-ḳhushbū ke husn-o-ḳhūbī ke \ntum se the jitne isti.āre the \ntere qaul-o-qarār se pahle \napne kuchh aur bhī sahāre the \njab vo la.al-o-gohar hisāb kiye \njo tire ġham ne dil pe vaare the \nmere dāman meñ aa gire saare \njitne tasht-e-falak meñ taare the \numr-e-jāved kī duā karte \n'faiz' itne vo kab hamāre the"
+            }
+        },
+        {
+            "poem_id": 304,
+            "poem_title": "Ham Par Tumhaarii Chaah Kaa Ilzaam Hii To Hai",
+            "poem": {
+                "hindi": "हम पर तुम्हारी चाह का इल्ज़ाम ही तो है \nदुश्नाम तो नहीं है ये इकराम ही तो है \nकरते हैं जिस पे ता'न कोई जुर्म तो नहीं \nशौक़-ए-फ़ुज़ूल ओ उल्फ़त-ए-नाकाम ही तो है \nदिल मुद्दई के हर्फ़-ए-मलामत से शाद है \nऐ जान-ए-जाँ ये हर्फ़ तिरा नाम ही तो है \nदिल ना-उमीद तो नहीं नाकाम ही तो है \nलम्बी है ग़म की शाम मगर शाम ही तो है \nदस्त-ए-फ़लक में गर्दिश-ए-तक़दीर तो नहीं \nदस्त-ए-फ़लक में गर्दिश-ए-अय्याम ही तो है \nआख़िर तो एक रोज़ करेगी नज़र वफ़ा \nवो यार-ए-ख़ुश-ख़िसाल सर-ए-बाम ही तो है \nभीगी है रात 'फ़ैज़' ग़ज़ल इब्तिदा करो \nवक़्त-ए-सरोद दर्द का हंगाम ही तो है",
+                "urdu": "ہم پر تمہاری چاہ کا الزام ہی تو ہے \nدشنام تو نہیں ہے یہ اکرام ہی تو ہے \nکرتے ہیں جس پہ طعن کوئی جرم تو نہیں \nشوق فضول و الفت ناکام ہی تو ہے \nدل مدعی کے حرف ملامت سے شاد ہے \nاے جان جاں یہ حرف ترا نام ہی تو ہے \nدل ناامید تو نہیں ناکام ہی تو ہے \nلمبی ہے غم کی شام مگر شام ہی تو ہے \nدست فلک میں گردش تقدیر تو نہیں \nدست فلک میں گردش ایام ہی تو ہے \nآخر تو ایک روز کرے گی نظر وفا \nوہ یار خوش خصال سر بام ہی تو ہے \nبھیگی ہے رات فیضؔ غزل ابتدا کرو \nوقت سرود درد کا ہنگام ہی تو ہے",
+                "english": "ham par tumhārī chaah kā ilzām hī to hai \ndushnām to nahīñ hai ye ikrām hī to hai \nkarte haiñ jis pe ta.an koī jurm to nahīñ \nshauq-e-fuzūl o ulfat-e-nākām hī to hai \ndil mudda.ī ke harf-e-malāmat se shaad hai \nai jān-e-jāñ ye harf tirā naam hī to hai \ndil nā-umīd to nahīñ nākām hī to hai \nlambī hai ġham kī shaam magar shaam hī to hai \ndast-e-falak meñ gardish-e-taqdīr to nahīñ \ndast-e-falak meñ gardish-e-ayyām hī to hai \nāḳhir to ek roz karegī nazar vafā \nvo yār-e-ḳhush-ḳhisāl sar-e-bām hī to hai \nbhīgī hai raat 'faiz' ġhazal ibtidā karo \nvaqt-e-sarod dard kā hañgām hī to hai"
+            }
+        },
+        {
+            "poem_id": 305,
+            "poem_title": "Hamiin Se Apnii Navaa Ham Kalaam Hotii Rahii",
+            "poem": {
+                "hindi": "हमीं से अपनी नवा हम-कलाम होती रही \nये तेग़ अपने लहू में नियाम होती रही \nमुक़ाबिल-ए-सफ़-ए-आदा जिसे किया आग़ाज़ \nवो जंग अपने ही दिल में तमाम होती रही \nकोई मसीहा न ईफ़ा-ए-अहद को पहुँचा \nबहुत तलाश पस-ए-क़त्ल-ए-आम होती रही \nये बरहमन का करम वो अता-ए-शैख़-ए-हरम \nकभी हयात कभी मय हराम होती रही \nजो कुछ भी बन न पड़ा 'फ़ैज़' लुट के यारों से \nतो रहज़नों से दुआ-ओ-सलाम होती रही",
+                "urdu": "ہمیں سے اپنی نوا ہم کلام ہوتی رہی \nیہ تیغ اپنے لہو میں نیام ہوتی رہی \nمقابل صف اعدا جسے کیا آغاز \nوہ جنگ اپنے ہی دل میں تمام ہوتی رہی \nکوئی مسیحا نہ ایفائے عہد کو پہنچا \nبہت تلاش پس قتل عام ہوتی رہی \nیہ برہمن کا کرم وہ عطائے شیخ حرم \nکبھی حیات کبھی مے حرام ہوتی رہی \nجو کچھ بھی بن نہ پڑا فیضؔ لٹ کے یاروں سے \nتو رہزنوں سے دعا و سلام ہوتی رہی",
+                "english": "hamīñ se apnī navā ham-kalām hotī rahī \nye teġh apne lahū meñ niyām hotī rahī \nmuqābil-e-saf-e-a.adā jise kiyā āġhāz \nvo jañg apne hī dil meñ tamām hotī rahī \nkoī masīhā na īfā-e-ahd ko pahuñchā \nbahut talāsh pas-e-qatl-e-ām hotī rahī \nye barhaman kā karam vo atā-e-shaiḳh-e-haram \nkabhī hayāt kabhī mai harām hotī rahī \njo kuchh bhī ban na paḌā 'faiz' luT ke yāroñ se \nto rahzanoñ se duā-o-salām hotī rahī"
+            }
+        },
+        {
+            "poem_id": 306,
+            "poem_title": "Har Haqiiqat Majaaz Ho Jaae",
+            "poem": {
+                "hindi": "हर हक़ीक़त मजाज़ हो जाए \nकाफ़िरों की नमाज़ हो जाए \nदिल रहीन-ए-नियाज़ हो जाए \nबेकसी कारसाज़ हो जाए \nमिन्नत-ए-चारा-साज़ कौन करे \nदर्द जब जाँ-नवाज़ हो जाए \nइश्क़ दिल में रहे तो रुस्वा हो \nलब पे आए तो राज़ हो जाए \nलुत्फ़ का इंतिज़ार करता हूँ \nजौर ता हद्द-ए-नाज़ हो जाए \nउम्र बे-सूद कट रही है 'फ़ैज़' \nकाश इफ़शा-ए-राज़ हो जाए",
+                "urdu": "ہر حقیقت مجاز ہو جائے \nکافروں کی نماز ہو جائے \nدل رہین نیاز ہو جائے \nبیکسی کارساز ہو جائے \nمنت چارہ ساز کون کرے \nدرد جب جاں نواز ہو جائے \nعشق دل میں رہے تو رسوا ہو \nلب پہ آئے تو راز ہو جائے \nلطف کا انتظار کرتا ہوں \nجور تا حد ناز ہو جائے \nعمر بے سود کٹ رہی ہے فیضؔ \nکاش افشائے راز ہو جائے",
+                "english": "har haqīqat majāz ho jaa.e \nkāfiroñ kī namāz ho jaa.e \ndil rahīn-e-niyāz ho jaa.e \nbekasī kārsāz ho jaa.e \nminnat-e-chāra-sāz kaun kare \ndard jab jāñ-navāz ho jaa.e \nishq dil meñ rahe to rusvā ho \nlab pe aa.e to raaz ho jaa.e \nlutf kā intizār kartā huuñ \njaur tā hadd-e-nāz ho jaa.e \numr be-sūd kaT rahī hai 'faiz' \nkaash ifshā-e-rāz ho jaa.e"
+            }
+        },
+        {
+            "poem_id": 307,
+            "poem_title": "Himmat E Iltijaa Nahiin Baaqii",
+            "poem": {
+                "hindi": "हिम्मत-ए-इल्तिजा नहीं बाक़ी \nज़ब्त का हौसला नहीं बाक़ी \nइक तिरी दीद छिन गई मुझ से \nवर्ना दुनिया में क्या नहीं बाक़ी \nअपनी मश्क़-ए-सितम से हाथ न खींच \nमैं नहीं या वफ़ा नहीं बाक़ी \nतेरी चश्म-ए-अलम-नवाज़ की ख़ैर \nदिल में कोई गिला नहीं बाक़ी \nहो चुका ख़त्म अहद-ए-हिज्र-ओ-विसाल \nज़िंदगी में मज़ा नहीं बाक़ी",
+                "urdu": "ہمت التجا نہیں باقی \nضبط کا حوصلہ نہیں باقی \nاک تری دید چھن گئی مجھ سے \nورنہ دنیا میں کیا نہیں باقی \nاپنی مشق ستم سے ہاتھ نہ کھینچ \nمیں نہیں یا وفا نہیں باقی \nتیری چشم الم نواز کی خیر \nدل میں کوئی گلا نہیں باقی \nہو چکا ختم عہد ہجر و وصال \nزندگی میں مزا نہیں باقی",
+                "english": "himmat-e-iltijā nahīñ baaqī \nzabt kā hausla nahīñ baaqī \nik tirī diid chhin ga.ī mujh se \nvarna duniyā meñ kyā nahīñ baaqī \napnī mashq-e-sitam se haath na khīñch \nmaiñ nahīñ yā vafā nahīñ baaqī \nterī chashm-e-alam-navāz kī ḳhair \ndil meñ koī gilā nahīñ baaqī \nho chukā ḳhatm ahd-e-hijr-o-visāl \nzindagī meñ mazā nahīñ baaqī"
+            }
+        },
+        {
+            "poem_id": 308,
+            "poem_title": "Ishq Minnat E Kash E Qaraar Nahiin",
+            "poem": {
+                "hindi": "इश्क़ मिन्नत-कश-ए-क़रार नहीं \nहुस्न मजबूर-ए-इंतिज़ार नहीं \nतेरी रंजिश की इंतिहा मालूम \nहसरतों का मिरी शुमार नहीं \nअपनी नज़रें बिखेर दे साक़ी \nमय ब-अंदाज़ा-ए-ख़ुमार नहीं \nज़ेर-ए-लब है अभी तबस्सुम-ए-दोस्त \nमुंतशिर जल्वा-ए-बहार नहीं \nअपनी तकमील कर रहा हूँ मैं \nवर्ना तुझ से तो मुझ को प्यार नहीं \nचारा-ए-इंतिज़ार कौन करे \nतेरी नफ़रत भी उस्तुवार नहीं \n'फ़ैज़' ज़िंदा रहें वो हैं तो सही \nक्या हुआ गर वफ़ा-शिआर नहीं",
+                "urdu": "عشق منت کش قرار نہیں \nحسن مجبور انتظار نہیں \nتیری رنجش کی انتہا معلوم \nحسرتوں کا مری شمار نہیں \nاپنی نظریں بکھیر دے ساقی \nمے بہ اندازۂ خمار نہیں \nزیر لب ہے ابھی تبسم دوست \nمنتشر جلوۂ بہار نہیں \nاپنی تکمیل کر رہا ہوں میں \nورنہ تجھ سے تو مجھ کو پیار نہیں \nچارۂ انتظار کون کرے \nتیری نفرت بھی استوار نہیں \nفیضؔ زندہ رہیں وہ ہیں تو سہی \nکیا ہوا گر وفا شعار نہیں",
+                "english": "ishq minnat-e-kash-e-qarār nahīñ \nhusn majbūr-e-intizār nahīñ \nterī ranjish kī intihā ma.alūm \nhasratoñ kā mirī shumār nahīñ \napnī nazreñ bikher de saaqī \nmai ba-andāza-e-ḳhumār nahīñ \nzer-e-lab hai abhī tabassum-e-dost \nmuntashir jalva-e-bahār nahīñ \napnī takmīl kar rahā huuñ maiñ \nvarna tujh se to mujh ko pyaar nahīñ \nchāra-e-intizār kaun kare \nterī nafrat bhī ustuvār nahīñ \n'faiz' zinda raheñ vo haiñ to sahī \nkyā huā gar vafā-shi.ār nahīñ"
+            }
+        },
+        {
+            "poem_id": 309,
+            "poem_title": "Kab Tak Dil Kii Khair Manaaen Kab Tak Rah Dikhlaaoge",
+            "poem": {
+                "hindi": "कब तक दिल की ख़ैर मनाएँ कब तक रह दिखलाओगे \nकब तक चैन की मोहलत दोगे कब तक याद न आओगे \nबीता दीद उम्मीद का मौसम ख़ाक उड़ती है आँखों में \nकब भेजोगे दर्द का बादल कब बरखा बरसाओगे \nअहद-ए-वफ़ा या तर्क-ए-मोहब्बत जो चाहो सो आप करो \nअपने बस की बात ही क्या है हम से क्या मनवाओगे \nकिस ने वस्ल का सूरज देखा किस पर हिज्र की रात ढली \nगेसुओं वाले कौन थे क्या थे उन को क्या जतलाओगे \n'फ़ैज़' दिलों के भाग में है घर भरना भी लुट जाना थी \nतुम इस हुस्न के लुत्फ़-ओ-करम पर कितने दिन इतराओगे",
+                "urdu": "کب تک دل کی خیر منائیں کب تک رہ دکھلاؤ گے \nکب تک چین کی مہلت دو گے کب تک یاد نہ آؤ گے \nبیتا دید امید کا موسم خاک اڑتی ہے آنکھوں میں \nکب بھیجو گے درد کا بادل کب برکھا برساؤ گے \nعہد وفا یا ترک محبت جو چاہو سو آپ کرو \nاپنے بس کی بات ہی کیا ہے ہم سے کیا منواؤ گے \nکس نے وصل کا سورج دیکھا کس پر ہجر کی رات ڈھلی \nگیسوؤں والے کون تھے کیا تھے ان کو کیا جتلاؤ گے \nفیضؔ دلوں کے بھاگ میں ہے گھر بھرنا بھی لٹ جانا تھی \nتم اس حسن کے لطف و کرم پر کتنے دن اتراؤ گے",
+                "english": "kab tak dil kī ḳhair manā.eñ kab tak rah dikhlāoge \nkab tak chain kī mohlat doge kab tak yaad na aaoge \nbiitā diid ummīd kā mausam ḳhaak uḌtī hai āñkhoñ meñ \nkab bhejoge dard kā bādal kab barkhā barsāoge \nahd-e-vafā yā tark-e-mohabbat jo chāho so aap karo \napne bas kī baat hī kyā hai ham se kyā manvāoge \nkis ne vasl kā sūraj dekhā kis par hijr kī raat Dhalī \ngesuoñ vaale kaun the kyā the un ko kyā jatlāoge \n'faiz' diloñ ke bhaag meñ hai ghar bharnā bhī luT jaanā thī \ntum is husn ke lutf-o-karam par kitne din itrāoge"
+            }
+        },
+        {
+            "poem_id": 310,
+            "poem_title": "Kab Thahregaa Dard Ai Dil Kab Raat Basar Hogii",
+            "poem": {
+                "hindi": "कब ठहरेगा दर्द ऐ दिल कब रात बसर होगी \nसुनते थे वो आएँगे सुनते थे सहर होगी \nकब जान लहू होगी कब अश्क गुहर होगा \nकिस दिन तिरी शुनवाई ऐ दीदा-ए-तर होगी \nकब महकेगी फ़स्ल-ए-गुल कब बहकेगा मय-ख़ाना \nकब सुब्ह-ए-सुख़न होगी कब शाम-ए-नज़र होगी \nवाइ'ज़ है न ज़ाहिद है नासेह है न क़ातिल है \nअब शहर में यारों की किस तरह बसर होगी \nकब तक अभी रह देखें ऐ क़ामत-ए-जानाना \nकब हश्र मुअ'य्यन है तुझ को तो ख़बर होगी",
+                "urdu": "کب ٹھہرے گا درد اے دل کب رات بسر ہوگی \nسنتے تھے وہ آئیں گے سنتے تھے سحر ہوگی \nکب جان لہو ہوگی کب اشک گہر ہوگا \nکس دن تری شنوائی اے دیدۂ تر ہوگی \nکب مہکے گی فصل گل کب بہکے گا مے خانہ \nکب صبح سخن ہوگی کب شام نظر ہوگی \nواعظ ہے نہ زاہد ہے ناصح ہے نہ قاتل ہے \nاب شہر میں یاروں کی کس طرح بسر ہوگی \nکب تک ابھی رہ دیکھیں اے قامت جانانہ \nکب حشر معین ہے تجھ کو تو خبر ہوگی",
+                "english": "kab Thahregā dard ai dil kab raat basar hogī \nsunte the vo ā.eñge sunte the sahar hogī \nkab jaan lahū hogī kab ashk guhar hogā \nkis din tirī shunvā.ī ai dīda-e-tar hogī \nkab mahkegī fasl-e-gul kab bahkegā mai-ḳhāna \nkab sub.h-e-suḳhan hogī kab shām-e-nazar hogī \nvaa.iz hai na zāhid hai nāseh hai na qātil hai \nab shahr meñ yāroñ kī kis tarah basar hogī \nkab tak abhī rah dekheñ ai qāmat-e-jānāna \nkab hashr muayyan hai tujh ko to ḳhabar hogī"
+            }
+        },
+        {
+            "poem_id": 311,
+            "poem_title": "Kab Yaad Men Teraa Saath Nahiin Kab Haat Men Teraa Haat Nahiin",
+            "poem": {
+                "hindi": "कब याद में तेरा साथ नहीं कब हात में तेरा हात नहीं \nसद-शुक्र कि अपनी रातों में अब हिज्र की कोई रात नहीं \nमुश्किल हैं अगर हालात वहाँ दिल बेच आएँ जाँ दे आएँ \nदिल वालो कूचा-ए-जानाँ में क्या ऐसे भी हालात नहीं \nजिस धज से कोई मक़्तल में गया वो शान सलामत रहती है \nये जान तो आनी जानी है इस जाँ की तो कोई बात नहीं \nमैदान-ए-वफ़ा दरबार नहीं याँ नाम-ओ-नसब की पूछ कहाँ \nआशिक़ तो किसी का नाम नहीं कुछ इश्क़ किसी की ज़ात नहीं \nगर बाज़ी इश्क़ की बाज़ी है जो चाहो लगा दो डर कैसा \nगर जीत गए तो क्या कहना हारे भी तो बाज़ी मात नहीं",
+                "urdu": "کب یاد میں تیرا ساتھ نہیں کب ہات میں تیرا ہات نہیں \nصد شکر کہ اپنی راتوں میں اب ہجر کی کوئی رات نہیں \nمشکل ہیں اگر حالات وہاں دل بیچ آئیں جاں دے آئیں \nدل والو کوچۂ جاناں میں کیا ایسے بھی حالات نہیں \nجس دھج سے کوئی مقتل میں گیا وہ شان سلامت رہتی ہے \nیہ جان تو آنی جانی ہے اس جاں کی تو کوئی بات نہیں \nمیدان وفا دربار نہیں یاں نام و نسب کی پوچھ کہاں \nعاشق تو کسی کا نام نہیں کچھ عشق کسی کی ذات نہیں \nگر بازی عشق کی بازی ہے جو چاہو لگا دو ڈر کیسا \nگر جیت گئے تو کیا کہنا ہارے بھی تو بازی مات نہیں",
+                "english": "kab yaad meñ terā saath nahīñ kab haat meñ terā haat nahīñ \nsad-shukr ki apnī rātoñ meñ ab hijr kī koī raat nahīñ \nmushkil haiñ agar hālāt vahāñ dil bech aa.eñ jaañ de aa.eñ \ndil vaalo kūcha-e-jānāñ meñ kyā aise bhī hālāt nahīñ \njis dhaj se koī maqtal meñ gayā vo shaan salāmat rahtī hai \nye jaan to aanī jaanī hai is jaañ kī to koī baat nahīñ \nmaidān-e-vafā darbār nahīñ yaañ nām-o-nasab kī pūchh kahāñ \nāshiq to kisī kā naam nahīñ kuchh ishq kisī kī zaat nahīñ \ngar baazī ishq kī baazī hai jo chāho lagā do Dar kaisā \ngar jiit ga.e to kyā kahnā haare bhī to baazī maat nahīñ"
+            }
+        },
+        {
+            "poem_id": 312,
+            "poem_title": "Kabhii Kabhii Yaad Men Ubharte Hain Naqsh E Maazii Mite Mite Se",
+            "poem": {
+                "hindi": "कभी कभी याद में उभरते हैं नक़्श-ए-माज़ी मिटे मिटे से \nवो आज़माइश दिल ओ नज़र की वो क़ुर्बतें सी वो फ़ासले से \nकभी कभी आरज़ू के सहरा में आ के रुकते हैं क़ाफ़िले से \nवो सारी बातें लगाव की सी वो सारे उनवाँ विसाल के से \nनिगाह ओ दिल को क़रार कैसा नशात ओ ग़म में कमी कहाँ की \nवो जब मिले हैं तो उन से हर बार की है उल्फ़त नए सिरे से \nबहुत गिराँ है ये ऐश-ए-तन्हा कहीं सुबुक-तर कहीं गवारा \nवो दर्द-ए-पिन्हाँ कि सारी दुनिया रफ़ीक़ थी जिस के वास्ते से \nतुम्हीं कहो रिंद ओ मोहतसिब में है आज शब कौन फ़र्क़ ऐसा \nये आ के बैठे हैं मय-कदे में वो उठ के आए हैं मय-कदे से",
+                "urdu": "کبھی کبھی یاد میں ابھرتے ہیں نقش ماضی مٹے مٹے سے \nوہ آزمائش دل و نظر کی وہ قربتیں سی وہ فاصلے سے \nکبھی کبھی آرزو کے صحرا میں آ کے رکتے ہیں قافلے سے \nوہ ساری باتیں لگاؤ کی سی وہ سارے عنواں وصال کے سے \nنگاہ و دل کو قرار کیسا نشاط و غم میں کمی کہاں کی \nوہ جب ملے ہیں تو ان سے ہر بار کی ہے الفت نئے سرے سے \nبہت گراں ہے یہ عیش تنہا کہیں سبک تر کہیں گوارا \nوہ درد پنہاں کہ ساری دنیا رفیق تھی جس کے واسطے سے \nتمہیں کہو رند و محتسب میں ہے آج شب کون فرق ایسا \nیہ آ کے بیٹھے ہیں میکدے میں وہ اٹھ کے آئے ہیں میکدے سے",
+                "english": "kabhī kabhī yaad meñ ubharte haiñ naqsh-e-māzī miTe miTe se \nvo āzmā.ish dil o nazar kī vo qurbateñ sī vo fāsle se \nkabhī kabhī aarzū ke sahrā meñ aa ke rukte haiñ qāfile se \nvo saarī bāteñ lagāv kī sī vo saare unvāñ visāl ke se \nnigāh o dil ko qarār kaisā nashāt o ġham meñ kamī kahāñ kī \nvo jab mile haiñ to un se har baar kī hai ulfat na.e sire se \nbahut girāñ hai ye aish-e-tanhā kahīñ subuk-tar kahīñ gavārā \nvo dard-e-pinhāñ ki saarī duniyā rafīq thī jis ke vāste se \ntumhīñ kaho rind o mohtasib meñ hai aaj shab kaun farq aisā \nye aa ke baiThe haiñ mai-kade meñ vo uTh ke aa.e haiñ mai-kade se"
+            }
+        },
+        {
+            "poem_id": 313,
+            "poem_title": "Kuchh Mohtasibon Kii Khalvat Men Kuchh Vaaiz Ke Ghar Jaatii Hai",
+            "poem": {
+                "hindi": "कुछ मोहतसिबों की ख़ल्वत में कुछ वाइ'ज़ के घर जाती है \nहम बादा-कशों के हिस्से की अब जाम में कम-तर जाती है \nयूँ अर्ज़-ओ-तलब से कम ऐ दिल पत्थर दिल पानी होते हैं \nतुम लाख रज़ा की ख़ू डालो कब ख़ू-ए-सितमगर जाती है \nबेदाद-गरों की बस्ती है याँ दाद कहाँ ख़ैरात कहाँ \nसर फोड़ती फिरती है नादाँ फ़रियाद जो दर दर जाती है \nहाँ जाँ के ज़ियाँ की हम को भी तशवीश है लेकिन क्या कीजे \nहर रह जो उधर को जाती है मक़्तल से गुज़र कर जाती है \nअब कूचा-ए-दिल-बर का रह-रौ रहज़न भी बने तो बात बने \nपहरे से अदू टलते ही नहीं और रात बराबर जाती है \nहम अहल-ए-क़फ़स तन्हा भी नहीं हर रोज़ नसीम-ए-सुब्ह-ए-वतन \nयादों से मोअत्तर आती है अश्कों से मुनव्वर जाती है",
+                "urdu": "کچھ محتسبوں کی خلوت میں کچھ واعظ کے گھر جاتی ہے \nہم بادہ کشوں کے حصے کی اب جام میں کم تر جاتی ہے \nیوں عرض و طلب سے کم اے دل پتھر دل پانی ہوتے ہیں \nتم لاکھ رضا کی خو ڈالو کب خوئے ستم گر جاتی ہے \nبیداد گروں کی بستی ہے یاں داد کہاں خیرات کہاں \nسر پھوڑتی پھرتی ہے ناداں فریاد جو در در جاتی ہے \nہاں جاں کے زیاں کی ہم کو بھی تشویش ہے لیکن کیا کیجے \nہر رہ جو ادھر کو جاتی ہے مقتل سے گزر کر جاتی ہے \nاب کوچۂ دلبر کا رہ رو رہزن بھی بنے تو بات بنے \nپہرے سے عدو ٹلتے ہی نہیں اور رات برابر جاتی ہے \nہم اہل قفس تنہا بھی نہیں ہر روز نسیم صبح وطن \nیادوں سے معطر آتی ہے اشکوں سے منور جاتی ہے",
+                "english": "kuchh mohtasiboñ kī ḳhalvat meñ kuchh vaa.iz ke ghar jaatī hai \nham bāda-kashoñ ke hisse kī ab jaam meñ kam-tar jaatī hai \nyuuñ arz-o-talab se kam ai dil patthar dil paanī hote haiñ \ntum laakh razā kī ḳhū Daalo kab ḳhū-e-sitamgar jaatī hai \nbedād-garoñ kī bastī hai yaañ daad kahāñ ḳhairāt kahāñ \nsar phoḌtī phirtī hai nādāñ fariyād jo dar dar jaatī hai \nhaañ jaañ ke ziyāñ kī ham ko bhī tashvīsh hai lekin kyā kiije \nhar rah jo udhar ko jaatī hai maqtal se guzar kar jaatī hai \nab kūcha-e-dil-bar kā rah-rau rahzan bhī bane to baat bane \npahre se adū Talte hī nahīñ aur raat barābar jaatī hai \nham ahl-e-qafas tanhā bhī nahīñ har roz nasīm-e-sub.h-e-vatan \nyādoñ se mo.attar aatī hai ashkoñ se munavvar jaatī hai"
+            }
+        },
+        {
+            "poem_id": 314,
+            "poem_title": "Kuchh Pahle In Aankhon Aage Kyaa Kyaa Na Nazaaraa Guzre Thaa",
+            "poem": {
+                "hindi": "कुछ पहले इन आँखों आगे क्या क्या न नज़ारा गुज़रे था \nक्या रौशन हो जाती थी गली जब यार हमारा गुज़रे था \nथे कितने अच्छे लोग कि जिन को अपने ग़म से फ़ुर्सत थी \nसब पूछें थे अहवाल जो कोई दर्द का मारा गुज़रे था \nअब के ख़िज़ाँ ऐसी ठहरी वो सारे ज़माने भूल गए \nजब मौसम-ए-गुल हर फेरे में आ आ के दोबारा गुज़रे था \nथी यारों की बोहतात तो हम अग़्यार से भी बेज़ार न थे \nजब मिल बैठे तो दुश्मन का भी साथ गवारा गुज़रे था \nअब तो हाथ सुझाई न देवे लेकिन अब से पहले तो \nआँख उठते ही एक नज़र में आलम सारा गुज़रे था",
+                "urdu": "کچھ پہلے ان آنکھوں آگے کیا کیا نہ نظارا گزرے تھا \nکیا روشن ہو جاتی تھی گلی جب یار ہمارا گزرے تھا \nتھے کتنے اچھے لوگ کہ جن کو اپنے غم سے فرصت تھی \nسب پوچھیں تھے احوال جو کوئی درد کا مارا گزرے تھا \nاب کے خزاں ایسی ٹھہری وہ سارے زمانے بھول گئے \nجب موسم گل ہر پھیرے میں آ آ کے دوبارا گزرے تھا \nتھی یاروں کی بہتات تو ہم اغیار سے بھی بیزار نہ تھے \nجب مل بیٹھے تو دشمن کا بھی ساتھ گوارا گزرے تھا \nاب تو ہاتھ سجھائی نہ دیوے لیکن اب سے پہلے تو \nآنکھ اٹھتے ہی ایک نظر میں عالم سارا گزرے تھا",
+                "english": "kuchh pahle in āñkhoñ aage kyā kyā na nazārā guzre thā \nkyā raushan ho jaatī thī galī jab yaar hamārā guzre thā \nthe kitne achchhe log ki jin ko apne ġham se fursat thī \nsab pūchheñ the ahvāl jo koī dard kā maarā guzre thā \nab ke ḳhizāñ aisī Thahrī vo saare zamāne bhuul ga.e \njab mausam-e-gul har phere meñ aa aa ke dobārā guzre thā \nthī yāroñ kī bohtāt to ham aġhyār se bhī bezār na the \njab mil baiThe to dushman kā bhī saath gavārā guzre thā \nab to haath sujhā.ī na deve lekin ab se pahle to \naañkh uThte hī ek nazar meñ aalam saarā guzre thā"
+            }
+        },
+        {
+            "poem_id": 315,
+            "poem_title": "Na Ab Raqiib Na Naaseh Na Gam Gusaar Koii",
+            "poem": {
+                "hindi": "न अब रक़ीब न नासेह न ग़म-गुसार कोई \nतुम आश्ना थे तो थीं आश्नाइयाँ क्या क्या \nजुदा थे हम तो मयस्सर थीं क़ुर्बतें कितनी \nबहम हुए तो पड़ी हैं जुदाइयाँ क्या क्या \nपहुँच के दर पे तिरे कितने मो'तबर ठहरे \nअगरचे रह में हुईं जग-हँसाइयाँ क्या क्या \nहम ऐसे सादा-दिलों की नियाज़-मंदी से \nबुतों ने की हैं जहाँ में ख़ुदाइयाँ क्या क्या \nसितम पे ख़ुश कभी लुत्फ़-ओ-करम से रंजीदा \nसिखाईं तुम ने हमें कज-अदाइयाँ क्या क्या",
+                "urdu": "نہ اب رقیب نہ ناصح نہ غم گسار کوئی \nتم آشنا تھے تو تھیں آشنائیاں کیا کیا \nجدا تھے ہم تو میسر تھیں قربتیں کتنی \nبہم ہوئے تو پڑی ہیں جدائیاں کیا کیا \nپہنچ کے در پہ ترے کتنے معتبر ٹھہرے \nاگرچہ رہ میں ہوئیں جگ ہنسائیاں کیا کیا \nہم ایسے سادہ دلوں کی نیاز مندی سے \nبتوں نے کی ہیں جہاں میں خدائیاں کیا کیا \nستم پہ خوش کبھی لطف و کرم سے رنجیدہ \nسکھائیں تم نے ہمیں کج ادائیاں کیا کیا",
+                "english": "na ab raqīb na nāseh na ġham-gusār koī \ntum āshnā the to thiiñ āshnā.iyāñ kyā kyā \njudā the ham to mayassar thiiñ qurbateñ kitnī \nbaham hue to paḌī haiñ judā.iyāñ kyā kyā \npahuñch ke dar pe tire kitne mo'tabar Thahre \nagarche rah meñ huiiñ jag-hañsā.iyāñ kyā kyā \nham aise sāda-diloñ kī niyāz-mandī se \nbutoñ ne kī haiñ jahāñ meñ ḳhudā.iyāñ kyā kyā \nsitam pe ḳhush kabhī lutf-o-karam se ranjīda \nsikhā.īñ tum ne hameñ kaj-adā.iyāñ kyā kyā"
+            }
+        },
+        {
+            "poem_id": 316,
+            "poem_title": "Na Ganvaao Naavak E Niim Kash Dil E Reza Reza Ganvaa Diyaa",
+            "poem": {
+                "hindi": "न गँवाओ नावक-ए-नीम-कश दिल-ए-रेज़ा-रेज़ा गँवा दिया \nजो बचे हैं संग समेट लो तन-ए-दाग़-दाग़ लुटा दिया \nमिरे चारा-गर को नवेद हो सफ़-ए-दुश्मनाँ को ख़बर करो \nजो वो क़र्ज़ रखते थे जान पर वो हिसाब आज चुका दिया \nकरो कज जबीं पे सर-ए-कफ़न मिरे क़ातिलों को गुमाँ न हो \nकि ग़ुरूर-ए-इश्क़ का बाँकपन पस-ए-मर्ग हम ने भुला दिया \nउधर एक हर्फ़ कि कुश्तनी यहाँ लाख उज़्र था गुफ़्तनी \nजो कहा तो सुन के उड़ा दिया जो लिखा तो पढ़ के मिटा दिया \nजो रुके तो कोह-ए-गिराँ थे हम जो चले तो जाँ से गुज़र गए \nरह-ए-यार हम ने क़दम क़दम तुझे यादगार बना दिया",
+                "urdu": "نہ گنواؤ ناوک نیم کش دل ریزہ ریزہ گنوا دیا \nجو بچے ہیں سنگ سمیٹ لو تن داغ داغ لٹا دیا \nمرے چارہ گر کو نوید ہو صف دشمناں کو خبر کرو \nجو وہ قرض رکھتے تھے جان پر وہ حساب آج چکا دیا \nکرو کج جبیں پہ سر کفن مرے قاتلوں کو گماں نہ ہو \nکہ غرور عشق کا بانکپن پس مرگ ہم نے بھلا دیا \nادھر ایک حرف کہ کشتنی یہاں لاکھ عذر تھا گفتنی \nجو کہا تو سن کے اڑا دیا جو لکھا تو پڑھ کے مٹا دیا \nجو رکے تو کوہ گراں تھے ہم جو چلے تو جاں سے گزر گئے \nرہ یار ہم نے قدم قدم تجھے یادگار بنا دیا",
+                "english": "na gañvāo nāvak-e-nīm-kash dil-e-reza-reza gañvā diyā \njo bache haiñ sañg sameT lo tan-e-dāġh-dāġh luTā diyā \nmire chāra-gar ko naved ho saf-e-dushmanāñ ko ḳhabar karo \njo vo qarz rakhte the jaan par vo hisāb aaj chukā diyā \nkaro kaj jabīñ pe sar-e-kafan mire qātiloñ ko gumāñ na ho \nki ġhurūr-e-ishq kā bāñkpan pas-e-marg ham ne bhulā diyā \nudhar ek harf ki kushtanī yahāñ laakh uzr thā guftanī \njo kahā to sun ke uḌā diyā jo likhā to paḌh ke miTā diyā \njo ruke to koh-e-girāñ the ham jo chale to jaañ se guzar ga.e \nrah-e-yār ham ne qadam qadam tujhe yādgār banā diyā"
+            }
+        },
+        {
+            "poem_id": 317,
+            "poem_title": "Nahiin Nigaah Men Manzil To Justujuu Hii Sahii",
+            "poem": {
+                "hindi": "नहीं निगाह में मंज़िल तो जुस्तुजू ही सही \nनहीं विसाल मयस्सर तो आरज़ू ही सही \nन तन में ख़ून फ़राहम न अश्क आँखों में \nनमाज़-ए-शौक़ तो वाजिब है बे-वज़ू ही सही \nकिसी तरह तो जमे बज़्म मय-कदे वालो \nनहीं जो बादा-ओ-साग़र तो हाव-हू ही सही \nगर इंतिज़ार कठिन है तो जब तलक ऐ दिल \nकिसी के वादा-ए-फ़र्दा की गुफ़्तुगू ही सही \nदयार-ए-ग़ैर में महरम अगर नहीं कोई \nतो 'फ़ैज़' ज़िक्र-ए-वतन अपने रू-ब-रू ही सही",
+                "urdu": "نہیں نگاہ میں منزل تو جستجو ہی سہی \nنہیں وصال میسر تو آرزو ہی سہی \nنہ تن میں خون فراہم نہ اشک آنکھوں میں \nنماز شوق تو واجب ہے بے وضو ہی سہی \nکسی طرح تو جمے بزم مے کدے والو \nنہیں جو بادہ و ساغر تو ہاؤ ہو ہی سہی \nگر انتظار کٹھن ہے تو جب تلک اے دل \nکسی کے وعدۂ فردا کی گفتگو ہی سہی \nدیار غیر میں محرم اگر نہیں کوئی \nتو فیضؔ ذکر وطن اپنے روبرو ہی سہی",
+                "english": "nahīñ nigāh meñ manzil to justujū hī sahī \nnahīñ visāl mayassar to aarzū hī sahī \nna tan meñ ḳhuun farāham na ashk āñkhoñ meñ \nnamāz-e-shauq to vājib hai be-vazū hī sahī \nkisī tarah to jame bazm mai-kade vaalo \nnahīñ jo bāda-o-sāġhar to hāv-hū hī sahī \ngar intizār kaThin hai to jab talak ai dil \nkisī ke vāda-e-fardā kī guftugū hī sahī \ndayār-e-ġhair meñ mahram agar nahīñ koī \nto 'faiz' zikr-e-vatan apne rū-ba-rū hī sahī"
+            }
+        },
+        {
+            "poem_id": 318,
+            "poem_title": "Nasiib Aazmaane Ke Din Aa Rahe Hain",
+            "poem": {
+                "hindi": "नसीब आज़माने के दिन आ रहे हैं \nक़रीब उन के आने के दिन आ रहे हैं \nजो दिल से कहा है जो दिल से सुना है \nसब उन को सुनाने के दिन आ रहे हैं \nअभी से दिल ओ जाँ सर-ए-राह रख दो \nकि लुटने लुटाने के दिन आ रहे हैं \nटपकने लगी उन निगाहों से मस्ती \nनिगाहें चुराने के दिन आ रहे हैं \nसबा फिर हमें पूछती फिर रही है \nचमन को सजाने के दिन आ रहे हैं \nचलो 'फ़ैज़' फिर से कहीं दिल लगाएँ \nसुना है ठिकाने के दिन आ रहे हैं",
+                "urdu": "نصیب آزمانے کے دن آ رہے ہیں \nقریب ان کے آنے کے دن آ رہے ہیں \nجو دل سے کہا ہے جو دل سے سنا ہے \nسب ان کو سنانے کے دن آ رہے ہیں \nابھی سے دل و جاں سر راہ رکھ دو \nکہ لٹنے لٹانے کے دن آ رہے ہیں \nٹپکنے لگی ان نگاہوں سے مستی \nنگاہیں چرانے کے دن آ رہے ہیں \nصبا پھر ہمیں پوچھتی پھر رہی ہے \nچمن کو سجانے کے دن آ رہے ہیں \nچلو فیضؔ پھر سے کہیں دل لگائیں \nسنا ہے ٹھکانے کے دن آ رہے ہیں",
+                "english": "nasīb āzmāne ke din aa rahe haiñ \nqarīb un ke aane ke din aa rahe haiñ \njo dil se kahā hai jo dil se sunā hai \nsab un ko sunāne ke din aa rahe haiñ \nabhī se dil o jaañ sar-e-rāh rakh do \nki luTne luTāne ke din aa rahe haiñ \nTapakne lagī un nigāhoñ se mastī \nnigāheñ churāne ke din aa rahe haiñ \nsabā phir hameñ pūchhtī phir rahī hai \nchaman ko sajāne ke din aa rahe haiñ \nchalo 'faiz' phir se kahīñ dil lagā.eñ \nsunā hai Thikāne ke din aa rahe haiñ"
+            }
+        },
+        {
+            "poem_id": 319,
+            "poem_title": "Phir Hariif E Bahaar Ho Baithe",
+            "poem": {
+                "hindi": "फिर हरीफ़-ए-बहार हो बैठे \nजाने किस किस को आज रो बैठे \nथी मगर इतनी राएगाँ भी न थी \nआज कुछ ज़िंदगी से खो बैठे \nतेरे दर तक पहुँच के लौट आए \nइश्क़ की आबरू डुबो बैठे \nसारी दुनिया से दूर हो जाए \nजो ज़रा तेरे पास हो बैठे \nन गई तेरी बे-रुख़ी न गई \nहम तिरी आरज़ू भी खो बैठे \n'फ़ैज़' होता रहे जो होना है \nशेर लिखते रहा करो बैठे",
+                "urdu": "پھر حریف بہار ہو بیٹھے \nجانے کس کس کو آج رو بیٹھے \nتھی مگر اتنی رائیگاں بھی نہ تھی \nآج کچھ زندگی سے کھو بیٹھے \nتیرے در تک پہنچ کے لوٹ آئے \nعشق کی آبرو ڈبو بیٹھے \nساری دنیا سے دور ہو جائے \nجو ذرا تیرے پاس ہو بیٹھے \nنہ گئی تیری بے رخی نہ گئی \nہم تری آرزو بھی کھو بیٹھے \nفیضؔ ہوتا رہے جو ہونا ہے \nشعر لکھتے رہا کرو بیٹھے",
+                "english": "phir harīf-e-bahār ho baiThe \njaane kis kis ko aaj ro baiThe \nthī magar itnī rā.egāñ bhī na thī \naaj kuchh zindagī se kho baiThe \ntere dar tak pahuñch ke lauT aa.e \nishq kī aabrū Dubo baiThe \nsaarī duniyā se duur ho jaa.e \njo zarā tere paas ho baiThe \nna ga.ī terī be-ruḳhī na ga.ī \nham tirī aarzū bhī kho baiThe \n'faiz' hotā rahe jo honā hai \nsher likhte rahā karo baiThe"
+            }
+        },
+        {
+            "poem_id": 320,
+            "poem_title": "Qarz E Nigaah E Yaar Adaa Kar Chuke Hain Ham",
+            "poem": {
+                "hindi": "क़र्ज़-ए-निगाह-ए-यार अदा कर चुके हैं हम \nसब कुछ निसार-ए-राह-ए-वफ़ा कर चुके हैं हम \nकुछ इम्तिहान-ए-दस्त-ए-जफ़ा कर चुके हैं हम \nकुछ उन की दस्तरस का पता कर चुके हैं हम \nअब एहतियात की कोई सूरत नहीं रही \nक़ातिल से रस्म-ओ-राह सिवा कर चुके हैं हम \nदेखें है कौन कौन ज़रूरत नहीं रही \nकू-ए-सितम में सब को ख़फ़ा कर चुके हैं हम \nअब अपना इख़्तियार है चाहे जहाँ चलें \nरहबर से अपनी राह जुदा कर चुके हैं हम \nउन की नज़र में क्या करें फीका है अब भी रंग \nजितना लहू था सर्फ़-ए-क़बा कर चुके हैं हम \nकुछ अपने दिल की ख़ू का भी शुक्राना चाहिए \nसौ बार उन की ख़ू का गिला कर चुके हैं हम",
+                "urdu": "قرض نگاہ یار ادا کر چکے ہیں ہم \nسب کچھ نثار راہ وفا کر چکے ہیں ہم \nکچھ امتحان دست جفا کر چکے ہیں ہم \nکچھ ان کی دسترس کا پتا کر چکے ہیں ہم \nاب احتیاط کی کوئی صورت نہیں رہی \nقاتل سے رسم و راہ سوا کر چکے ہیں ہم \nدیکھیں ہے کون کون ضرورت نہیں رہی \nکوئے ستم میں سب کو خفا کر چکے ہیں ہم \nاب اپنا اختیار ہے چاہے جہاں چلیں \nرہبر سے اپنی راہ جدا کر چکے ہیں ہم \nان کی نظر میں کیا کریں پھیکا ہے اب بھی رنگ \nجتنا لہو تھا صرف قبا کر چکے ہیں ہم \nکچھ اپنے دل کی خو کا بھی شکرانہ چاہیے \nسو بار ان کی خو کا گلا کر چکے ہیں ہم",
+                "english": "qarz-e-nigāh-e-yār adā kar chuke haiñ ham \nsab kuchh nisār-e-rāh-e-vafā kar chuke haiñ ham \nkuchh imtihān-e-dast-e-jafā kar chuke haiñ ham \nkuchh un kī dastaras kā patā kar chuke haiñ ham \nab ehtiyāt kī koī sūrat nahīñ rahī \nqātil se rasm-o-rāh sivā kar chuke haiñ ham \ndekheñ hai kaun kaun zarūrat nahīñ rahī \nkū-e-sitam meñ sab ko ḳhafā kar chuke haiñ ham \nab apnā iḳhtiyār hai chāhe jahāñ chaleñ \nrahbar se apnī raah judā kar chuke haiñ ham \nun kī nazar meñ kyā kareñ phīkā hai ab bhī rañg \njitnā lahū thā sarf-e-qabā kar chuke haiñ ham \nkuchh apne dil kī ḳhū kā bhī shukrāna chāhiye \nsau baar un kī ḳhū kā gilā kar chuke haiñ ham"
+            }
+        },
+        {
+            "poem_id": 321,
+            "poem_title": "Raaz E Ulfat Chhupaa Ke Dekh Liyaa",
+            "poem": {
+                "hindi": "राज़-ए-उल्फ़त छुपा के देख लिया \nदिल बहुत कुछ जला के देख लिया \nऔर क्या देखने को बाक़ी है \nआप से दिल लगा के देख लिया \nवो मिरे हो के भी मिरे न हुए \nउन को अपना बना के देख लिया \nआज उन की नज़र में कुछ हम ने \nसब की नज़रें बचा के देख लिया \n'फ़ैज़' तकमील-ए-ग़म भी हो न सकी \nइश्क़ को आज़मा के देख लिया",
+                "urdu": "راز الفت چھپا کے دیکھ لیا \nدل بہت کچھ جلا کے دیکھ لیا \nاور کیا دیکھنے کو باقی ہے \nآپ سے دل لگا کے دیکھ لیا \nوہ مرے ہو کے بھی مرے نہ ہوئے \nان کو اپنا بنا کے دیکھ لیا \nآج ان کی نظر میں کچھ ہم نے \nسب کی نظریں بچا کے دیکھ لیا \nفیضؔ تکمیل غم بھی ہو نہ سکی \nعشق کو آزما کے دیکھ لیا",
+                "english": "rāz-e-ulfat chhupā ke dekh liyā \ndil bahut kuchh jalā ke dekh liyā \naur kyā dekhne ko baaqī hai \naap se dil lagā ke dekh liyā \nvo mire ho ke bhī mire na hue \nun ko apnā banā ke dekh liyā \naaj un kī nazar meñ kuchh ham ne \nsab kī nazreñ bachā ke dekh liyā \n'faiz' takmīl-e-ġham bhī ho na sakī \nishq ko aazmā ke dekh liyā"
+            }
+        },
+        {
+            "poem_id": 322,
+            "poem_title": "Rang Pairaahan Kaa Khushbuu Zulf Lahraane Kaa Naam",
+            "poem": {
+                "hindi": "रंग पैराहन का ख़ुशबू ज़ुल्फ़ लहराने का नाम \nमौसम-ए-गुल है तुम्हारे बाम पर आने का नाम \nदोस्तो उस चश्म ओ लब की कुछ कहो जिस के बग़ैर \nगुलसिताँ की बात रंगीं है न मय-ख़ाने का नाम \nफिर नज़र में फूल महके दिल में फिर शमएँ जलीं \nफिर तसव्वुर ने लिया उस बज़्म में जाने का नाम \nदिलबरी ठहरा ज़बान-ए-ख़ल्क़ खुलवाने का नाम \nअब नहीं लेते परी-रू ज़ुल्फ़ बिखराने का नाम \nअब किसी लैला को भी इक़रार-ए-महबूबी नहीं \nइन दिनों बदनाम है हर एक दीवाने का नाम \nमोहतसिब की ख़ैर ऊँचा है उसी के फ़ैज़ से \nरिंद का साक़ी का मय का ख़ुम का पैमाने का नाम \nहम से कहते हैं चमन वाले ग़रीबान-ए-चमन \nतुम कोई अच्छा सा रख लो अपने वीराने का नाम \n'फ़ैज़' उन को है तक़ाज़ा-ए-वफ़ा हम से जिन्हें \nआश्ना के नाम से प्यारा है बेगाने का नाम",
+                "urdu": "رنگ پیراہن کا خوشبو زلف لہرانے کا نام \nموسم گل ہے تمہارے بام پر آنے کا نام \nدوستو اس چشم و لب کی کچھ کہو جس کے بغیر \nگلستاں کی بات رنگیں ہے نہ مے خانے کا نام \nپھر نظر میں پھول مہکے دل میں پھر شمعیں جلیں \nپھر تصور نے لیا اس بزم میں جانے کا نام \nدلبری ٹھہرا زبان خلق کھلوانے کا نام \nاب نہیں لیتے پری رو زلف بکھرانے کا نام \nاب کسی لیلیٰ کو بھی اقرار محبوبی نہیں \nان دنوں بدنام ہے ہر ایک دیوانے کا نام \nمحتسب کی خیر اونچا ہے اسی کے فیض سے \nرند کا ساقی کا مے کا خم کا پیمانے کا نام \nہم سے کہتے ہیں چمن والے غریبان چمن \nتم کوئی اچھا سا رکھ لو اپنے ویرانے کا نام \nفیضؔ ان کو ہے تقاضائے وفا ہم سے جنہیں \nآشنا کے نام سے پیارا ہے بیگانے کا نام",
+                "english": "rañg pairāhan kā ḳhushbū zulf lahrāne kā naam \nmausam-e-gul hai tumhāre baam par aane kā naam \ndosto us chashm o lab kī kuchh kaho jis ke baġhair \ngulsitāñ kī baat rañgīñ hai na mai-ḳhāne kā naam \nphir nazar meñ phuul mahke dil meñ phir sham.eñ jalīñ \nphir tasavvur ne liyā us bazm meñ jaane kā naam \ndilbarī Thahrā zabān-e-ḳhalq khulvāne kā naam \nab nahīñ lete parī-rū zulf bikhrāne kā naam \nab kisī lailā ko bhī iqrār-e-mahbūbī nahīñ \nin dinoñ badnām hai har ek dīvāne kā naam \nmohtasib kī ḳhair ūñchā hai usī ke faiz se \nrind kā saaqī kā mai kā ḳhum kā paimāne kā naam \nham se kahte haiñ chaman vaale ġharībān-e-chaman \ntum koī achchhā sā rakh lo apne vīrāne kā naam \n'faiz' un ko hai taqāzā-e-vafā ham se jinheñ \nāshnā ke naam se pyārā hai begāne kā naam"
+            }
+        },
+        {
+            "poem_id": 323,
+            "poem_title": "Sab Qatl Ho Ke Tere Muqaabil Se Aae Hain",
+            "poem": {
+                "hindi": "सब क़त्ल हो के तेरे मुक़ाबिल से आए हैं \nहम लोग सुर्ख़-रू हैं कि मंज़िल से आए हैं \nशम-ए-नज़र ख़याल के अंजुम जिगर के दाग़ \nजितने चराग़ हैं तिरी महफ़िल से आए हैं \nउठ कर तो आ गए हैं तिरी बज़्म से मगर \nकुछ दिल ही जानता है कि किस दिल से आए हैं \nहर इक क़दम अजल था हर इक गाम ज़िंदगी \nहम घूम फिर के कूचा-ए-क़ातिल से आए हैं \nबाद-ए-ख़िज़ाँ का शुक्र करो 'फ़ैज़' जिस के हाथ \nनामे किसी बहार-ए-शिमाइल से आए हैं",
+                "urdu": "سب قتل ہو کے تیرے مقابل سے آئے ہیں \nہم لوگ سرخ رو ہیں کہ منزل سے آئے ہیں \nشمع نظر خیال کے انجم جگر کے داغ \nجتنے چراغ ہیں تری محفل سے آئے ہیں \nاٹھ کر تو آ گئے ہیں تری بزم سے مگر \nکچھ دل ہی جانتا ہے کہ کس دل سے آئے ہیں \nہر اک قدم اجل تھا ہر اک گام زندگی \nہم گھوم پھر کے کوچۂ قاتل سے آئے ہیں \nباد خزاں کا شکر کرو فیضؔ جس کے ہاتھ \nنامے کسی بہار شمائل سے آئے ہیں",
+                "english": "sab qatl ho ke tere muqābil se aa.e haiñ \nham log surḳh-rū haiñ ki manzil se aa.e haiñ \nsham-e-nazar ḳhayāl ke anjum jigar ke daaġh \njitne charāġh haiñ tirī mahfil se aa.e haiñ \nuTh kar to aa ga.e haiñ tirī bazm se magar \nkuchh dil hī jāntā hai ki kis dil se aa.e haiñ \nhar ik qadam ajal thā har ik gaam zindagī \nham ghuum phir ke kūcha-e-qātil se aa.e haiñ \nbād-e-ḳhizāñ kā shukr karo 'faiz' jis ke haath \nnaame kisī bahār-e-shimā.il se aa.e haiñ"
+            }
+        },
+        {
+            "poem_id": 324,
+            "poem_title": "Sabhii Kuchh Hai Teraa Diyaa Huaa Sabhii Raahaten Sabhii Kulfaten",
+            "poem": {
+                "hindi": "सभी कुछ है तेरा दिया हुआ सभी राहतें सभी कुल्फ़तें \nकभी सोहबतें कभी फ़ुर्क़तें कभी दूरियाँ कभी क़ुर्बतें \nये सुख़न जो हम ने रक़म किए ये हैं सब वरक़ तिरी याद के \nकोई लम्हा सुब्ह-ए-विसाल का कोई शाम-ए-हिज्र की मुद्दतें \nजो तुम्हारी मान लें नासेहा तो रहेगा दामन-ए-दिल में क्या \nन किसी अदू की अदावतें न किसी सनम की मुरव्वतें \nचलो आओ तुम को दिखाएँ हम जो बचा है मक़्तल-ए-शहर में \nये मज़ार अहल-ए-सफ़ा के हैं ये हैं अहल-ए-सिद्क़ की तुर्बतें \nमिरी जान आज का ग़म न कर कि न जाने कातिब-ए-वक़्त ने \nकिसी अपने कल में भी भूल कर कहीं लिख रखी हों मसर्रतें",
+                "urdu": "سبھی کچھ ہے تیرا دیا ہوا سبھی راحتیں سبھی کلفتیں \nکبھی صحبتیں کبھی فرقتیں کبھی دوریاں کبھی قربتیں \nیہ سخن جو ہم نے رقم کیے یہ ہیں سب ورق تری یاد کے \nکوئی لمحہ صبح وصال کا کوئی شام ہجر کی مدتیں \nجو تمہاری مان لیں ناصحا تو رہے گا دامن دل میں کیا \nنہ کسی عدو کی عداوتیں نہ کسی صنم کی مروتیں \nچلو آؤ تم کو دکھائیں ہم جو بچا ہے مقتل شہر میں \nیہ مزار اہل صفا کے ہیں یہ ہیں اہل صدق کی تربتیں \nمری جان آج کا غم نہ کر کہ نہ جانے کاتب وقت نے \nکسی اپنے کل میں بھی بھول کر کہیں لکھ رکھی ہوں مسرتیں",
+                "english": "sabhī kuchh hai terā diyā huā sabhī rāhateñ sabhī kulfateñ \nkabhī sohbateñ kabhī furqateñ kabhī dūriyāñ kabhī qurbateñ \nye suḳhan jo ham ne raqam kiye ye haiñ sab varaq tirī yaad ke \nkoī lamha sub.h-e-visāl kā koī shām-e-hijr kī muddateñ \njo tumhārī maan leñ nāsehā to rahegā dāman-e-dil meñ kyā \nna kisī adū kī adāvateñ na kisī sanam kī muravvateñ \nchalo aao tum ko dikhā.eñ ham jo bachā hai maqtal-e-shahr meñ \nye mazār ahl-e-safā ke haiñ ye haiñ ahl-e-sidq kī turbateñ \nmirī jaan aaj kā ġham na kar ki na jaane kātib-e-vaqt ne \nkisī apne kal meñ bhī bhuul kar kahīñ likh rakhī hoñ masarrateñ"
+            }
+        },
+        {
+            "poem_id": 325,
+            "poem_title": "Shaam E Firaaq Ab Na Puuchh Aaii Aur Aa Ke Tal Gaii",
+            "poem": {
+                "hindi": "शाम-ए-फ़िराक़ अब न पूछ आई और आ के टल गई \nदिल था कि फिर बहल गया जाँ थी कि फिर सँभल गई \nबज़्म-ए-ख़याल में तिरे हुस्न की शम्अ जल गई \nदर्द का चाँद बुझ गया हिज्र की रात ढल गई \nजब तुझे याद कर लिया सुब्ह महक महक उठी \nजब तिरा ग़म जगा लिया रात मचल मचल गई \nदिल से तो हर मोआ'मला कर के चले थे साफ़ हम \nकहने में उन के सामने बात बदल बदल गई \nआख़िर-ए-शब के हम-सफ़र 'फ़ैज़' न जाने क्या हुए \nरह गई किस जगह सबा सुब्ह किधर निकल गई",
+                "urdu": "شام فراق اب نہ پوچھ آئی اور آ کے ٹل گئی \nدل تھا کہ پھر بہل گیا جاں تھی کہ پھر سنبھل گئی \nبزم خیال میں ترے حسن کی شمع جل گئی \nدرد کا چاند بجھ گیا ہجر کی رات ڈھل گئی \nجب تجھے یاد کر لیا صبح مہک مہک اٹھی \nجب ترا غم جگا لیا رات مچل مچل گئی \nدل سے تو ہر معاملہ کر کے چلے تھے صاف ہم \nکہنے میں ان کے سامنے بات بدل بدل گئی \nآخر شب کے ہم سفر فیضؔ نہ جانے کیا ہوئے \nرہ گئی کس جگہ صبا صبح کدھر نکل گئی",
+                "english": "shām-e-firāq ab na pūchh aa.ī aur aa ke Tal ga.ī \ndil thā ki phir bahal gayā jaañ thī ki phir sambhal ga.ī \nbazm-e-ḳhayāl meñ tire husn kī sham.a jal ga.ī \ndard kā chāñd bujh gayā hijr kī raat Dhal ga.ī \njab tujhe yaad kar liyā sub.h mahak mahak uThī \njab tirā ġham jagā liyā raat machal machal ga.ī \ndil se to har mo.āmla kar ke chale the saaf ham \nkahne meñ un ke sāmne baat badal badal ga.ī \nāḳhir-e-shab ke ham-safar 'faiz' na jaane kyā hue \nrah ga.ī kis jagah sabā sub.h kidhar nikal ga.ī"
+            }
+        },
+        {
+            "poem_id": 326,
+            "poem_title": "Shaikh Saahab Se Rasm O Raah Na Kii",
+            "poem": {
+                "hindi": "शैख़ साहब से रस्म-ओ-राह न की \nशुक्र है ज़िंदगी तबाह न की \nतुझ को देखा तो सेर-चश्म हुए \nतुझ को चाहा तो और चाह न की \nतेरे दस्त-ए-सितम का इज्ज़ नहीं \nदिल ही काफ़िर था जिस ने आह न की \nथे शब-ए-हिज्र काम और बहुत \nहम ने फ़िक्र-ए-दिल-ए-तबाह न की \nकौन क़ातिल बचा है शहर में 'फ़ैज़' \nजिस से यारों ने रस्म-ओ-राह न की",
+                "urdu": "شیخ صاحب سے رسم و راہ نہ کی \nشکر ہے زندگی تباہ نہ کی \nتجھ کو دیکھا تو سیر چشم ہوئے \nتجھ کو چاہا تو اور چاہ نہ کی \nتیرے دست ستم کا عجز نہیں \nدل ہی کافر تھا جس نے آہ نہ کی \nتھے شب ہجر کام اور بہت \nہم نے فکر دل تباہ نہ کی \nکون قاتل بچا ہے شہر میں فیضؔ \nجس سے یاروں نے رسم و راہ نہ کی",
+                "english": "shaiḳh sāhab se rasm-o-rāh na kī \nshukr hai zindagī tabāh na kī \ntujh ko dekhā to ser-chashm hue \ntujh ko chāhā to aur chaah na kī \ntere dast-e-sitam kā ijz nahīñ \ndil hī kāfir thā jis ne aah na kī \nthe shab-e-hijr kaam aur bahut \nham ne fikr-e-dil-e-tabāh na kī \nkaun qātil bachā hai shahr meñ 'faiz' \njis se yāroñ ne rasm-o-rāh na kī"
+            }
+        },
+        {
+            "poem_id": 327,
+            "poem_title": "Tire Gam Ko Jaan Kii Talaash Thii Tire Jaan Nisaar Chale Gae",
+            "poem": {
+                "hindi": "तिरे ग़म को जाँ की तलाश थी तिरे जाँ-निसार चले गए \nतिरी रह में करते थे सर तलब सर-ए-रहगुज़ार चले गए \nतिरी कज-अदाई से हार के शब-ए-इंतिज़ार चली गई \nमिरे ज़ब्त-ए-हाल से रूठ कर मिरे ग़म-गुसार चले गए \nन सवाल-ए-वस्ल न अर्ज़-ए-ग़म न हिकायतें न शिकायतें \nतिरे अहद में दिल-ए-ज़ार के सभी इख़्तियार चले गए \nये हमीं थे जिन के लिबास पर सर-ए-रह सियाही लिखी गई \nयही दाग़ थे जो सजा के हम सर-ए-बज़्म-ए-यार चले गए \nन रहा जुनून-ए-रुख़-ए-वफ़ा ये रसन ये दार करोगे क्या \nजिन्हें जुर्म-ए-इश्क़ पे नाज़ था वो गुनाहगार चले गए",
+                "urdu": "ترے غم کو جاں کی تلاش تھی ترے جاں نثار چلے گئے \nتری رہ میں کرتے تھے سر طلب سر رہ گزار چلے گئے \nتری کج ادائی سے ہار کے شب انتظار چلی گئی \nمرے ضبط حال سے روٹھ کر مرے غم گسار چلے گئے \nنہ سوال وصل نہ عرض غم نہ حکایتیں نہ شکایتیں \nترے عہد میں دل زار کے سبھی اختیار چلے گئے \nیہ ہمیں تھے جن کے لباس پر سر رہ سیاہی لکھی گئی \nیہی داغ تھے جو سجا کے ہم سر بزم یار چلے گئے \nنہ رہا جنون رخ وفا یہ رسن یہ دار کرو گے کیا \nجنہیں جرم عشق پہ ناز تھا وہ گناہ گار چلے گئے",
+                "english": "tire ġham ko jaañ kī talāsh thī tire jāñ-nisār chale ga.e \ntirī rah meñ karte the sar talab sar-e-rahguzār chale ga.e \ntirī kaj-adā.ī se haar ke shab-e-intizār chalī ga.ī \nmire zabt-e-hāl se ruuTh kar mire ġham-gusār chale ga.e \nna savāl-e-vasl na arz-e-ġham na hikāyateñ na shikāyateñ \ntire ahd meñ dil-e-zār ke sabhī iḳhtiyār chale ga.e \nye hamīñ the jin ke libās par sar-e-rah siyāhī likhī ga.ī \nyahī daaġh the jo sajā ke ham sar-e-bazm-e-yār chale ga.e \nna rahā junūn-e-ruḳh-e-vafā ye rasan ye daar karoge kyā \njinheñ jurm-e-ishq pe naaz thā vo gunāhgār chale ga.e"
+            }
+        },
+        {
+            "poem_id": 328,
+            "poem_title": "Tirii Umiid Tiraa Intizaar Jab Se Hai",
+            "poem": {
+                "hindi": "तिरी उमीद तिरा इंतिज़ार जब से है \nन शब को दिन से शिकायत न दिन को शब से है \nकिसी का दर्द हो करते हैं तेरे नाम रक़म \nगिला है जो भी किसी से तिरे सबब से है \nहुआ है जब से दिल-ए-ना-सुबूर बे-क़ाबू \nकलाम तुझ से नज़र को बड़े अदब से है \nअगर शरर है तो भड़के जो फूल है तो खिले \nतरह तरह की तलब तेरे रंग-ए-लब से है \nकहाँ गए शब-ए-फ़ुर्क़त के जागने वाले \nसितारा-ए-सहरी हम-कलाम कब से है",
+                "urdu": "تری امید ترا انتظار جب سے ہے \nنہ شب کو دن سے شکایت نہ دن کو شب سے ہے \nکسی کا درد ہو کرتے ہیں تیرے نام رقم \nگلہ ہے جو بھی کسی سے ترے سبب سے ہے \nہوا ہے جب سے دل ناصبور بے قابو \nکلام تجھ سے نظر کو بڑے ادب سے ہے \nاگر شرر ہے تو بھڑکے جو پھول ہے تو کھلے \nطرح طرح کی طلب تیرے رنگ لب سے ہے \nکہاں گئے شب فرقت کے جاگنے والے \nستارۂ سحری ہم کلام کب سے ہے",
+                "english": "tirī umiid tirā intizār jab se hai \nna shab ko din se shikāyat na din ko shab se hai \nkisī kā dard ho karte haiñ tere naam raqam \ngila hai jo bhī kisī se tire sabab se hai \nhuā hai jab se dil-e-nā-subūr be-qābū \nkalām tujh se nazar ko baḌe adab se hai \nagar sharar hai to bhaḌke jo phuul hai to khile \ntarah tarah kī talab tere rañg-e-lab se hai \nkahāñ ga.e shab-e-furqat ke jāgne vaale \nsitāra-e-saharī ham-kalām kab se hai"
+            }
+        },
+        {
+            "poem_id": 329,
+            "poem_title": "Tum Aae Ho Na Shab E Intizaar Guzrii Hai",
+            "poem": {
+                "hindi": "तुम आए हो न शब-ए-इंतिज़ार गुज़री है \nतलाश में है सहर बार बार गुज़री है \nजुनूँ में जितनी भी गुज़री ब-कार गुज़री है \nअगरचे दिल पे ख़राबी हज़ार गुज़री है \nहुई है हज़रत-ए-नासेह से गुफ़्तुगू जिस शब \nवो शब ज़रूर सर-ए-कू-ए-यार गुज़री है \nवो बात सारे फ़साने में जिस का ज़िक्र न था \nवो बात उन को बहुत ना-गवार गुज़री है \nन गुल खिले हैं न उन से मिले न मय पी है \nअजीब रंग में अब के बहार गुज़री है \nचमन पे ग़ारत-ए-गुल-चीं से जाने क्या गुज़री \nक़फ़स से आज सबा बे-क़रार गुज़री है",
+                "urdu": "تم آئے ہو نہ شب انتظار گزری ہے \nتلاش میں ہے سحر بار بار گزری ہے \nجنوں میں جتنی بھی گزری بکار گزری ہے \nاگرچہ دل پہ خرابی ہزار گزری ہے \nہوئی ہے حضرت ناصح سے گفتگو جس شب \nوہ شب ضرور سر کوئے یار گزری ہے \nوہ بات سارے فسانے میں جس کا ذکر نہ تھا \nوہ بات ان کو بہت نا گوار گزری ہے \nنہ گل کھلے ہیں نہ ان سے ملے نہ مے پی ہے \nعجیب رنگ میں اب کے بہار گزری ہے \nچمن پہ غارت گلچیں سے جانے کیا گزری \nقفس سے آج صبا بے قرار گزری ہے",
+                "english": "tum aa.e ho na shab-e-intizār guzrī hai \ntalāsh meñ hai sahar baar baar guzrī hai \njunūñ meñ jitnī bhī guzrī ba-kār guzrī hai \nagarche dil pe ḳharābī hazār guzrī hai \nhuī hai hazrat-e-nāseh se guftugū jis shab \nvo shab zarūr sar-e-kū-e-yār guzrī hai \nvo baat saare fasāne meñ jis kā zikr na thā \nvo baat un ko bahut nā-gavār guzrī hai \nna gul khile haiñ na un se mile na mai pī hai \najiib rañg meñ ab ke bahār guzrī hai \nchaman pe ġhārat-e-gul-chīñ se jaane kyā guzrī \nqafas se aaj sabā be-qarār guzrī hai"
+            }
+        },
+        {
+            "poem_id": 330,
+            "poem_title": "Tumhaarii Yaad Ke Jab Zakhm Bharne Lagte Hain",
+            "poem": {
+                "hindi": "तुम्हारी याद के जब ज़ख़्म भरने लगते हैं \nकिसी बहाने तुम्हें याद करने लगते हैं \nहदीस-ए-यार के उनवाँ निखरने लगते हैं \nतो हर हरीम में गेसू सँवरने लगते हैं \nहर अजनबी हमें महरम दिखाई देता है \nजो अब भी तेरी गली से गुज़रने लगते हैं \nसबा से करते हैं ग़ुर्बत-नसीब ज़िक्र-ए-वतन \nतो चश्म-ए-सुब्ह में आँसू उभरने लगते हैं \nवो जब भी करते हैं इस नुत्क़ ओ लब की बख़िया-गरी \nफ़ज़ा में और भी नग़्मे बिखरने लगते हैं \nदर-ए-क़फ़स पे अँधेरे की मोहर लगती है \nतो 'फ़ैज़' दिल में सितारे उतरने लगते हैं",
+                "urdu": "تمہاری یاد کے جب زخم بھرنے لگتے ہیں \nکسی بہانے تمہیں یاد کرنے لگتے ہیں \nحدیث یار کے عنواں نکھرنے لگتے ہیں \nتو ہر حریم میں گیسو سنورنے لگتے ہیں \nہر اجنبی ہمیں محرم دکھائی دیتا ہے \nجو اب بھی تیری گلی سے گزرنے لگتے ہیں \nصبا سے کرتے ہیں غربت نصیب ذکر وطن \nتو چشم صبح میں آنسو ابھرنے لگتے ہیں \nوہ جب بھی کرتے ہیں اس نطق و لب کی بخیہ گری \nفضا میں اور بھی نغمے بکھرنے لگتے ہیں \nدر قفس پہ اندھیرے کی مہر لگتی ہے \nتو فیضؔ دل میں ستارے اترنے لگتے ہیں",
+                "english": "tumhārī yaad ke jab zaḳhm bharne lagte haiñ \nkisī bahāne tumheñ yaad karne lagte haiñ \nhadīs-e-yār ke unvāñ nikharne lagte haiñ \nto har harīm meñ gesū sañvarne lagte haiñ \nhar ajnabī hameñ mahram dikhā.ī detā hai \njo ab bhī terī galī se guzarne lagte haiñ \nsabā se karte haiñ ġhurbat-nasīb zikr-e-vatan \nto chashm-e-sub.h meñ aañsū ubharne lagte haiñ \nvo jab bhī karte haiñ is nutq o lab kī baḳhiya-garī \nfazā meñ aur bhī naġhme bikharne lagte haiñ \ndar-e-qafas pe añdhere kī mohr lagtī hai \nto 'faiz' dil meñ sitāre utarne lagte haiñ"
+            }
+        },
+        {
+            "poem_id": 331,
+            "poem_title": "Vafaa E Vaada Nahiin Vaada E Digar Bhii Nahiin",
+            "poem": {
+                "hindi": "वफ़ा-ए-वादा नहीं वादा-ए-दिगर भी नहीं \nवो मुझ से रूठे तो थे लेकिन इस क़दर भी नहीं \nबरस रही है हरीम-ए-हवस में दौलत-ए-हुस्न \nगदा-ए-इश्क़ के कासे में इक नज़र भी नहीं \nन जाने किस लिए उम्मीद-वार बैठा हूँ \nइक ऐसी राह पे जो तेरी रहगुज़र भी नहीं \nनिगाह-ए-शौक़ सर-ए-बज़्म बे-हिजाब न हो \nवो बे-ख़बर ही सही इतने बे-ख़बर भी नहीं \nये अहद-ए-तर्क-ए-मोहब्बत है किस लिए आख़िर \nसुकून-ए-क़ल्ब उधर भी नहीं इधर भी नहीं",
+                "urdu": "وفائے وعدہ نہیں وعدۂ دگر بھی نہیں \nوہ مجھ سے روٹھے تو تھے لیکن اس قدر بھی نہیں \nبرس رہی ہے حریم ہوس میں دولت حسن \nگدائے عشق کے کاسے میں اک نظر بھی نہیں \nنہ جانے کس لیے امیدوار بیٹھا ہوں \nاک ایسی راہ پہ جو تیری رہ گزر بھی نہیں \nنگاہ شوق سر بزم بے حجاب نہ ہو \nوہ بے خبر ہی سہی اتنے بے خبر بھی نہیں \nیہ عہد ترک محبت ہے کس لیے آخر \nسکون قلب ادھر بھی نہیں ادھر بھی نہیں",
+                "english": "vafā-e-vāda nahīñ vāda-e-digar bhī nahīñ \nvo mujh se rūThe to the lekin is qadar bhī nahīñ \nbaras rahī hai harīm-e-havas meñ daulat-e-husn \ngadā-e-ishq ke kaase meñ ik nazar bhī nahīñ \nna jaane kis liye ummīd-vār baiThā huuñ \nik aisī raah pe jo terī rahguzar bhī nahīñ \nnigāh-e-shauq sar-e-bazm be-hijāb na ho \nvo be-ḳhabar hī sahī itne be-ḳhabar bhī nahīñ \nye ahd-e-tark-e-mohabbat hai kis liye āḳhir \nsukūn-e-qalb udhar bhī nahīñ idhar bhī nahīñ"
+            }
+        },
+        {
+            "poem_id": 332,
+            "poem_title": "Vo Buton Ne Daale Hain Vasvase Ki Dilon Se Khauf E Khudaa Gayaa",
+            "poem": {
+                "hindi": "वो बुतों ने डाले हैं वसवसे कि दिलों से ख़ौफ़-ए-ख़ुदा गया \nवो पड़ी हैं रोज़ क़यामतें कि ख़याल-ए-रोज़-ए-जज़ा गया \nजो नफ़स था ख़ार-ए-गुलू बना जो उठे थे हाथ लहू हुए \nवो नशात-ए-आह-ए-सहर गई वो वक़ार-ए-दस्त-ए-दुआ गया \nन वो रंग फ़स्ल-ए-बहार का न रविश वो अब्र-ए-बहार की \nजिस अदा से यार थे आश्ना वो मिज़ाज-ए-बाद-ए-सबा गया \nजो तलब पे अहद-ए-वफ़ा किया तो वो आबरू-ए-वफ़ा गई \nसर-ए-आम जब हुए मुद्दई' तो सवाब-ए-सिदक़-ओ-सफ़ा गया \nअभी बादबान को तह रखो अभी मुज़्तरिब है रुख़-ए-हवा \nकिसी रास्ते में है मुंतज़िर वो सुकूँ जो आ के चला गया",
+                "urdu": "وہ بتوں نے ڈالے ہیں وسوسے کہ دلوں سے خوف خدا گیا \nوہ پڑی ہیں روز قیامتیں کہ خیال روز جزا گیا \nجو نفس تھا خار گلو بنا جو اٹھے تھے ہاتھ لہو ہوئے \nوہ نشاط آہ سحر گئی وہ وقار دست دعا گیا \nنہ وہ رنگ فصل بہار کا نہ روش وہ ابر بہار کی \nجس ادا سے یار تھے آشنا وہ مزاج باد صبا گیا \nجو طلب پہ عہد وفا کیا تو وہ آبروئے وفا گئی \nسر عام جب ہوئے مدعی تو ثواب صدق و صفا گیا \nابھی بادبان کو تہ رکھو ابھی مضطرب ہے رخ ہوا \nکسی راستے میں ہے منتظر وہ سکوں جو آ کے چلا گیا",
+                "english": "vo butoñ ne Daale haiñ vasvase ki diloñ se ḳhauf-e-ḳhudā gayā \nvo paḌī haiñ roz qayāmateñ ki ḳhayāl-e-roz-e-jazā gayā \njo nafas thā ḳhār-e-gulū banā jo uThe the haath lahū hue \nvo nashāt-e-āh-e-sahr ga.ī vo vaqār-e-dast-e-duā gayā \nna vo rañg fasl-e-bahār kā na ravish vo abr-e-bahār kī \njis adā se yaar the āshnā vo mizāj-e-bād-e-sabā gayā \njo talab pe ahd-e-vafā kiyā to vo ābrū-e-vafā ga.ī \nsar-e-ām jab hue mudda.ī to savāb-e-sidq-o-safā gayā \nabhī bādbān ko tah rakho abhī muztarib hai ruḳh-e-havā \nkisī rāste meñ hai muntazir vo sukūñ jo aa ke chalā gayā"
+            }
+        },
+        {
+            "poem_id": 333,
+            "poem_title": "Ye Jafaa E Gam Kaa Chaara Vo Najaat E Dil Kaa Aalam",
+            "poem": {
+                "hindi": "ये जफ़ा-ए-ग़म का चारा वो नजात-ए-दिल का आलम \nतिरा हुस्न दस्त-ए-ईसा तिरी याद रू-ए-मर्यम \nदिल ओ जाँ फ़िदा-ए-राहे कभी आ के देख हमदम \nसर-ए-कू-ए-दिल-फ़िगाराँ शब-ए-आरज़ू का आलम \nतिरी दीद से सिवा है तिरे शौक़ में बहाराँ \nवो चमन जहाँ गिरी है तिरे गेसुओं की शबनम \nये अजब क़यामतें हैं तिरे रहगुज़र में गुज़राँ \nन हुआ कि मर मिटें हम न हुआ कि जी उठें हम \nलो सुनी गई हमारी यूँ फिरे हैं दिन कि फिर से \nवही गोशा-ए-क़फ़स है वही फ़स्ल-ए-गुल का मातम",
+                "urdu": "یہ جفائے غم کا چارہ وہ نجات دل کا عالم \nترا حسن دست عیسیٰ تری یاد روئے مریم \nدل و جاں فدائے راہے کبھی آ کے دیکھ ہمدم \nسر کوئے دل فگاراں شب آرزو کا عالم \nتری دید سے سوا ہے ترے شوق میں بہاراں \nوہ چمن جہاں گری ہے ترے گیسوؤں کی شبنم \nیہ عجب قیامتیں ہیں ترے رہ گزر میں گزراں \nنہ ہوا کہ مر مٹیں ہم نہ ہوا کہ جی اٹھیں ہم \nلو سنی گئی ہماری یوں پھرے ہیں دن کہ پھر سے \nوہی گوشۂ قفس ہے وہی فصل گل کا ماتم",
+                "english": "ye jafā-e-ġham kā chāra vo najāt-e-dil kā aalam \ntirā husn dast-e-īsā tirī yaad rū-e-maryam \ndil o jaañ fidā-e-rāhe kabhī aa ke dekh hamdam \nsar-e-kū-e-dil-figārāñ shab-e-ārzū kā aalam \ntirī diid se sivā hai tire shauq meñ bahārāñ \nvo chaman jahāñ girī hai tire gesuoñ kī shabnam \nye ajab qayāmateñ haiñ tire rahguzar meñ guzarāñ \nna huā ki mar miTeñ ham na huā ki jī uTheñ ham \nlo sunī ga.ī hamārī yuuñ phire haiñ din ki phir se \nvahī gosha-e-qafas hai vahī fasl-e-gul kā mātam"
+            }
+        },
+        {
+            "poem_id": 334,
+            "poem_title": "Ye Kis Khalish Ne Phir Is Dil Men Aashiyaana Kiyaa",
+            "poem": {
+                "hindi": "ये किस ख़लिश ने फिर इस दिल में आशियाना किया \nफिर आज किस ने सुख़न हम से ग़ाएबाना किया \nग़म-ए-जहाँ हो रुख़-ए-यार हो कि दस्त-ए-अदू \nसुलूक जिस से किया हम ने आशिक़ाना किया \nथे ख़ाक-ए-राह भी हम लोग क़हर-ए-तूफ़ाँ भी \nसहा तो क्या न सहा और किया तो क्या न किया \nख़ुशा कि आज हर इक मुद्दई के लब पर है \nवो राज़ जिस ने हमें राँदा-ए-ज़माना किया \nवो हीला-गर जो वफ़ा-जू भी है जफ़ा-ख़ू भी \nकिया भी 'फ़ैज़' तो किस बुत से दोस्ताना किया",
+                "urdu": "یہ کس خلش نے پھر اس دل میں آشیانہ کیا \nپھر آج کس نے سخن ہم سے غائبانہ کیا \nغم جہاں ہو رخ یار ہو کہ دست عدو \nسلوک جس سے کیا ہم نے عاشقانہ کیا \nتھے خاک راہ بھی ہم لوگ قہر طوفاں بھی \nسہا تو کیا نہ سہا اور کیا تو کیا نہ کیا \nخوشا کہ آج ہر اک مدعی کے لب پر ہے \nوہ راز جس نے ہمیں راندۂ زمانہ کیا \nوہ حیلہ گر جو وفا جو بھی ہے جفاخو بھی \nکیا بھی فیضؔ تو کس بت سے دوستانہ کیا",
+                "english": "ye kis ḳhalish ne phir is dil meñ āshiyāna kiyā \nphir aaj kis ne suḳhan ham se ġhā.ebāna kiyā \nġham-e-jahāñ ho ruḳh-e-yār ho ki dast-e-adū \nsulūk jis se kiyā ham ne āshiqāna kiyā \nthe ḳhāk-e-rāh bhī ham log qahr-e-tūfāñ bhī \nsahā to kyā na sahā aur kiyā to kyā na kiyā \nḳhushā ki aaj har ik mudda.ī ke lab par hai \nvo raaz jis ne hameñ rāñda-e-zamāna kiyā \nvo hīla-gar jo vafā-jū bhī hai jafā-ḳhū bhī \nkiyā bhī 'faiz' to kis but se dostāna kiyā"
+            }
+        },
+        {
+            "poem_id": 335,
+            "poem_title": "Yuun Sajaa Chaand Ki Jhalkaa Tire Andaaz Kaa Rang",
+            "poem": {
+                "hindi": "यूँ सजा चाँद कि झलका तिरे अंदाज़ का रंग \nयूँ फ़ज़ा महकी कि बदला मिरे हमराज़ का रंग \nसाया-ए-चश्म में हैराँ रुख़-ए-रौशन का जमाल \nसुर्ख़ी-ए-लब में परेशाँ तिरी आवाज़ का रंग \nबे-पिए हूँ कि अगर लुत्फ़ करो आख़िर-ए-शब \nशीशा-ए-मय में ढले सुब्ह के आग़ाज़ का रंग \nचंग ओ नय रंग पे थे अपने लहू के दम से \nदिल ने लय बदली तो मद्धम हुआ हर साज़ का रंग \nइक सुख़न और कि फिर रंग-ए-तकल्लुम तेरा \nहर्फ़-ए-सादा को इनायत करे ए'जाज़ का रंग",
+                "urdu": "یوں سجا چاند کہ جھلکا ترے انداز کا رنگ \nیوں فضا مہکی کہ بدلا مرے ہم راز کا رنگ \nسایۂ چشم میں حیراں رخ روشن کا جمال \nسرخیٔ لب میں پریشاں تری آواز کا رنگ \nبے پیے ہوں کہ اگر لطف کرو آخر شب \nشیشۂ مے میں ڈھلے صبح کے آغاز کا رنگ \nچنگ و نے رنگ پہ تھے اپنے لہو کے دم سے \nدل نے لے بدلی تو مدھم ہوا ہر ساز کا رنگ \nاک سخن اور کہ پھر رنگ تکلم تیرا \nحرف سادہ کو عنایت کرے اعجاز کا رنگ",
+                "english": "yuuñ sajā chāñd ki jhalkā tire andāz kā rañg \nyuuñ fazā mahkī ki badlā mire hamrāz kā rañg \nsāya-e-chashm meñ hairāñ ruḳh-e-raushan kā jamāl \nsurḳhī-e-lab meñ pareshāñ tirī āvāz kā rañg \nbe-piye huuñ ki agar lutf karo āḳhir-e-shab \nshīsha-e-mai meñ Dhale sub.h ke āġhāz kā rañg \nchañg o nai rañg pe the apne lahū ke dam se \ndil ne lai badlī to maddham huā har saaz kā rañg \nik suḳhan aur ki phir rañg-e-takallum terā \nharf-e-sāda ko ināyat kare e.ajāz kā rañg"
+            }
+        }
+    ]
+}

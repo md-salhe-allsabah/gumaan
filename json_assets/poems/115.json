@@ -1,0 +1,11 @@
+{
+    "poem_id": 115,
+    "poem_title": "Har Shai Musaafir Har Chiiz Raahii",
+    "poet_id": 3,
+    "poet": "Allama Iqbal",
+    "poem": {
+        "hindi": "हर शय मुसाफ़िर हर चीज़ राही \nक्या चाँद तारे क्या मुर्ग़ ओ माही \nतू मर्द-ए-मैदाँ तू मीर-ए-लश्कर \nनूरी हुज़ूरी तेरे सिपाही \nकुछ क़द्र अपनी तू ने न जानी \nये बे-सवादी ये कम-निगाही \nदुनिया-ए-दूँ की कब तक ग़ुलामी \nया राहेबी कर या पादशाही \nपीर-ए-हरम को देखा है मैं ने \nकिरदार-ए-बे-सोज़ गुफ़्तार वाही",
+        "urdu": "ہر شے مسافر ہر چیز راہی \nکیا چاند تارے کیا مرغ و ماہی \nتو مرد میداں تو میر لشکر \nنوری حضوری تیرے سپاہی \nکچھ قدر اپنی تو نے نہ جانی \nیہ بے سوادی یہ کم نگاہی \nدنیائے دوں کی کب تک غلامی \nیا راہبی کر یا پادشاہی \nپیر حرم کو دیکھا ہے میں نے \nکردار بے سوز گفتار واہی",
+        "english": "har shai musāfir har chiiz raahī \nkyā chāñd taare kyā murġh o maahī \ntū mard-e-maidāñ tū mīr-e-lashkar \nnuurī huzūrī tere sipāhī \nkuchh qadr apnī tū ne na jaanī \nye be-savādī ye kam-nigāhī \nduniyā-e-dūñ kī kab tak ġhulāmī \nyā rāhebī kar yā pādshāhī \npīr-e-haram ko dekhā hai maiñ ne \nkirdār-e-be-soz guftār vaahī"
+    }
+}

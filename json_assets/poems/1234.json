@@ -1,0 +1,11 @@
+{
+    "poem_id": 1234,
+    "poem_title": "Dil Talabgaar E Naaz E Mah Vash Hai",
+    "poet_id": 29,
+    "poet": "Wali Mohammad Wali",
+    "poem": {
+        "hindi": "दिल तलबगार-ए-नाज़-ए-मह-वश है \nलुत्फ़ उस का अगरचे दिलकश है \nमुझ सूँ क्यूँ कर मिलेगा हैराँ हूँ \nशोख़ है बेवफ़ा है सरकश है \nक्या तिरी ज़ुल्फ़ क्या तिरे अबरू \nहर तरफ़ सूँ मुझे कशाकश है \nतुझ बिन ऐ दाग़-बख़्श-ए-सीना ओ दिल \nचमन-ए-लाला दश्त-ए-आतश है \nऐ 'वली' तजरबे सूँ पाया हूँ \nशोला-ए-आह-ए-शौक़ बे-ग़श है",
+        "urdu": "دل طلب گار ناز مہوش ہے \nلطف اس کا اگرچہ دل کش ہے \nمجھ سوں کیوں کر ملے گا حیراں ہوں \nشوخ ہے بے وفا ہے سرکش ہے \nکیا تری زلف کیا ترے ابرو \nہر طرف سوں مجھے کشاکش ہے \nتجھ بن اے داغ بخش سینہ و دل \nچمن لالہ دشت آتش ہے \nاے ولیؔ تجربے سوں پایا ہوں \nشعلۂ آہ شوق بے غش ہے",
+        "english": "dil talabgār-e-nāz-e-mah-vash hai \nlutf us kā agarche dilkash hai \nmujh suuñ kyuuñ kar milegā hairāñ huuñ \nshoḳh hai bevafā hai sarkash hai \nkyā tirī zulf kyā tire abrū \nhar taraf suuñ mujhe kashākash hai \ntujh bin ai dāġh-baḳhsh-e-sīna o dil \nchaman-e-lāla dasht-e-ātash hai \nai 'valī' tajrabe suuñ paayā huuñ \nshola-e-āh-e-shauq be-ġhash hai"
+    }
+}

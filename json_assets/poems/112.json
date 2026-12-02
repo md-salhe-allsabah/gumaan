@@ -1,0 +1,11 @@
+{
+    "poem_id": 112,
+    "poem_title": "Fitrat Ko Khirad Ke Ruu Ba Ruu Kar",
+    "poet_id": 3,
+    "poet": "Allama Iqbal",
+    "poem": {
+        "hindi": "फ़ितरत को ख़िरद के रू-ब-रू कर \nतस्ख़ीर-ए-मक़ाम-ए-रंग-ओ-बू कर \nतू अपनी ख़ुदी को खो चुका है \nखोई हुई शय की जुस्तुजू कर \nतारों की फ़ज़ा है बे-कराना \nतू भी ये मक़ाम-ए-आरज़ू कर \nउर्यां हैं तिरे चमन की हूरें \nचाक-ए-गुल-ओ-लाला को रफ़ू कर \nबे-ज़ौक़ नहीं अगरचे फ़ितरत \nजो उस से न हो सका वो तू कर",
+        "urdu": "فطرت کو خرد کے روبرو کر \nتسخیر مقام رنگ و بو کر \nتو اپنی خودی کو کھو چکا ہے \nکھوئی ہوئی شے کی جستجو کر \nتاروں کی فضا ہے بیکرانہ \nتو بھی یہ مقام آرزو کر \nعریاں ہیں ترے چمن کی حوریں \nچاک گل و لالہ کو رفو کر \nبے ذوق نہیں اگرچہ فطرت \nجو اس سے نہ ہو سکا وہ تو کر",
+        "english": "fitrat ko ḳhirad ke rū-ba-rū kar \ntasḳhīr-e-maqām-e-rañg-o-bū kar \ntū apnī ḳhudī ko kho chukā hai \nkhoī huī shai kī justujū kar \ntāroñ kī fazā hai be-karāna \ntū bhī ye maqām-e-ārzū kar \nuryāñ haiñ tire chaman kī hūreñ \nchāk-e-gul-o-lāla ko rafū kar \nbe-zauq nahīñ agarche fitrat \njo us se na ho sakā vo tū kar"
+    }
+}

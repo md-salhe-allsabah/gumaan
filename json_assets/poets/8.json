@@ -1,0 +1,61 @@
+{
+    "poet_id": 8,
+    "poet_name": "Fahmida Riaz",
+    "poem_counts": 6,
+    "poems": [
+        {
+            "poem_id": 280,
+            "poem_title": "Chaar Suu Hai Badii Vahshat Kaa Samaan",
+            "poem": {
+                "hindi": "चार-सू है बड़ी वहशत का समाँ \nकिसी आसेब का साया है यहाँ \nकोई आवाज़ सी है मर्सियाँ-ख़्वाँ \nशहर का शहर बना गोरिस्ताँ \nएक मख़्लूक़ जो बस्ती है यहाँ \nजिस पे इंसाँ का गुज़रता है गुमाँ \nख़ुद तो साकित है मिसाल-ए-तस्वीर \nजुम्बिश-ए-ग़ैर से है रक़्स-कुनाँ \nकोई चेहरा नहीं जुज़ ज़ेर-ए-नक़ाब \nन कोई जिस्म है जुज़ बे-दिल-ओ-जाँ \nउलमा हैं दुश्मन-ए-फ़हम-ओ-तहक़ीक़ \nकोदनी शेवा-ए-दानिश-मंदाँ \nशाइ'र-ए-क़ौम पे बन आई है \nकिज़्ब कैसे हो तसव्वुफ़ में निहाँ \nलब हैं मसरूफ़-ए-क़सीदा-गोई \nऔर आँखों में है ज़िल्लत उर्यां \nसब्ज़ ख़त आक़िबत-ओ-दीं के असीर \nपारसा ख़ुश-तन-ओ-नौ-ख़ेज़ जवाँ \nये ज़न-ए-नग़्मा-गर-ओ-इश्क़-शिआ'र \nयास-ओ-हसरत से हुई है हैराँ \nकिस से अब आरज़ू-ए-वस्ल करें \nइस ख़राबे में कोई मर्द कहाँ",
+                "urdu": "چار سو ہے بڑی وحشت کا سماں \nکسی آسیب کا سایہ ہے یہاں \nکوئی آواز سی ہے مرثیہ خواں \nشہر کا شہر بنا گورستاں \nایک مخلوق جو بستی ہے یہاں \nجس پہ انساں کا گزرتا ہے گماں \nخود تو ساکت ہے مثال تصویر \nجنبش غیر سے ہے رقص کناں \nکوئی چہرہ نہیں جز زیر نقاب \nنہ کوئی جسم ہے جز بے دل و جاں \nعلما ہیں دشمن فہم و تحقیق \nکودنی شیوۂ دانش منداں \nشاعر قوم پہ بن آئی ہے \nکذب کیسے ہو تصوف میں نہاں \nلب ہیں مصروف قصیدہ گوئی \nاور آنکھوں میں ہے ذلت عریاں \nسبز خط عاقبت و دیں کے اسیر \nپارسا خوش تن و نو خیز جواں \nیہ زن نغمہ گر و عشق شعار \nیاس و حسرت سے ہوئی ہے حیراں \nکس سے اب آرزوئے وصل کریں \nاس خرابے میں کوئی مرد کہاں",
+                "english": "chār-sū hai baḌī vahshat kā samāñ \nkisī aaseb kā saaya hai yahāñ \nkoī āvāz sī hai marsiyāñ-ḳhvāñ \nshahr kā shahr banā goristāñ \nek maḳhlūq jo bastī hai yahāñ \njis pe insāñ kā guzartā hai gumāñ \nḳhud to sākit hai misāl-e-tasvīr \njumbish-e-ġhair se hai raqs-kunāñ \nkoī chehra nahīñ juz zer-e-naqāb \nna koī jism hai juz be-dil-o-jāñ \nulmā haiñ dushman-e-fahm-o-tahaqīq \nkodanī sheva-e-dānish-mandāñ \nshā.ir-e-qaum pe ban aa.ī hai \nkizb kaise ho tasavvuf meñ nihāñ \nlab haiñ masrūf-e-qasīda-goī \naur āñkhoñ meñ hai zillat uryāñ \nsabz ḳhat āqibat-o-dīñ ke asiir \npārsā ḳhush-tan-o-nau-ḳhez javāñ \nye zan-e-naġhma-gar-o-ishq-shi.ār \nyās-o-hasrat se huī hai hairāñ \nkis se ab ārzū-e-vasl kareñ \nis ḳharābe meñ koī mard kahāñ"
+            }
+        },
+        {
+            "poem_id": 281,
+            "poem_title": "Jo Mujh Men Chhupaa Meraa Galaa Ghont Rahaa Hai",
+            "poem": {
+                "hindi": "जो मुझ में छुपा मेरा गला घोंट रहा है \nया वो कोई इबलीस है या मेरा ख़ुदा है \nजब सर में नहीं इश्क़ तो चेहरे पे चमक है \nये नख़्ल ख़िज़ाँ आई तो शादाब हुआ है \nक्या मेरा ज़ियाँ है जो मुक़ाबिल तिरे आ जाऊँ \nये अम्र तो मा'लूम कि तू मुझ से बड़ा है \nमैं बंदा-ओ-नाचार कि सैराब न हो पाऊँ \nऐ ज़ाहिर-ओ-मौजूद मिरा जिस्म दुआ है \nहाँ उस के तआ'क़ुब से मिरे दिल में है इंकार \nवो शख़्स किसी को न मिलेगा न मिला है \nक्यूँ नूर-ए-अबद दिल में गुज़र कर नहीं पाता \nसीने की सियाही से नया हर्फ़ लिखा है",
+                "urdu": "جو مجھ میں چھپا میرا گلا گھونٹ رہا ہے \nیا وہ کوئی ابلیس ہے یا میرا خدا ہے \nجب سر میں نہیں عشق تو چہرے پہ چمک ہے \nیہ نخل خزاں آئی تو شاداب ہوا ہے \nکیا میرا زیاں ہے جو مقابل ترے آ جاؤں \nیہ امر تو معلوم کہ تو مجھ سے بڑا ہے \nمیں بندہ و ناچار کہ سیراب نہ ہو پاؤں \nاے ظاہر و موجود مرا جسم دعا ہے \nہاں اس کے تعاقب سے مرے دل میں ہے انکار \nوہ شخص کسی کو نہ ملے گا نہ ملا ہے \nکیوں نور ابد دل میں گزر کر نہیں پاتا \nسینے کی سیاہی سے نیا حرف لکھا ہے",
+                "english": "jo mujh meñ chhupā merā galā ghoñT rahā hai \nyā vo koī iblīs hai yā merā ḳhudā hai \njab sar meñ nahīñ ishq to chehre pe chamak hai \nye naḳhl ḳhizāñ aa.ī to shādāb huā hai \nkyā merā ziyāñ hai jo muqābil tire aa jā.ūñ \nye amr to ma.alūm ki tū mujh se baḌā hai \nmaiñ banda-o-nāchār ki sairāb na ho pā.ūñ \nai zāhir-o-maujūd mirā jism duā hai \nhaañ us ke ta.āqub se mire dil meñ hai inkār \nvo shaḳhs kisī ko na milegā na milā hai \nkyuuñ nūr-e-abad dil meñ guzar kar nahīñ paatā \nsiine kī siyāhī se nayā harf likhā hai"
+            }
+        },
+        {
+            "poem_id": 282,
+            "poem_title": "Kabhii Dhanak Sii Utartii Thii Un Nigaahon Men",
+            "poem": {
+                "hindi": "कभी धनक सी उतरती थी उन निगाहों में \nवो शोख़ रंग भी धीमे पड़े हवाओं में \nमैं तेज़-गाम चली जा रही थी उस की सम्त \nकशिश अजीब थी उस दश्त की सदाओं में \nवो इक सदा जो फ़रेब-ए-सदा से भी कम है \nन डूब जाए कहीं तुंद-रौ हवाओं में \nसुकूत-ए-शाम है और मैं हूँ गोश-बर-आवाज़ \nकि एक वा'दे का अफ़्सूँ सा है फ़ज़ाओं में \nमिरी तरह यूँही गुम-कर्दा-राह छोड़ेगी \nतुम अपनी बाँह न देना हवा की बाँहों में \nनुक़ूश पाँव के लिखते हैं मंज़िल-ए-ना-याफ़्त \nमिरा सफ़र तो है तहरीर मेरी राहों में",
+                "urdu": "کبھی دھنک سی اترتی تھی ان نگاہوں میں \nوہ شوخ رنگ بھی دھیمے پڑے ہواؤں میں \nمیں تیز گام چلی جا رہی تھی اس کی سمت \nکشش عجیب تھی اس دشت کی صداؤں میں \nوہ اک صدا جو فریب صدا سے بھی کم ہے \nنہ ڈوب جائے کہیں تند رو ہواؤں میں \nسکوت شام ہے اور میں ہوں گوش بر آواز \nکہ ایک وعدے کا افسوں سا ہے فضاؤں میں \nمری طرح یوں ہی گم کردہ راہ چھوڑے گی \nتم اپنی بانہہ نہ دینا ہوا کی بانہوں میں \nنقوش پاؤں کے لکھتے ہیں منزل نا یافت \nمرا سفر تو ہے تحریر میری راہوں میں",
+                "english": "kabhī dhanak sī utartī thī un nigāhoñ meñ \nvo shoḳh rañg bhī dhīme paḌe havāoñ meñ \nmaiñ tez-gām chalī jā rahī thī us kī samt \nkashish ajiib thī us dasht kī sadāoñ meñ \nvo ik sadā jo fareb-e-sadā se bhī kam hai \nna Duub jaa.e kahīñ tund-rau havāoñ meñ \nsukūt-e-shām hai aur maiñ huuñ gosh-bar-āvāz \nki ek va.ade kā afsūñ sā hai fazāoñ meñ \nmirī tarah yūñhī gum-karda-rāh chhoḌegī \ntum apnī baañh na denā havā kī bāñhoñ meñ \nnuqūsh paañv ke likhte haiñ manzil-e-nā-yāft \nmirā safar to hai tahrīr merī rāhoñ meñ"
+            }
+        },
+        {
+            "poem_id": 283,
+            "poem_title": "Patthar Se Visaal Maangtii Huun",
+            "poem": {
+                "hindi": "पत्थर से विसाल माँगती हूँ \nमैं आदमियों से कट गई हूँ \nशायद पाऊँ सुराग़-ए-उल्फ़त \nमुट्ठी में ख़ाक-भर रही हूँ \nहर लम्स है जब तपिश से आरी \nकिस आँच से यूँ पिघल रही हूँ \nवो ख़्वाहिश-ए-बोसा भी नहीं अब \nहैरत से होंट काटती हूँ \nइक तिफ़्लक-ए-जुस्तुजू हूँ शायद \nमैं अपने बदन से खेलती हूँ \nअब तब्अ' किसी पे क्यूँ हो राग़िब \nइंसानों को बरत चुकी हूँ",
+                "urdu": "پتھر سے وصال مانگتی ہوں \nمیں آدمیوں سے کٹ گئی ہوں \nشاید پاؤں سراغ الفت \nمٹھی میں خاک بھر رہی ہوں \nہر لمس ہے جب تپش سے عاری \nکس آنچ سے یوں پگھل رہی ہوں \nوہ خواہش بوسہ بھی نہیں اب \nحیرت سے ہونٹ کاٹتی ہوں \nاک طفلک جستجو ہوں شاید \nمیں اپنے بدن سے کھیلتی ہوں \nاب طبع کسی پہ کیوں ہو راغب \nانسانوں کو برت چکی ہوں",
+                "english": "patthar se visāl māñgtī huuñ \nmaiñ ādamiyoñ se kaT ga.ī huuñ \nshāyad pā.ūñ surāġh-e-ulfat \nmuTThī meñ ḳhāk-bhar rahī huuñ \nhar lams hai jab tapish se aarī \nkisī aañch se yuuñ pighal rahī huuñ \nvo ḳhvāhish-e-bosa bhī nahīñ ab \nhairat se hoñT kāTtī huuñ \nik tiflak-e-justujū huuñ shāyad \nmaiñ apne badan se kheltī huuñ \nab tab.a kisī pe kyuuñ ho rāġhib \ninsānoñ ko barat chukī huuñ"
+            }
+        },
+        {
+            "poem_id": 284,
+            "poem_title": "Ye Kis Ke Aansuon Ne Us Naqsh Ko Mitaayaa",
+            "poem": {
+                "hindi": "ये किस के आँसुओं ने उस नक़्श को मिटाया \nजो मेरे लौह-ए-दिल पर तू ने कभी बनाया \nथा दिल जब उस पे माइल था शौक़ सख़्त मुश्किल \nतर्ग़ीब ने उसे भी आसान कर दिखाया \nइक गर्द-बाद में तू ओझल हुआ नज़र से \nइस दश्त-ए-बे-समर से जुज़ ख़ाक कुछ न पाया \nऐ चोब-ए-ख़ुश्क-ए-सहरा वो बाद-ए-शौक़ क्या थी \nमेरी तरह बरहना जिस ने तुझे बनाया \nफिर हम हैं नीम-शब है अंदेशा-ए-अबस है \nवो वाहिमा कि जिस से तेरा यक़ीन आया",
+                "urdu": "یہ کس کے آنسوؤں نے اس نقش کو مٹایا \nجو میرے لوح دل پر تو نے کبھی بنایا \nتھا دل جب اس پہ مائل تھا شوق سخت مشکل \nترغیب نے اسے بھی آسان کر دکھایا \nاک گرد باد میں تو اوجھل ہوا نظر سے \nاس دشت بے ثمر سے جز خاک کچھ نہ پایا \nاے چوب خشک صحرا وہ باد شوق کیا تھی \nمیری طرح برہنہ جس نے تجھے بنایا \nپھر ہم ہیں نیم شب ہے اندیشۂ عبث ہے \nوہ واہمہ کہ جس سے تیرا یقین آیا",
+                "english": "ye kis ke āñsuoñ ne us naqsh ko miTāyā \njo mere lauh-e-dil par tū ne kabhī banāyā \nthā dil jab us pe maa.il thā shauq saḳht mushkil \ntarġhīb ne use bhī āsān kar dikhāyā \nik gard-bād meñ tū ojhal huā nazar se \nis dasht-e-be-samar se juz ḳhaak kuchh na paayā \nai chob-e-ḳhushk-e-sahrā vo bād-e-shauq kyā thī \nmerī tarah barahna jis ne tujhe banāyā \nphir ham haiñ nīm-shab hai andesha-e-abas hai \nvo vāhima ki jis se terā yaqīn aayā"
+            }
+        },
+        {
+            "poem_id": 285,
+            "poem_title": "Ye Pairahan Jo Mirii Ruuh Kaa Utar Na Sakaa",
+            "poem": {
+                "hindi": "ये पैरहन जो मिरी रूह का उतर न सका \nतो नख़-ब-नख़ कहीं पैवस्त रेशा-ए-दिल था \nमुझे मआल-ए-सफ़र का मलाल क्यूँ-कर हो \nकि जब सफ़र ही मिरा फ़ासलों का धोका था \nमैं जब फ़िराक़ की रातों में उस के साथ रही \nवो फिर विसाल के लम्हों में क्यूँ अकेला था \nवो वास्ते की तिरा दरमियाँ भी क्यूँ आए \nख़ुदा के साथ मिरा जिस्म क्यूँ न हो तन्हा \nसराब हूँ मैं तिरी प्यास क्या बुझाऊँगी \nइस इश्तियाक़ से तिश्ना ज़बाँ क़रीब न ला \nसराब हूँ कि बदन की यही शहादत है \nहर एक उज़्व में बहता है रेत का दरिया \nजो मेरे लब पे है शायद वही सदाक़त है \nजो मेरे दिल में है उस हर्फ़-ए-राएगाँ पे न जा \nजिसे मैं तोड़ चुकी हूँ वो रौशनी का तिलिस्म \nशुआ-ए-नूर-ए-अज़ल के सिवा कुछ और न था",
+                "urdu": "یہ پیرہن جو مری روح کا اتر نہ سکا \nتو نخ بہ نخ کہیں پیوست ریشۂ دل تھا \nمجھے مآل سفر کا ملال کیوں کر ہو \nکہ جب سفر ہی مرا فاصلوں کا دھوکا تھا \nمیں جب فراق کی راتوں میں اس کے ساتھ رہی \nوہ پھر وصال کے لمحوں میں کیوں اکیلا تھا \nوہ واسطے کی ترا درمیاں بھی کیوں آئے \nخدا کے ساتھ مرا جسم کیوں نہ ہو تنہا \nسراب ہوں میں تری پیاس کیا بجھاؤں گی \nاس اشتیاق سے تشنہ زباں قریب نہ لا \nسراب ہوں کہ بدن کی یہی شہادت ہے \nہر ایک عضو میں بہتا ہے ریت کا دریا \nجو میرے لب پہ ہے شاید وہی صداقت ہے \nجو میرے دل میں ہے اس حرف رایگاں پہ نہ جا \nجسے میں توڑ چکی ہوں وہ روشنی کا طلسم \nشعاع نور ازل کے سوا کچھ اور نہ تھا",
+                "english": "ye pairahan jo mirī ruuh kā utar na sakā \nto naḳh-ba-naḳh kahīñ paivast resha-e-dil thā \nmujhe ma.āl-e-safar kā malāl kyūñ-kar ho \nki jab safar hī mirā fāsloñ kā dhokā thā \nmaiñ jab firāq kī rātoñ meñ us ke saath rahī \nvo phir visāl ke lamhoñ meñ kyuuñ akelā thā \nvo vāste kī tirā darmiyāñ bhī kyuuñ aa.e \nḳhudā ke saath mirā jism kyuuñ na ho tanhā \nsarāb huuñ maiñ tirī pyaas kyā bujhā.ūñgī \nis ishtiyāq se tishna zabāñ qarīb na lā \nsarāb huuñ ki badan kī yahī shahādat hai \nhar ek uzv meñ bahtā hai ret kā dariyā \njo mere lab pe hai shāyad vahī sadāqat hai \njo mere dil meñ hai us harf-e-rā.egāñ pe na jā \njise maiñ toḌ chukī huuñ vo raushnī kā tilism \nshuā-e-nūr-e-azal ke sivā kuchh aur na thā"
+            }
+        }
+    ]
+}

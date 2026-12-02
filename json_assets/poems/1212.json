@@ -1,0 +1,11 @@
+{
+    "poem_id": 1212,
+    "poem_title": "Sadiyon Se Insaan Ye Suntaa Aayaa Hai",
+    "poet_id": 28,
+    "poet": "Sahir Ludhianvi",
+    "poem": {
+        "hindi": "सदियों से इंसान ये सुनता आया है \nदुख की धूप के आगे सुख का साया है \nहम को इन सस्ती ख़ुशियों का लोभ न दो \nहम ने सोच समझ कर ग़म अपनाया है \nझूट तो क़ातिल ठहरा इस का क्या रोना \nसच ने भी इंसाँ का ख़ूँ बहाया है \nपैदाइश के दिन से मौत की ज़द में हैं \nइस मक़्तल में कौन हमें ले आया है \nअव्वल अव्वल जिस दिल ने बर्बाद किया \nआख़िर आख़िर वो दिल ही काम आया है \nइतने दिन एहसान किया दीवानों पर \nजितने दिन लोगों ने साथ निभाया है",
+        "urdu": "صدیوں سے انسان یہ سنتا آیا ہے \nدکھ کی دھوپ کے آگے سکھ کا سایا ہے \nہم کو ان سستی خوشیوں کا لوبھ نہ دو \nہم نے سوچ سمجھ کر غم اپنایا ہے \nجھوٹ تو قاتل ٹھہرا اس کا کیا رونا \nسچ نے بھی انساں کا خوں بہایا ہے \nپیدائش کے دن سے موت کی زد میں ہیں \nاس مقتل میں کون ہمیں لے آیا ہے \nاول اول جس دل نے برباد کیا \nآخر آخر وہ دل ہی کام آیا ہے \nاتنے دن احسان کیا دیوانوں پر \nجتنے دن لوگوں نے ساتھ نبھایا ہے",
+        "english": "sadiyoñ se insān ye suntā aayā hai \ndukh kī dhuup ke aage sukh kā saayā hai \nham ko in sastī ḳhushiyoñ kā lobh na do \nham ne soch samajh kar ġham apnāyā hai \njhuuT to qātil Thahrā is kā kyā ronā \nsach ne bhī insāñ kā ḳhuuñ bahāyā hai \npaidā.ish ke din se maut kī zad meñ haiñ \nis maqtal meñ kaun hameñ le aayā hai \navval avval jis dil ne barbād kiyā \nāḳhir āḳhir vo dil hī kaam aayā hai \nitne din ehsān kiyā dīvānoñ par \njitne din logoñ ne saath nibhāyā hai"
+    }
+}

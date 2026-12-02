@@ -1,0 +1,11 @@
+{
+    "poem_id": 876,
+    "poem_title": "Lo Ham Mariiz E Ishq Ke Biimaar Daar Hain",
+    "poet_id": 20,
+    "poet": "Mirza Ghalib",
+    "poem": {
+        "hindi": "लो हम मरीज़-ए-इश्क़ के बीमार-दार हैं \nअच्छा अगर न हो तो मसीहा का क्या इलाज",
+        "urdu": "لو ہم مریض عشق کے بیمار دار ہیں \nاچھا اگر نہ ہو تو مسیحا کا کیا علاج",
+        "english": "lo ham marīz-e-ishq ke bīmār-dār haiñ \nachchhā agar na ho to masīhā kā kyā ilaaj"
+    }
+}

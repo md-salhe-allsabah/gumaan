@@ -1,0 +1,11 @@
+{
+    "poem_id": 1001,
+    "poem_title": "Maarka Ab Ke Huaa Bhii To Phir Aisaa Hogaa",
+    "poet_id": 21,
+    "poet": "Mohsin Naqvi",
+    "poem": {
+        "hindi": "मा'रका अब के हुआ भी तो फिर ऐसा होगा \nतेरे दरिया पे मिरी प्यास का पहरा होगा \nउस की आँखें तिरे चेहरे पे बहुत बोलती हैं \nउस ने पलकों से तिरा जिस्म तराशा होगा \nकितने जुगनू इसी ख़्वाहिश में मिरे साथ चले \nकोई रस्ता तिरे घर को भी तो जाता होगा \nमैं भी अपने को भुलाए हुए फिरता हूँ बहुत \nआइना उस ने भी कुछ रोज़ न देखा होगा \nरात जल-थल मिरी आँखों में उतर आया था \nसूरत-ए-अब्र कोई टूट के बरसा होगा \nये मसीहाई उसे भूल गई है 'मोहसिन' \nया फिर ऐसा है मिरा ज़ख़्म ही गहरा होगा",
+        "urdu": "معرکہ اب کے ہوا بھی تو پھر ایسا ہوگا \nتیرے دریا پہ مری پیاس کا پہرہ ہوگا \nاس کی آنکھیں ترے چہرے پہ بہت بولتی ہیں \nاس نے پلکوں سے ترا جسم تراشا ہوگا \nکتنے جگنو اسی خواہش میں مرے ساتھ چلے \nکوئی رستہ ترے گھر کو بھی تو جاتا ہوگا \nمیں بھی اپنے کو بھلائے ہوئے پھرتا ہوں بہت \nآئنہ اس نے بھی کچھ روز نہ دیکھا ہوگا \nرات جل تھل مری آنکھوں میں اتر آیا تھا \nصورت ابر کوئی ٹوٹ کے برسا ہوگا \nیہ مسیحائی اسے بھول گئی ہے محسنؔ \nیا پھر ایسا ہے مرا زخم ہی گہرا ہوگا",
+        "english": "ma.arka ab ke huā bhī to phir aisā hogā \ntere dariyā pe mirī pyaas kā pahra hogā \nus kī āñkheñ tire chehre pe bahut boltī haiñ \nus ne palkoñ se tirā jism tarāshā hogā \nkitne jugnū isī ḳhvāhish meñ mire saath chale \nkoī rasta tire ghar ko bhī to jaatā hogā \nmaiñ bhī apne ko bhulā.e hue phirtā huuñ bahut \naa.ina us ne bhī kuchh roz na dekhā hogā \nraat jal-thal mirī āñkhoñ meñ utar aayā thā \nsūrat-e-abr koī TuuT ke barsā hogā \nye masīhā.ī use bhuul ga.ī hai 'mohsin' \nyā phir aisā hai mirā zaḳhm hī gahrā hogā"
+    }
+}

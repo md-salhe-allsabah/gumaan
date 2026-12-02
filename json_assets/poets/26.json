@@ -1,0 +1,43 @@
+{
+    "poet_id": 26,
+    "poet_name": "Noon Meem Rashid",
+    "poem_counts": 4,
+    "poems": [
+        {
+            "poem_id": 1121,
+            "poem_title": "Hasrat E Intizaar E Yaar Na Puuchh",
+            "poem": {
+                "hindi": "हसरत-ए-इंतिज़ार-ए-यार न पूछ \nहाए वो शिद्दत-ए-इंतिज़ार न पूछ \nरंग-ए-गुलशन दम-ए-बहार न पूछ \nवहशत-ए-क़ल्ब-ए-बे-क़रार न पूछ \nसदमा-ए-अंदलीब-ए-ज़ार न पूछ \nतल्ख़ अंजामी-ए-बहार न पूछ \nग़ैर पर लुत्फ़ मैं रहीन-ए-सितम \nमुझ से आईना-ए-बज़्म-ए-यार न पूछ \nदे दिया दर्द मुझ को दिल के एवज़ \nहाए लुत्फ़-ए-सितम-शिआर न पूछ \nफिर हुई याद-ए-मय-कशी ताज़ा \nमस्ती-ए-अब्र-ए-नौ-बहार न पूछ \nमुझ को धोका है तार-ए-बिस्तर का \nना-तवानी-ए-जिस्म-ए-यार न पूछ \nमैं हूँ ना-आश्ना-ए-वस्ल हुनूज़ \nमुझ से कैफ़-ए-विसाल-ए-यार न पूछ",
+                "urdu": "حسرت انتظار یار نہ پوچھ \nہائے وہ شدت انتظار نہ پوچھ \nرنگ گلشن دم بہار نہ پوچھ \nوحشت قلب بے قرار نہ پوچھ \nصدمۂ عندلیب زار نہ پوچھ \nتلخ انجامئ بہار نہ پوچھ \nغیر پر لطف میں رہین ستم \nمجھ سے آئین بزم یار نہ پوچھ \nدے دیا درد مجھ کو دل کے عوض \nہائے لطف ستم شعار نہ پوچھ \nپھر ہوئی یاد مے کشی تازہ \nمستی ابر نو بہار نہ پوچھ \nمجھ کو دھوکا ہے تار بستر کا \nنا توانئ جسم یار نہ پوچھ \nمیں ہوں نا آشنائے وصل ہنوز \nمجھ سے کیف وصال یار نہ پوچھ",
+                "english": "hasrat-e-intizār-e-yār na pūchh \nhaa.e vo shiddat-e-intizār na pūchh \nrañg-e-gulshan dam-e-bahār na pūchh \nvahshat-e-qalb-e-be-qarār na pūchh \nsadma-e-andalīb-e-zār na pūchh \ntalḳh anjāmi-e-bahār na pūchh \nġhair par lutf maiñ rahīn-e-sitam \nmujh se ā.īna-e-bazm-e-yār na pūchh \nde diyā dard mujh ko dil ke evaz \nhaa.e lutf-e-sitam-shi.ār na pūchh \nphir huī yād-e-mai-kashī taaza \nmasti-e-abr-e-nau-bahār na pūchh \nmujh ko dhokā hai tār-e-bistar kā \nnā-tavāni-e-jism-e-yār na pūchh \nmaiñ huuñ nā-āshnā-e-vasl hunūz \nmujh se kaif-e-visāl-e-yār na pūchh"
+            }
+        },
+        {
+            "poem_id": 1122,
+            "poem_title": "Jo Be Sabaat Ho Us Sarkhushii Ko Kyaa Kiije",
+            "poem": {
+                "hindi": "जो बे-सबात हो उस सरख़ुशी को क्या कीजे \nये ज़िंदगी है तो फिर ज़िंदगी को क्या कीजे \nरुका जो काम तो दीवानगी ही काम आई \nन काम आए तो फ़र्ज़ानगी को क्या कीजे \nये क्यूँ कहें कि हमें कोई रहनुमा न मिला \nमगर सरिश्त की आवारगी को क्या कीजे \nकिसी को देख के इक मौज लब पे आ तो गई \nउठे न दिल से तो ऐसी हँसी को क्या कीजे \nहमें तो आप ने सोज़-ए-अलम ही बख़्शा था \nजो नूर बन गई उस तीरगी को क्या कीजे \nहमारे हिस्से का इक जुरआ भी नहीं बाक़ी \nनिगाह-ए-दोस्त की मय-ख़ानगी को क्या कीजे \nजहाँ ग़रीब को नान-ए-जवीं नहीं मिलती \nवहाँ हकीम के दर्स-ए-ख़ुदी को क्या कीजे \nविसाल-ए-दोस्त से भी कम न हो सकी 'राशिद' \nअज़ल से पाई हुई तिश्नगी को क्या कीजे",
+                "urdu": "جو بے ثبات ہو اس سر خوشی کو کیا کیجے \nیہ زندگی ہے تو پھر زندگی کو کیا کیجے \nرکا جو کام تو دیوانگی ہی کام آئی \nنہ کام آئے تو فرزانگی کو کیا کیجے \nیہ کیوں کہیں کہ ہمیں کوئی رہنما نہ ملا \nمگر سرشت کی آوارگی کو کیا کیجے \nکسی کو دیکھ کے اک موج لب پہ آ تو گئی \nاٹھے نہ دل سے تو ایسی ہنسی کو کیا کیجے \nہمیں تو آپ نے سوز الم ہی بخشا تھا \nجو نور بن گئی اس تیرگی کو کیا کیجے \nہمارے حصے کا اک جرعہ بھی نہیں باقی \nنگاہ دوست کی مے خانگی کو کیا کیجے \nجہاں غریب کو نان جویں نہیں ملتی \nوہاں حکیم کے درس خودی کو کیا کیجے \nوصال دوست سے بھی کم نہ ہو سکی راشدؔ \nازل سے پائی ہوئی تشنگی کو کیا کیجے",
+                "english": "jo be-sabāt ho us sarḳhushī ko kyā kiije \nye zindagī hai to phir zindagī ko kyā kiije \nrukā jo kaam to dīvāngī hī kaam aa.ī \nna kaam aa.e to farzāngī ko kyā kiije \nye kyuuñ kaheñ ki hameñ koī rahnumā na milā \nmagar sarisht kī āvārgī ko kyā kiije \nkisī ko dekh ke ik mauj lab pe aa to ga.ī \nuThe na dil se to aisī hañsī ko kyā kiije \nhameñ to aap ne soz-e-alam hī baḳhshā thā \njo nuur ban ga.ī us tīrgī ko kyā kiije \nhamāre hisse kā ik jur.a bhī nahīñ baaqī \nnigāh-e-dost kī mai-ḳhāngī ko kyā kiije \njahāñ ġharīb ko nān-e-javīñ nahīñ miltī \nvahāñ hakīm ke dars-e-ḳhudī ko kyā kiije \nvisāl-e-dost se bhī kam na ho sakī 'rāshid' \nazal se paa.ī huī tishnagī ko kyā kiije"
+            }
+        },
+        {
+            "poem_id": 1123,
+            "poem_title": "Tire Karam Se Khudaaii Men Yuun To Kyaa Na Milaa",
+            "poem": {
+                "hindi": "तिरे करम से ख़ुदाई में यूँ तो क्या न मिला \nमगर जो तू न मिला ज़ीस्त का मज़ा न मिला \nहयात-ए-शौक़ की ये गर्मियाँ कहाँ होतीं \nख़ुदा का शुक्र हमें नाला-ए-रसा न मिला \nअज़ल से फ़ितरत-ए-आज़ाद ही थी आवारा \nये क्यूँ कहें कि हमें कोई रहनुमा न मिला \nये काएनात किसी का ग़ुबार-ए-राह सही \nदलील-ए-राह जो बनता वो नक़्श-ए-पा न मिला \nये दिल शहीद-ए-फ़रेब-निगाह हो न सका \nवो लाख हम से ब-अंदाज़-ए-महरमाना मिला \nकनार-ए-मौज में मरना तो हम को आता है \nनिशान-ए-साहिल-ए-उल्फ़त मिला मिला न मिला \nतिरी तलाश ही थी माया-ए-बक़ा-ए-वजूद \nबला से हम को सर-ए-मंज़िल-ए-बक़ा न मिला",
+                "urdu": "ترے کرم سے خدائی میں یوں تو کیا نہ ملا \nمگر جو تو نہ ملا زیست کا مزا نہ ملا \nحیات شوق کی یہ گرمیاں کہاں ہوتیں \nخدا کا شکر ہمیں نالۂ رسا نہ ملا \nازل سے فطرت آزاد ہی تھی آوارہ \nیہ کیوں کہیں کہ ہمیں کوئی رہنما نہ ملا \nیہ کائنات کسی کا غبار راہ سہی \nدلیل راہ جو بنتا وہ نقش پا نہ ملا \nیہ دل شہید فریب نگاہ ہو نہ سکا \nوہ لاکھ ہم سے بہ انداز محرمانہ ملا \nکنار موج میں مرنا تو ہم کو آتا ہے \nنشان ساحل الفت ملا ملا نہ ملا \nتری تلاش ہی تھی مایۂ بقائے وجود \nبلا سے ہم کو سر منزل بقا نہ ملا",
+                "english": "tire karam se ḳhudā.ī meñ yuuñ to kyā na milā \nmagar jo tū na milā ziist kā mazā na milā \nhayāt-e-shauq kī ye garmiyāñ kahāñ hotīñ \nḳhudā kā shukr hameñ nāla-e-rasā na milā \nazal se fitrat-e-āzād hī thī āvāra \nye kyuuñ kaheñ ki hameñ koī rahnumā na milā \nye kā.enāt kisī kā ġhubār-e-rāh sahī \ndalīl-e-rāh jo bantā vo naqsh-e-pā na milā \nye dil shahīd-e-fareb-nigāh ho na sakā \nvo laakh ham se ba-andāz-e-mahramāna milā \nkanār-e-mauj meñ marnā to ham ko aatā hai \nnishān-e-sāhil-e-ulfat milā milā na milā \ntirī talāsh hī thī māya-e-baqā-e-vajūd \nbalā se ham ko sar-e-manzil-e-baqā na milā"
+            }
+        },
+        {
+            "poem_id": 1124,
+            "poem_title": "Tuu Aashnaa E Jazba E Ulfat Nahiin Rahaa",
+            "poem": {
+                "hindi": "तू आश्ना-ए-जज़्बा-ए-उल्फ़त नहीं रहा \nदिल में तिरे वो ज़ौक़-ए-मोहब्बत नहीं रहा \nफिर नग़्मा-हा-ए-क़ुम तो फ़ज़ा में हैं गूँजते \nतू ही हरीफ़-ए-ज़ौक़-ए-समाअत नहीं रहा \nआईं कहाँ से आँख में आतिश-चिकानियाँ \nदिल आश्ना-ए-सोज़-ए-मोहब्बत नहीं रहा \nगुल-हा-ए-हुस्न-ए-यार में दामन-कश-ए-नज़र \nमैं अब हरीस-ए-गुलशन-ए-जन्नत नहीं रहा \nशायद जुनूँ है माइल-ए-फ़र्ज़ानगी मिरा \nमैं वो नहीं वो आलम-ए-वहशत नहीं रहा \nमम्नून हूँ मैं तेरा बहुत मर्ग-ए-ना-गहाँ \nमैं अब असीर-ए-गर्दिश-ए-क़िस्मत नहीं रहा \nजल्वागह-ए-ख़याल में वो आ गए हैं आज \nलो मैं रहीन-ए-ज़हमत-ए-ख़ल्वत नहीं रहा \nक्या फ़ाएदा है दावा-ए-इश्क़-ए-हुसैन से \nसर में अगर वो शौक़-ए-शहादत नहीं रहा",
+                "urdu": "تو آشنائے جذبۂ الفت نہیں رہا \nدل میں ترے وہ ذوق محبت نہیں رہا \nپھر نغمہ ہائے قم تو فضا میں ہیں گونجتے \nتو ہی حریف ذوق سماعت نہیں رہا \nآئیں کہاں سے آنکھ میں آتش چکانیاں \nدل آشنائے سوز محبت نہیں رہا \nگل ہائے حسن یار میں دامن کش نظر \nمیں اب حریص گلشن جنت نہیں رہا \nشاید جنوں ہے مائل فرزانگی مرا \nمیں وہ نہیں وہ عالم وحشت نہیں رہا \nممنون ہوں میں تیرا بہت مرگ ناگہاں \nمیں اب اسیر گردش قسمت نہیں رہا \nجلوہ گہہ خیال میں وہ آ گئے ہیں آج \nلو میں رہین زحمت خلوت نہیں رہا \nکیا فائدہ ہے دعوئے عشق حسین سے \nسر میں اگر وہ شوق شہادت نہیں رہا",
+                "english": "tū āshnā-e-jazba-e-ulfat nahīñ rahā \ndil meñ tire vo zauq-e-mohabbat nahīñ rahā \nphir naġhma-hā-e-qum to fazā meñ haiñ gūñjte \ntū hī harīf-e-zauq-e-samā.at nahīñ rahā \naa.iiñ kahāñ se aañkh meñ ātish-chikāniyāñ \ndil āshnā-e-soz-e-mohabbat nahīñ rahā \ngul-hā-e-husn-e-yār meñ dāman-kash-e-nazar \nmaiñ ab harīs-e-gulshan-e-jannat nahīñ rahā \nshāyad junūñ hai mā.il-e-farzāngī mirā \nmaiñ vo nahīñ vo ālam-e-vahshat nahīñ rahā \nmamnūn huuñ maiñ terā bahut marg-e-nā-gahāñ \nmaiñ ab asīr-e-gardish-e-qismat nahīñ rahā \njalva-gah-e-ḳhayāl meñ vo aa ga.e haiñ aaj \nlo maiñ rahīn-e-zahmat-e-ḳhalvat nahīñ rahā \nkyā fā.eda hai dāva-e-ishq-e-husain se \nsar meñ agar vo shauq-e-shahādat nahīñ rahā"
+            }
+        }
+    ]
+}

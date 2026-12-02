@@ -1,0 +1,11 @@
+{
+    "poem_id": 10,
+    "poem_title": "Aisaa Hai Ki Sab Khvaab Musalsal Nahiin Hote",
+    "poet_id": 1,
+    "poet": "Ahmad Faraz",
+    "poem": {
+        "hindi": "ऐसा है कि सब ख़्वाब मुसलसल नहीं होते \nजो आज तो होते हैं मगर कल नहीं होते \nअंदर की फ़ज़ाओं के करिश्मे भी अजब हैं \nमेंह टूट के बरसे भी तो बादल नहीं होते \nकुछ मुश्किलें ऐसी हैं कि आसाँ नहीं होतीं \nकुछ ऐसे मुअम्मे हैं कभी हल नहीं होते \nशाइस्तगी-ए-ग़म के सबब आँखों के सहरा \nनमनाक तो हो जाते हैं जल-थल नहीं होते \nकैसे ही तलातुम हों मगर क़ुल्ज़ुम-ए-जाँ में \nकुछ याद-जज़ीरे हैं कि ओझल नहीं होते \nउश्शाक़ के मानिंद कई अहल-ए-हवस भी \nपागल तो नज़र आते हैं पागल नहीं होते \nसब ख़्वाहिशें पूरी हों 'फ़राज़' ऐसा नहीं है \nजैसे कई अशआर मुकम्मल नहीं होते",
+        "urdu": "ایسا ہے کہ سب خواب مسلسل نہیں ہوتے \nجو آج تو ہوتے ہیں مگر کل نہیں ہوتے \nاندر کی فضاؤں کے کرشمے بھی عجب ہیں \nمینہ ٹوٹ کے برسے بھی تو بادل نہیں ہوتے \nکچھ مشکلیں ایسی ہیں کہ آساں نہیں ہوتیں \nکچھ ایسے معمے ہیں کبھی حل نہیں ہوتے \nشائستگیٔ غم کے سبب آنکھوں کے صحرا \nنمناک تو ہو جاتے ہیں جل تھل نہیں ہوتے \nکیسے ہی تلاطم ہوں مگر قلزم جاں میں \nکچھ یاد جزیرے ہیں کہ اوجھل نہیں ہوتے \nعشاق کے مانند کئی اہل ہوس بھی \nپاگل تو نظر آتے ہیں پاگل نہیں ہوتے \nسب خواہشیں پوری ہوں فرازؔ ایسا نہیں ہے \nجیسے کئی اشعار مکمل نہیں ہوتے",
+        "english": "aisā hai ki sab ḳhvāb musalsal nahīñ hote \njo aaj to hote haiñ magar kal nahīñ hote \nandar kī fazāoñ ke karishme bhī ajab haiñ \nmeñh TuuT ke barse bhī to bādal nahīñ hote \nkuchh mushkileñ aisī haiñ ki āsāñ nahīñ hotīñ \nkuchh aise muamme haiñ kabhī hal nahīñ hote \nshā.istagī-e-ġham ke sabab āñkhoñ ke sahrā \nnamnāk to ho jaate haiñ jal-thal nahīñ hote \nkaise hī talātum hoñ magar qulzum-e-jāñ meñ \nkuchh yād-jazīre haiñ ki ojhal nahīñ hote \nushshāq ke mānind ka.ī ahl-e-havas bhī \npāgal to nazar aate haiñ pāgal nahīñ hote \nsab ḳhvāhisheñ puurī hoñ 'farāz' aisā nahīñ hai \njaise ka.ī ash.ār mukammal nahīñ hote"
+    }
+}

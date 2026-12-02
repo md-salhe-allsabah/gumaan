@@ -1,0 +1,11 @@
+{
+    "poem_id": 333,
+    "poem_title": "Ye Jafaa E Gam Kaa Chaara Vo Najaat E Dil Kaa Aalam",
+    "poet_id": 9,
+    "poet": "Faiz Ahmad Faiz",
+    "poem": {
+        "hindi": "ये जफ़ा-ए-ग़म का चारा वो नजात-ए-दिल का आलम \nतिरा हुस्न दस्त-ए-ईसा तिरी याद रू-ए-मर्यम \nदिल ओ जाँ फ़िदा-ए-राहे कभी आ के देख हमदम \nसर-ए-कू-ए-दिल-फ़िगाराँ शब-ए-आरज़ू का आलम \nतिरी दीद से सिवा है तिरे शौक़ में बहाराँ \nवो चमन जहाँ गिरी है तिरे गेसुओं की शबनम \nये अजब क़यामतें हैं तिरे रहगुज़र में गुज़राँ \nन हुआ कि मर मिटें हम न हुआ कि जी उठें हम \nलो सुनी गई हमारी यूँ फिरे हैं दिन कि फिर से \nवही गोशा-ए-क़फ़स है वही फ़स्ल-ए-गुल का मातम",
+        "urdu": "یہ جفائے غم کا چارہ وہ نجات دل کا عالم \nترا حسن دست عیسیٰ تری یاد روئے مریم \nدل و جاں فدائے راہے کبھی آ کے دیکھ ہمدم \nسر کوئے دل فگاراں شب آرزو کا عالم \nتری دید سے سوا ہے ترے شوق میں بہاراں \nوہ چمن جہاں گری ہے ترے گیسوؤں کی شبنم \nیہ عجب قیامتیں ہیں ترے رہ گزر میں گزراں \nنہ ہوا کہ مر مٹیں ہم نہ ہوا کہ جی اٹھیں ہم \nلو سنی گئی ہماری یوں پھرے ہیں دن کہ پھر سے \nوہی گوشۂ قفس ہے وہی فصل گل کا ماتم",
+        "english": "ye jafā-e-ġham kā chāra vo najāt-e-dil kā aalam \ntirā husn dast-e-īsā tirī yaad rū-e-maryam \ndil o jaañ fidā-e-rāhe kabhī aa ke dekh hamdam \nsar-e-kū-e-dil-figārāñ shab-e-ārzū kā aalam \ntirī diid se sivā hai tire shauq meñ bahārāñ \nvo chaman jahāñ girī hai tire gesuoñ kī shabnam \nye ajab qayāmateñ haiñ tire rahguzar meñ guzarāñ \nna huā ki mar miTeñ ham na huā ki jī uTheñ ham \nlo sunī ga.ī hamārī yuuñ phire haiñ din ki phir se \nvahī gosha-e-qafas hai vahī fasl-e-gul kā mātam"
+    }
+}

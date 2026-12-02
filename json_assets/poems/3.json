@@ -1,0 +1,11 @@
+{
+    "poem_id": 3,
+    "poem_title": "Ab Aur Kyaa Kisii Se Maraasim Badhaaen Ham",
+    "poet_id": 1,
+    "poet": "Ahmad Faraz",
+    "poem": {
+        "hindi": "अब और क्या किसी से मरासिम बढ़ाएँ हम \nये भी बहुत है तुझ को अगर भूल जाएँ हम \nसहरा-ए-ज़िंदगी में कोई दूसरा न था \nसुनते रहे हैं आप ही अपनी सदाएँ हम \nइस ज़िंदगी में इतनी फ़राग़त किसे नसीब \nइतना न याद आ कि तुझे भूल जाएँ हम \nतू इतनी दिल-ज़दा तो न थी ऐ शब-ए-फ़िराक़ \nआ तेरे रास्ते में सितारे लुटाएँ हम \nवो लोग अब कहाँ हैं जो कहते थे कल 'फ़राज़' \nहे हे ख़ुदा-न-कर्दा तुझे भी रुलाएँ हम",
+        "urdu": "اب اور کیا کسی سے مراسم بڑھائیں ہم \nیہ بھی بہت ہے تجھ کو اگر بھول جائیں ہم \nصحرائے زندگی میں کوئی دوسرا نہ تھا \nسنتے رہے ہیں آپ ہی اپنی صدائیں ہم \nاس زندگی میں اتنی فراغت کسے نصیب \nاتنا نہ یاد آ کہ تجھے بھول جائیں ہم \nتو اتنی دل زدہ تو نہ تھی اے شب فراق \nآ تیرے راستے میں ستارے لٹائیں ہم \nوہ لوگ اب کہاں ہیں جو کہتے تھے کل فرازؔ \nہے ہے خدا نہ کردہ تجھے بھی رلائیں ہم",
+        "english": "ab aur kyā kisī se marāsim baḌhā.eñ ham \nye bhī bahut hai tujh ko agar bhuul jaa.eñ ham \nsahrā-e-zindagī meñ koī dūsrā na thā \nsunte rahe haiñ aap hī apnī sadā.eñ ham \nis zindagī meñ itnī farāġhat kise nasīb \nitnā na yaad aa ki tujhe bhuul jaa.eñ ham \ntū itnī dil-zada to na thī ai shab-e-firāq \naa tere rāste meñ sitāre luTā.eñ ham \nvo log ab kahāñ haiñ jo kahte the kal 'farāz' \nhe he ḳhudā-na-karda tujhe bhī rulā.eñ ham"
+    }
+}

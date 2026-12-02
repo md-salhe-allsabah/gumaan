@@ -1,0 +1,11 @@
+{
+    "poem_id": 1100,
+    "poem_title": "Kabhii Kabhii Yuun Bhii Ham Ne Apne Jii Ko Bahlaayaa Hai",
+    "poet_id": 25,
+    "poet": "Nida Fazli",
+    "poem": {
+        "hindi": "कभी कभी यूँ भी हम ने अपने जी को बहलाया है \nजिन बातों को ख़ुद नहीं समझे औरों को समझाया है \nहम से पूछो इज़्ज़त वालों की इज़्ज़त का हाल कभी \nहम ने भी इक शहर में रह कर थोड़ा नाम कमाया है \nउस को भूले बरसों गुज़रे लेकिन आज न जाने क्यूँ \nआँगन में हँसते बच्चों को बे-कारन धमकाया है \nउस बस्ती से छुट कर यूँ तो हर चेहरे को याद किया \nजिस से थोड़ी सी अन-बन थी वो अक्सर याद आया है \nकोई मिला तो हाथ मिलाया कहीं गए तो बातें कीं \nघर से बाहर जब भी निकले दिन भर बोझ उठाया है",
+        "urdu": "کبھی کبھی یوں بھی ہم نے اپنے جی کو بہلایا ہے \nجن باتوں کو خود نہیں سمجھے اوروں کو سمجھایا ہے \nہم سے پوچھو عزت والوں کی عزت کا حال کبھی \nہم نے بھی اک شہر میں رہ کر تھوڑا نام کمایا ہے \nاس کو بھولے برسوں گزرے لیکن آج نہ جانے کیوں \nآنگن میں ہنستے بچوں کو بے کارن دھمکایا ہے \nاس بستی سے چھٹ کر یوں تو ہر چہرہ کو یاد کیا \nجس سے تھوڑی سی ان بن تھی وہ اکثر یاد آیا ہے \nکوئی ملا تو ہاتھ ملایا کہیں گئے تو باتیں کیں \nگھر سے باہر جب بھی نکلے دن بھر بوجھ اٹھایا ہے",
+        "english": "kabhī kabhī yuuñ bhī ham ne apne jī ko bahlāyā hai \njin bātoñ ko ḳhud nahīñ samjhe auroñ ko samjhāyā hai \nham se pūchho izzat vāloñ kī izzat kā haal kabhī \nham ne bhī ik shahr meñ rah kar thoḌā naam kamāyā hai \nus ko bhūle barsoñ guzre lekin aaj na jaane kyuuñ \nāñgan meñ hañste bachchoñ ko be-kāran dhamkāyā hai \nus bastī se chhuT kar yuuñ to har chehre ko yaad kiyā \njis se thoḌī sī an-ban thī vo aksar yaad aayā hai \nkoī milā to haath milāyā kahīñ ga.e to bāteñ kiiñ \nghar se bāhar jab bhī nikle din bhar bojh uThāyā hai"
+    }
+}

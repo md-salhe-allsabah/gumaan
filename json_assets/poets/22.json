@@ -1,0 +1,97 @@
+{
+    "poet_id": 22,
+    "poet_name": "Naji Shakir",
+    "poem_counts": 10,
+    "poems": [
+        {
+            "poem_id": 1019,
+            "poem_title": "Ai Sabaa Kah Bahaar Kii Baaten",
+            "poem": {
+                "hindi": "ऐ सबा कह बहार की बातें \nइस बुत-ए-गुल-एज़ार की बातें \nकिस पे छोड़े निगाह का शहबाज़ \nक्या करे है शिकार की बातें \nमेहरबानी सीं या हों ग़ुस्से सीं \nप्यारी लगती हैं यार की बातें \nछोड़ते कब हैं नक़्द-ए-दिल कूँ सनम \nजब ये करते हैं प्यार की बातें \nपूछिए कुछ कहें हैं कुछ 'नाजी' \nआ पड़ीं रोज़गार की बातें",
+                "urdu": "اے صبا کہہ بہار کی باتیں \nاس بت گل عذار کی باتیں \nکس پہ چھوڑے نگاہ کا شہباز \nکیا کرے ہے شکار کی باتیں \nمہربانی سیں یا ہوں غصے سیں \nپیاری لگتی ہیں یار کی باتیں \nچھوڑتے کب ہیں نقد دل کوں صنم \nجب یہ کرتے ہیں پیار کی باتیں \nپوچھیے کچھ کہیں ہیں کچھ ناجیؔ \nآ پڑیں روزگار کی باتیں",
+                "english": "ai sabā kah bahār kī bāteñ \nis but-e-gul-ezār kī bāteñ \nkis pe chhoḌe nigāh kā shahbāz \nkyā kare hai shikār kī bāteñ \nmehrbānī siiñ yā hoñ ġhusse siiñ \npyārī lagtī haiñ yaar kī bāteñ \nchhoḌte kab haiñ naqd-e-dil kuuñ sanam \njab ye karte haiñ pyaar kī bāteñ \npūchhiye kuchh kaheñ haiñ kuchh 'nājī' \naa paḌīñ rozgār kī bāteñ"
+            }
+        },
+        {
+            "poem_id": 1020,
+            "poem_title": "Dekh Mohan Tirii Kamar Kii Taraf",
+            "poem": {
+                "hindi": "देख मोहन तिरी कमर की तरफ़ \nफिर गया मानी अपने घर की तरफ़ \nजिन ने देखे तिरे लब-ए-शीरीं \nनज़र उस की नहीं शकर की तरफ़ \nहै मुहाल उन का दाम में आना \nदिल है माइल बुताँ का ज़र की तरफ़ \nतेरे रुख़्सार की सफ़ाई देख \nचश्म दाना की नईं गुहर की तरफ़ \nहैं ख़ुशामद-तलब सब अहल-ए-दुवल \nग़ौर करते नईं हुनर की तरफ़ \nमाह-रू ने सफ़र किया है जिधर \nदिल मिरा है उसी नगर की तरफ़ \nहश्र में पाक-बाज़ है 'नाजी' \nबद-अमल जाएँगे सक़र की तरफ़",
+                "urdu": "دیکھ موہن تری کمر کی طرف \nپھر گیا مانی اپنے گھر کی طرف \nجن نے دیکھے ترے لب شیریں \nنظر اس کی نہیں شکر کی طرف \nہے محال ان کا دام میں آنا \nدل ہے مائل بتاں کا زر کی طرف \nتیرے رخسار کی صفائی دیکھ \nچشم دانا کی نئیں گہر کی طرف \nہیں خوشامد طلب سب اہل دول \nغور کرتے نئیں ہنر کی طرف \nماہ رو نے سفر کیا ہے جدھر \nدل مرا ہے اسی نگر کی طرف \nحشر میں پاکباز ہے ناجیؔ \nبدعمل جائیں گے سقر کی طرف",
+                "english": "dekh mohan tirī kamar kī taraf \nphir gayā maanī apne ghar kī taraf \njin ne dekhe tire lab-e-shīrīñ \nnazar us kī nahīñ shakar kī taraf \nhai muhāl un kā daam meñ aanā \ndil hai maa.il butāñ kā zar kī taraf \ntere ruḳhsār kī safā.ī dekh \nchashm daanā kī na.iiñ guhar kī taraf \nhaiñ ḳhushāmad-talab sab ahl-e-duval \nġhaur karte na.iiñ hunar kī taraf \nmāh-rū ne safar kiyā hai jidhar \ndil mirā hai usī nagar kī taraf \nhashr meñ pāk-bāz hai 'nājī' \nbad-amal jā.eñge saqar kī taraf"
+            }
+        },
+        {
+            "poem_id": 1021,
+            "poem_title": "Dekhii Bahaar Ham Ne Kal Zor Mai Kade Men",
+            "poem": {
+                "hindi": "देखी बहार हम ने कल ज़ोर मय-कदे में \nहँसने सीं उस सजन के था शोर मय-कदे में \nथे जोश-ए-मुल सीं ऐसी शोरिश में दाग़ दिल के \nगोया कि कूदते हैं ये मोर मय-कदे में \nफंदा रखा था मैं ने शायद कि वो परी-रू \nदेखे तो पास मेरे हो दौर मय-कदे में \nहै आरज़ू कि हमदम वो माह-रू हो मेरा \nदे शाम सीं जो प्याला हो भोर मय-कदे में \nसाक़ी वही है मेरा 'नाजी' कि गर मरूँ मैं \nमुझ वास्ते बना दे जा गोर मय-कदे में",
+                "urdu": "دیکھی بہار ہم نے کل زور مے کدے میں \nہنسنے سیں اوس سجن کے تھا شور مے کدے میں \nتھے جوش مل سیں ایسی شورش میں داغ دل کے \nگویا کہ کودتے ہیں یہ مور مے کدے میں \nپھندا رکھا تھا میں نے شاید کہ وہ پری رو \nدیکھے تو پاس میرے ہو دور مے کدے میں \nہے آرزو کہ ہم دم وہ ماہ رو ہو میرا \nدے شام سیں جو پیالہ ہو بھور مے کدے میں \nساقی وہی ہے میرا ناجیؔ کہ گر مروں میں \nمجھ واسطے بنا دے جا گور مے کدے میں",
+                "english": "dekhī bahār ham ne kal zor mai-kade meñ \nhañsne siiñ us sajan ke thā shor mai-kade meñ \nthe josh-e-mul siiñ aisī shorish meñ daaġh dil ke \ngoyā ki kūdte haiñ ye mor mai-kade meñ \nphandā rakhā thā maiñ ne shāyad ki vo parī-rū \ndekhe to paas mere ho daur mai-kade meñ \nhai aarzū ki hamdam vo māh-rū ho merā \nde shaam siiñ jo pyāla ho bhor mai-kade meñ \nsaaqī vahī hai merā 'nājī' ki gar marūñ maiñ \nmujh vāste banā de jā gor mai-kade meñ"
+            }
+        },
+        {
+            "poem_id": 1022,
+            "poem_title": "Dil Kaa Khoj Na Paayaa Hargiz Dekhaa Khol Jo Qabron Ko",
+            "poem": {
+                "hindi": "दिल का खोज न पाया हरगिज़ देखा खोल जो क़ब्रों को \nजीते जी ढूँडे सो पावे ख़बर करो बे-ख़बरों को \nतोशक बाला पोश रज़ाई है भूले मजनूँ बरसों तक \nजब दिखलावे ज़ुल्फ़ सजन की बन में आवते अब्रों को \nकाफ़िर नफ़स हर एक का तरसा ज़र कूँ पाया बख़्तों सीं \nआतिश की पूजा में गुज़री उम्र तमाम उन गब्रों को \nमर्द जो आजिज़ हो तन मन सीं कहे ख़ुश-आमद बावर कर \nमोहताजी का ख़ासा है रूबाह करे है बबरों को \nवादा चूक फिर आया 'नाजी' दर्स की ख़ातिर फड़के मत \nछूट गले तेरे ऐ ज़ालिम सब्र कहाँ बे-सब्रों को",
+                "urdu": "دل کا کھوج نہ پایا ہرگز دیکھا کھول جو قبروں کو \nجیتے جی ڈھونڈے سو پاوے خبر کرو بے خبروں کو \nتوشک بالا پوش رضائی ہے بھولے مجنوں برسوں تک \nجب دکھلاوے زلف سجن کی بن میں آوتے ابروں کو \nکافر نفس ہر ایک کا ترسا زر کوں پایا بختوں سیں \nآتش کی پوجا میں گزری عمر تمام ان گبروں کو \nمرد جو عاجز ہو تن من سیں کہے خوش آمد باور کر \nمحتاجی کا خاصا ہے روباہ کرے ہے ببروں کو \nوعدا چوک پھر آیا ناجیؔ درس کی خاطر پھڑکے مت \nچھوٹ گلے تیرے اے ظالم صبر کہاں بے صبروں کو",
+                "english": "dil kā khoj na paayā hargiz dekhā khol jo qabroñ ko \njiite jī DhūñDe so paave ḳhabar karo be-ḳhabroñ ko \ntoshak baalā posh razā.ī hai bhūle majnūñ barsoñ tak \njab dikhlāve zulf sajan kī ban meñ aavte abroñ ko \nkāfir nafas har ek kā tarsā zar kuuñ paayā baḳhtoñ siiñ \nātish kī puujā meñ guzrī umr tamām un gabroñ ko \nmard jo aajiz ho tan man siiñ kahe ḳhush-āmad bāvar kar \nmohtājī kā ḳhāsā hai rubāh kare hai babroñ ko \nvaadā chuuk phir aayā 'nājī' dars kī ḳhātir phaḌke mat \nchhūT gale tere ai zālim sabr kahāñ be-sabroñ ko"
+            }
+        },
+        {
+            "poem_id": 1023,
+            "poem_title": "Kamar Kii Baat Sunte Hain Ye Kuchh Paaii Nahiin Jaatii",
+            "poem": {
+                "hindi": "कमर की बात सुनते हैं ये कुछ पाई नहीं जाती \nकहे हैं बात ऐसी ख़याल में मेरे नहीं आती \nजो चाहो सैर-ए-दरिया वक़्फ़ है मुझ चश्म की कश्ती \nहर एक मू-ए-पलक मेरा है गोया घाट ख़ैराती \nब-रंग उस के नहीं महबूब दिल रोने को आशिक़ के \nसआदत ख़ाँ है लड़का वज़्अ कर लेता है बरसाती \nजो कोई असली है ठंडा गर्म याक़ूती में क्यूँकर हो \nन लावे ताब तेरे लब की जो नामर्द है ज़ाती \nन देखा बाग़ में नर्गिस नीं तुझ कूँ शर्म जाने सीं \nइसी ग़म में हुई है सर-निगूँ वो वक़्त नहीं पाती \nकहाँ मुमकिन है 'नाजी' सा कि तक़्वा और सलाह आवे \nनिगाह-ए-मस्त-ए-ख़ूबाँ वो नहीं लेता ख़राबाती",
+                "urdu": "کمر کی بات سنتے ہیں یہ کچھ پائی نہیں جاتی \nکہے ہیں بات ایسی خیال میں میرے نہیں آتی \nجو چاہو سیر دریا وقف ہے مجھ چشم کی کشتی \nہر ایک موئے پلک میرا ہے گویا گھاٹ خیراتی \nبرنگ اس کے نہیں محبوب دل رونے کو عاشق کے \nسعادت خاں ہے لڑکا وضع کر لیتا ہے برساتی \nجو کوئی اصلی ہے ٹھنڈا گرم یاقوتی میں کیونکر ہو \nنہ لاوے تاب تیرے لب کی جو نامرد ہے ذاتی \nنہ دیکھا باغ میں نرگس نیں تجھ کوں شرم جانے سیں \nاسی غم میں ہوئی ہے سرنگوں وہ وقت نہیں پاتی \nکہاں ممکن ہے ناجیؔ سا کہ تقویٰ اور صلاح آوے \nنگاہ مست خوباں وہ نہیں لیتا خراباتی",
+                "english": "kamar kī baat sunte haiñ ye kuchh paa.ī nahīñ jaatī \nkahe haiñ baat aisī ḳhayāl meñ mere nahīñ aatī \njo chāho sair-e-dariyā vaqf hai mujh chashm kī kashtī \nhar ek mū-e-palak merā hai goyā ghaaT ḳhairātī \nba-rañg us ke nahīñ mahbūb dil rone ko āshiq ke \nsa.ādat ḳhaañ hai laḌkā vaz.a kar letā hai barsātī \njo koī aslī hai ThanDā garm yāqūtī meñ kyūñkar ho \nna laave taab tere lab kī jo nāmard hai zaatī \nna dekhā baaġh meñ nargis niiñ tujh kuuñ sharm jaane siiñ \nisī ġham meñ huī hai sar-nigūñ vo vaqt nahīñ paatī \nkahāñ mumkin hai 'nājī' sā ki taqvā aur salāh aave \nnigāh-e-mast-e-ḳhūbāñ vo nahīñ letā ḳharābātī"
+            }
+        },
+        {
+            "poem_id": 1024,
+            "poem_title": "Lab E Shiiriin Hai Misrii Yuusuf E Saanii Hai Ye Ladkaa",
+            "poem": {
+                "hindi": "लब-ए-शीरीं है मिस्री यूसुफ़-ए-सानी है ये लड़का \nन छोड़ेगा मेरा दिल चाह-ए-कनआनी है ये लड़का \nलिया बोसा किसी ने और गरेबाँ-गीर है मेरा \nडुबाया चाहता है सब को तूफ़ानी है ये लड़का \nसर ऊपर लाल चीरा और दहन जूँ ग़ुंचा-ए-रंगीं \nबहार-ए-मुद्दआ लाल-ए-बदख़शानी है ये लड़का \nक़यामत है झमक बाज़ू के तावीज़-ए-तलाई की \nहिसार-ए-हुस्न कूँ क़ाइम किया बानी है ये लड़का \nहुए रू-पोश उस का हुस्न देख अंजुम के जूँ ख़ूबाँ \nचमकता है ब-रंग-ए-मेहर नूरानी है ये लड़का \nक़यामत क़ामत उस का जिन ने देखा सो हुआ बिस्मिल \nमगर सर ता क़दम तेग़-ए-सुलेमानी है ये लड़का \nमैं अपना जान ओ दिल क़ुर्बां करूँ ऊस पर सेती 'नाजी' \nजिसे देखें सीं हुए ईद रमज़ानी है ये लड़का",
+                "urdu": "لب شیریں ہے مصری یوسف ثانی ہے یہ لڑکا \nنہ چھوڑے گا میرا دل چاہ کنعانی ہے یہ لڑکا \nلیا بوسہ کسی نے اور گریباں گیر ہے میرا \nڈوبایا چاہتا ہے سب کو طوفانی ہے یہ لڑکا \nسر اوپر لال چیرا اور دہن جوں غنچۂ رنگیں \nبہار مدعا لعل بدخشانی ہے یہ لڑکا \nقیامت ہے جھمک بازو کے تعویذ طلائی کی \nحصار حسن کوں قائم کیا بانی ہے یہ لڑکا \nہوئے روپوش اس کا حسن دیکھ انجم کے جوں خوباں \nچمکتا ہے برنگ مہر نورانی ہے یہ لڑکا \nقیامت قامت اس کا جن نے دیکھا سو ہوا بسمل \nمگر سر تا قدم تیغ سلیمانی ہے یہ لڑکا \nمیں اپنا جان و دل قرباں کروں اوس پر سیتی ناجیؔ \nجسے دیکھیں سیں ہوئے عید رمضانی ہے یہ لڑکا",
+                "english": "lab-e-shīrīñ hai misrī yūsuf-e-sānī hai ye laḌkā \nna chhoḌegā merā dil chāh-e-kan.ānī hai ye laḌkā \nliyā bosa kisī ne aur garebāñ-gīr hai merā \nDubāyā chāhtā hai sab ko tūfānī hai ye laḌkā \nsar uupar laal chīrā aur dahan juuñ ġhuncha-e-rañgīñ \nbahār-e-mudda.ā lāl-e-badḳhshānī hai ye laḌkā \nqayāmat hai jhamak baazū ke tāvīz-e-talā.ī kī \nhisār-e-husn kuuñ qaa.im kiyā baanī hai ye laḌkā \nhue rū-posh us kā husn dekh anjum ke juuñ ḳhūbāñ \nchamaktā hai ba-rañg-mehr nūrānī hai ye laḌkā \nqayāmat qāmat us kā jin ne dekhā so huā bismil \nmagar sar tā qadam teġh-e-sulemānī hai ye laḌkā \nmaiñ apnā jaan o dil qurbāñ karūñ uus par setī 'nājī' \njise dekheñ siiñ hue iid ramzānī hai ye laḌkā"
+            }
+        },
+        {
+            "poem_id": 1025,
+            "poem_title": "Mah Rukhaan Kii Jo Mehrbaanii Hai",
+            "poem": {
+                "hindi": "मह-रुख़ाँ की जो मेहरबानी है \nये मदद मुझ पे आसमानी है \nरश्क सीं उस के साफ़ चेहरे के \nचश्म पर आइने की पानी है \nदाम में बुल-हवस के आया नईं \nक्यूँ कि ये बाज़ आश्यानी है \nचर्ब है शम्अ पर जमाल उस का \nशम्अ की रौशनी ज़बानी है \nउस के रुख़्सार देख जीता हूँ \nआरज़ी मेरी ज़िंदगानी है \nसिर्फ़ सूरत का बंद नईं 'नाजी' \nआशिक़-ए-साहब-ए-मआनी है",
+                "urdu": "مہ رخاں کی جو مہربانی ہے \nیہ مدد مجھ پہ آسمانی ہے \nرشک سیں اس کے صاف چہرہ کے \nچشم پر آئنہ کی پانی ہے \nدام میں بو الہوس کے آیا نئیں \nکیوں کہ یہ باز آشیانی ہے \nچرب ہے شمع پر جمال اس کا \nشمع کی روشنی زبانی ہے \nاس کے رخسار دیکھ جیتا ہوں \nعارضی میری زندگانی ہے \nصرف صورت کا بند نئیں ناجیؔ \nعاشق صاحب معانی ہے",
+                "english": "mah-ruḳhāñ kī jo mehrbānī hai \nye madad mujh pe āsmānī hai \nrashk siiñ us ke saaf chehre ke \nchashm par aa.ine kī paanī hai \ndaam meñ bul-havas ke aayā na.iiñ \nkyuuñ ki ye baaz āshyānī hai \ncharb hai sham.a par jamāl us kā \nsham.a kī raushnī zabānī hai \nus ke ruḳhsār dekh jiitā huuñ \naarzī merī zindagānī hai \nsirf sūrat kā band na.iiñ 'nājī' \nāshiq-e-sāhab-e-ma.ānī hai"
+            }
+        },
+        {
+            "poem_id": 1026,
+            "poem_title": "Tere Bhaaii Ko Chaahaa Ab Terii Kartaa Huun Paa Bosii",
+            "poem": {
+                "hindi": "तेरे भाई को चाहा अब तेरी करता हूँ पा-बोसी \nमुझे सरताज कर रख जान में आशिक़ हूँ मौरूसी \nरफ़ू कर दे हैं ऐसा प्यार जो आशिक़ हैं यकसू सीं \nफड़ा कर और सीं शाल अपनी कहता है मुझे तू सी \nहुआ मख़्फ़ी मज़ा अब शाहिदी सीं शहद की ज़ाहिर \nमगर ज़ंबूर ने शीरीनी उन होंटों की जा चूसी \nकिसे ये ताब जो उस की तजल्ली में रहे ठहरा \nरुमूज़-ए-तौर लाती है सजन तेरी कमर मू सी \nसमाता नईं इज़ार अपने में अबतर देख रंग उस का \nकरे किम-ख़्वाब सो जाने की यूँ पाते हैं जासूसी \nब-रंग-ए-शम्अ क्यूँ याक़ूब की आँखें नहीं रौशन \nज़माने में सुना यूसुफ़ का पैराहन था फ़ानूसी \nन छोड़ूँ उस लब-ए-इरफ़ाँ को 'नाजी' और लुटा दूँ सब \nमिले गर मुझ को मुल्क-ए-ख़ुसरवी और ताज-ए-काऊसी",
+                "urdu": "تیرے بھائی کو چاہا اب تیری کرتا ہوں پا بوسی \nمجھے سرتاج کر رکھ جان میں عاشق ہوں موروثی \nرفو کر دے ہیں ایسا پیار جو عاشق ہیں یکسو سیں \nپھڑا کر اور سیں شال اپنی کہتا ہے مجھے تو سی \nہوا مخفی مزا اب شاہدی سیں شہد کی ظاہر \nمگر زنبور نے شیرینی ان ہونٹوں کی جا چوسی \nکسے یہ تاب جو اس کی تجلی میں رہے ٹھہرا \nرموز طور لاتی ہے سجن تیری کمر مو سی \nسماتا نئیں ازار اپنے میں ابتر دیکھ رنگ اس کا \nکرے کمخواب سو جانے کی یوں پاتے ہیں جاسوسی \nبرنگ شمع کیوں یعقوب کی آنکھیں نہیں روشن \nزمانے میں سنا یوسف کا پیراہن تھا فانوسی \nنہ چھوڑوں اس لب عرفاں کو ناجیؔ اور لٹا دوں سب \nملے گر مجھ کو ملک خسروی اور تاج کاؤسی",
+                "english": "tere bhaa.ī ko chāhā ab terī kartā huuñ pā-bosī \nmujhe sartāj kar rakh jaan meñ āshiq huuñ maurūsī \nrafū kar de haiñ aisā pyaar jo āshiq haiñ yaksū siiñ \nphaḌā kar aur siiñ shaal apnī kahtā hai mujhe tū sī \nhuā maḳhfī mazā ab shāhidī siiñ shahad kī zāhir \nmagar zambūr ne shīrīnī un hoñToñ kī jā chūsī \nkise ye taab jo us kī tajallī meñ rahe Thahrā \nrumūz-e-taur laatī hai sajan terī kamar mū sī \nsamātā na.iiñ izaar apne meñ abtar dekh rañg us kā \nkare kim-ḳhvāb so jaane kī yuuñ paate haiñ jāsūsī \nba-rañg-e-sham.a kyuuñ yāqūb kī āñkheñ nahīñ raushan \nzamāne meñ sunā yūsuf kā pairāhan thā fānūsī \nna chhoḌūñ us lab-e-irfāñ ko 'nājī' aur luTā duuñ sab \nmile gar mujh ko mulk-e-ḳhusravī aur tāj-e-kā.ūsī"
+            }
+        },
+        {
+            "poem_id": 1027,
+            "poem_title": "Ye Daur Guzraa Kabhii Na Dekhiin Piyaa Kii Ankhiyaan Khumaar Matiyaan",
+            "poem": {
+                "hindi": "ये दौर गुज़रा कभी न देखीं पिया की अँखियाँ ख़ुमार-मतियाँ \nकहे थे मरदुम शराबी उन कूँ निकल गईं अपनी दे ग़लतियाँ \nसिवाए गुल के वो शोख़ अँखियाँ किसी तरफ़ को नहीं हैं राग़िब \nतो बर्ग-ए-नर्गिस उपर बजा है लिखूँ जो अपने सजन कूँ पतियाँ \nसनम की ज़ुल्फ़ाँ को हिज्र में अब गए हैं मुझ नैन हैं ख़्वाब राहत \nलगे है काँटा नज़र में सोना कटेंगी कैसे ये काली रतियाँ \nजो शम्अ-रू के दो लब हैं शीरीं तो सब्ज़ा-ए-ख़त बजा है उस पर \nज़मीन पकड़ी है तूतियों ने सुनीं जो मीठी पिया की बतियाँ \nख़याल कर कर भटक रहा हूँ नज़र जो आए तेवर हैं बाँके \nबनाओ बनता नहीं है 'नाजी' जो उस सजन को लगाऊँ छतियाँ",
+                "urdu": "یہ دور گزرا کبھی نہ دیکھیں پیا کی انکھیاں خمار متیاں \nکہے تھے مردم شرابی ان کوں نکل گئیں اپنی دے غلطیاں \nسوائے گل کے وہ شوخ انکھیاں کسی طرف کو نہیں ہیں راغب \nتو برگ نرگس اوپر بجا ہے لکھوں جو اپنے سجن کوں پتیاں \nصنم کی زلفاں کو ہجر میں اب گئے ہیں مجھ نین ہیں خواب راحت \nلگے ہے کانٹا نظر میں سونا کٹیں گی کیسے یہ کالی رتیاں \nجو شمع رو کے دو لب ہیں شیریں تو سبزۂ خط بجا ہے اس پر \nزمین پکڑی ہے طوطیوں نے سنیں جو میٹھی پیا کی بتیاں \nخیال کر کر بھٹک رہا ہوں نظر جو آئے تیور ہیں بانکے \nبناؤ بنتا نہیں ہے ناجیؔ جو اس سجن کو لگاؤں چھتیاں",
+                "english": "ye daur guzrā kabhī na dekhīñ piyā kī añkhiyāñ ḳhumār-matiyāñ \nkahe the mardum sharābī un kuuñ nikal ga.iiñ apnī de ġhalatiyāñ \nsivā.e gul ke vo shoḳh añkhiyāñ kisī taraf ko nahīñ haiñ rāġhib \nto barg-e-nargis upar bajā hai likhūñ jo apne sajan kuuñ patiyāñ \nsanam kī zulfāñ ko hijr meñ ab ga.e haiñ mujh nain haiñ ḳhvāb rāhat \nlage hai kāñTā nazar meñ sonā kaTeñgī kaise ye kaalī ratiyāñ \njo sham.a-rū ke do lab haiñ shīrīñ to sabza-e-ḳhat bajā hai us par \nzamīn pakḌī hai tūtiyoñ ne sunīñ jo mīThī piyā kī batiyāñ \nḳhayāl kar kar bhaTak rahā huuñ nazar jo aa.e tevar haiñ bāñke \nbanāo bantā nahīñ hai 'nājī' jo us sajan ko lagā.ūñ chhatiyāñ"
+            }
+        },
+        {
+            "poem_id": 1028,
+            "poem_title": "Zikr Har Subh O Shaam Hai Teraa",
+            "poem": {
+                "hindi": "ज़िक्र हर सुब्ह ओ शाम है तेरा \nविर्द-ए-आशिक़ कूँ नाम है तेरा \nमत कर आज़ाद दाम-ए-ज़ुल्फ़ सीं दिल \nबाल-बाँधा ग़ुलाम है तेरा \nलश्कर-ए-ग़म ने दिल सीं कूच किया \nजब से इस में मक़ाम है तेरा \nजाम-ए-मय का पिलाना है बे-रंग \nशौक़ जिन कूँ मुदाम है तेरा \nआज 'नाजी' से रम न कर ऐ शोख़ \nदेख मुद्दत सीं राम है तेरा",
+                "urdu": "ذکر ہر صبح و شام ہے تیرا \nورد عاشق کوں نام ہے تیرا \nمت کر آزاد دام زلف سیں دل \nبال باندھا غلام ہے تیرا \nلشکر غم نے دل سیں کوچ کیا \nجب سے اس میں مقام ہے تیرا \nجام مے کا پلانا ہے بے رنگ \nشوق جن کوں مدام ہے تیرا \nآج ناجیؔ سے رم نہ کر اے شوخ \nدیکھ مدت سیں رام ہے تیرا",
+                "english": "zikr har sub.h o shaam hai terā \nvird-e-āshiq kuuñ naam hai terā \nmat kar āzād dām-e-zulf siiñ dil \nbāl-bāñdhā ġhulām hai terā \nlashkar-e-ġham ne dil siiñ kuuch kiyā \njab se is meñ maqām hai terā \njām-e-mai kā pilānā hai be-rañg \nshauq jin kuuñ mudām hai terā \naaj 'nājī' se ram na kar ai shoḳh \ndekh muddat siiñ raam hai terā"
+            }
+        }
+    ]
+}

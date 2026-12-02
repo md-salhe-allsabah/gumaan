@@ -1,0 +1,11 @@
+{
+    "poem_id": 666,
+    "poem_title": "Aaj Sochaa To Aansuu Bhar Aae",
+    "poet_id": 17,
+    "poet": "Kaifi Azmi",
+    "poem": {
+        "hindi": "आज सोचा तो आँसू भर आए \nमुद्दतें हो गईं मुस्कुराए \nहर क़दम पर उधर मुड़ के देखा \nउन की महफ़िल से हम उठ तो आए \nरह गई ज़िंदगी दर्द बन के \nदर्द दिल में छुपाए छुपाए \nदिल की नाज़ुक रगें टूटती हैं \nयाद इतना भी कोई न आए",
+        "urdu": "آج سوچا تو آنسو بھر آئے \nمدتیں ہو گئیں مسکرائے \nہر قدم پر ادھر مڑ کے دیکھا \nان کی محفل سے ہم اٹھ تو آئے \nرہ گئی زندگی درد بن کے \nدرد دل میں چھپائے چھپائے \nدل کی نازک رگیں ٹوٹتی ہیں \nیاد اتنا بھی کوئی نہ آئے",
+        "english": "aaj sochā to aañsū bhar aa.e \nmuddateñ ho ga.iiñ muskurā.e \nhar qadam par udhar muḌ ke dekhā \nun kī mahfil se ham uTh to aa.e \nrah ga.ī zindagī dard ban ke \ndard dil meñ chhupā.e chhupā.e \ndil kī nāzuk rageñ TūTtī haiñ \nyaad itnā bhī koī na aa.e"
+    }
+}

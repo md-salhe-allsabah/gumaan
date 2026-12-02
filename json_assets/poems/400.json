@@ -1,0 +1,11 @@
+{
+    "poem_id": 400,
+    "poem_title": "Jab Bhii Aankhon Men Ashk Bhar Aae",
+    "poet_id": 11,
+    "poet": "Gulzar",
+    "poem": {
+        "hindi": "जब भी आँखों में अश्क भर आए \nलोग कुछ डूबते नज़र आए \nअपना मेहवर बदल चुकी थी ज़मीं \nहम ख़ला से जो लौट कर आए \nचाँद जितने भी गुम हुए शब के \nसब के इल्ज़ाम मेरे सर आए \nचंद लम्हे जो लौट कर आए \nरात के आख़िरी पहर आए \nएक गोली गई थी सू-ए-फ़लक \nइक परिंदे के बाल-ओ-पर आए \nकुछ चराग़ों की साँस टूट गई \nकुछ ब-मुश्किल दम-ए-सहर आए \nमुझ को अपना पता-ठिकाना मिले \nवो भी इक बार मेरे घर आए",
+        "urdu": "جب بھی آنکھوں میں اشک بھر آئے \nلوگ کچھ ڈوبتے نظر آئے \nاپنا محور بدل چکی تھی زمیں \nہم خلا سے جو لوٹ کر آئے \nچاند جتنے بھی گم ہوئے شب کے \nسب کے الزام میرے سر آئے \nچند لمحے جو لوٹ کر آئے \nرات کے آخری پہر آئے \nایک گولی گئی تھی سوئے فلک \nاک پرندے کے بال و پر آئے \nکچھ چراغوں کی سانس ٹوٹ گئی \nکچھ بہ مشکل دم سحر آئے \nمجھ کو اپنا پتا ٹھکانہ ملے \nوہ بھی اک بار میرے گھر آئے",
+        "english": "jab bhī āñkhoñ meñ ashk bhar aa.e \nlog kuchh Dūbte nazar aa.e \napnā mehvar badal chukī thī zamīñ \nham ḳhalā se jo lauT kar aa.e \nchāñd jitne bhī gum hue shab ke \nsab ke ilzām mere sar aa.e \nchand lamhe jo lauT kar aa.e \nraat ke āḳhirī pahar aa.e \nek golī ga.ī thī sū-e-falak \nik parinde ke bāl-o-par aa.e \nkuchh charāġhoñ kī saañs TuuT ga.ī \nkuchh ba-mushkil dam-e-sahar aa.e \nmujh ko apnā patā-Thikāna mile \nvo bhī ik baar mere ghar aa.e"
+    }
+}

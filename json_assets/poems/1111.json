@@ -1,0 +1,11 @@
+{
+    "poem_id": 1111,
+    "poem_title": "Mutthii Bhar Logon Ke Haathon Men Laakhon Kii Taqdiiren Hain",
+    "poet_id": 25,
+    "poet": "Nida Fazli",
+    "poem": {
+        "hindi": "मुट्ठी भर लोगों के हाथों में लाखों की तक़दीरें हैं \nजुदा जुदा हैं धर्म इलाक़े एक सी लेकिन ज़ंजीरें हैं \nआज और कल की बात नहीं है सदियों की तारीख़ यही है \nहर आँगन में ख़्वाब हैं लेकिन चंद घरों में ताबीरें हैं \nजब भी कोई तख़्त सजा है मेरा तेरा ख़ून बहा है \nदरबारों की शान-ओ-शौकत मैदानों की शमशीरें हैं \nहर जंगल की एक कहानी वो ही भेंट वही क़ुर्बानी \nगूँगी बहरी सारी भेड़ें चरवाहों की जागीरें हैं",
+        "urdu": "مٹھی بھر لوگوں کے ہاتھوں میں لاکھوں کی تقدیریں ہیں \nجدا جدا ہیں دھرم علاقے ایک سی لیکن زنجیریں ہیں \nآج اور کل کی بات نہیں ہے صدیوں کی تاریخ یہی ہے \nہر آنگن میں خواب ہیں لیکن چند گھروں میں تعبیریں ہیں \nجب بھی کوئی تخت سجا ہے میرا تیرا خون بہا ہے \nدرباروں کی شان و شوکت میدانوں کی شمشیریں ہیں \nہر جنگل کی ایک کہانی وہ ہی بھینٹ وہی قربانی \nگونگی بہری ساری بھیڑیں چرواہوں کی جاگیریں ہیں",
+        "english": "muTThī bhar logoñ ke hāthoñ meñ lākhoñ kī taqdīreñ haiñ \njudā judā haiñ dharm ilāqe ek sī lekin zanjīreñ haiñ \naaj aur kal kī baat nahīñ hai sadiyoñ kī tārīḳh yahī hai \nhar āñgan meñ ḳhvāb haiñ lekin chand gharoñ meñ ta.abīreñ haiñ \njab bhī koī taḳht sajā hai merā terā ḳhuun bahā hai \ndarbāroñ kī shān-o-shaukat maidānoñ kī shamshīreñ haiñ \nhar jañgal kī ek kahānī vo hī bheñT vahī qurbānī \ngūñgī bahrī saarī bheḌeñ charvāhoñ kī jāgīreñ haiñ"
+    }
+}

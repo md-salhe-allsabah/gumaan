@@ -1,0 +1,11 @@
+{
+    "poem_id": 789,
+    "poem_title": "Fariyaad Kii Koii Lai Nahiin Hai",
+    "poet_id": 20,
+    "poet": "Mirza Ghalib",
+    "poem": {
+        "hindi": "फ़रियाद की कोई लय नहीं है \nनाला पाबंद-ए-नय नहीं है \nक्यूँ बोते हैं बाग़बाँ तोंबे \nगर बाग़ गदा-ए-मय नहीं है \nहर-चंद हर एक शय में तू है \nपर तुझ सी कोई शय नहीं है \nहाँ खाइयो मत फ़रेब-ए-हस्ती \nहर-चंद कहें कि है नहीं है \nशादी से गुज़र कि ग़म न होवे \nउरदी जो न हो तो दय नहीं है \nक्यूँ रद्द-ए-क़दह करे है ज़ाहिद \nमय है ये मगस की क़य नहीं है \nहस्ती है न कुछ अदम है 'ग़ालिब' \nआख़िर तू क्या है ऐ नहीं है",
+        "urdu": "فریاد کی کوئی لے نہیں ہے \nنالہ پابند نے نہیں ہے \nکیوں بوتے ہیں باغباں تونبے \nگر باغ گدائے مے نہیں ہے \nہر چند ہر ایک شے میں تو ہے \nپر تجھ سی کوئی شے نہیں ہے \nہاں کھائیو مت فریب ہستی \nہر چند کہیں کہ ہے نہیں ہے \nشادی سے گزر کہ غم نہ ہووے \nاردی جو نہ ہو تو دے نہیں ہے \nکیوں رد قدح کرے ہے زاہد \nمے ہے یہ مگس کی قے نہیں ہے \nہستی ہے نہ کچھ عدم ہے غالبؔ \nآخر تو کیا ہے اے نہیں ہے",
+        "english": "fariyād kī koī lai nahīñ hai \nnaala pāband-e-nai nahīñ hai \nkyuuñ bote haiñ bāġhbāñ toñbe \ngar baaġh gadā-e-mai nahīñ hai \nhar-chand har ek shai meñ tū hai \npar tujh sī koī shai nahīñ hai \nhaañ khā.iyo mat fareb-e-hastī \nhar-chand kaheñ ki hai nahīñ hai \nshādī se guzar ki ġham na hove \nurdī jo na ho to dai nahīñ hai \nkyuuñ radd-e-qadah kare hai zāhid \nmai hai ye magas kī qai nahīñ hai \nhastī hai na kuchh adam hai 'ġhālib' \nāḳhir tū kyā hai ai nahīñ hai"
+    }
+}

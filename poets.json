@@ -1,0 +1,152 @@
+[
+    {
+        "poet_id": 1,
+        "poet_name": "Ahmad Faraz",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 2,
+        "poet_name": "Akbar Allahabadi",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 3,
+        "poet_name": "Allama Iqbal",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 4,
+        "poet_name": "Altaf Hussain Hali",
+        "number_of_poems_curated": 28
+    },
+    {
+        "poet_id": 5,
+        "poet_name": "Ameer Khusrau",
+        "number_of_poems_curated": 1
+    },
+    {
+        "poet_id": 6,
+        "poet_name": "Bahadur Shah Zafar",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 7,
+        "poet_name": "Dagh Dehlvi",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 8,
+        "poet_name": "Fahmida Riaz",
+        "number_of_poems_curated": 6
+    },
+    {
+        "poet_id": 9,
+        "poet_name": "Faiz Ahmad Faiz",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 10,
+        "poet_name": "Firaq Gorakhpuri",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 11,
+        "poet_name": "Gulzar",
+        "number_of_poems_curated": 38
+    },
+    {
+        "poet_id": 12,
+        "poet_name": "Habib Jalib",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 13,
+        "poet_name": "Jaan Nisar Akhtar",
+        "number_of_poems_curated": 42
+    },
+    {
+        "poet_id": 14,
+        "poet_name": "Jaun Eliya",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 15,
+        "poet_name": "Javed Akhtar",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 16,
+        "poet_name": "Jigar Moradabadi",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 17,
+        "poet_name": "Kaifi Azmi",
+        "number_of_poems_curated": 16
+    },
+    {
+        "poet_id": 18,
+        "poet_name": "Meer Anees",
+        "number_of_poems_curated": 9
+    },
+    {
+        "poet_id": 19,
+        "poet_name": "Meer Taqi Meer",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 20,
+        "poet_name": "Mirza Ghalib",
+        "number_of_poems_curated": 234
+    },
+    {
+        "poet_id": 21,
+        "poet_name": "Mohsin Naqvi",
+        "number_of_poems_curated": 44
+    },
+    {
+        "poet_id": 22,
+        "poet_name": "Naji Shakir",
+        "number_of_poems_curated": 10
+    },
+    {
+        "poet_id": 23,
+        "poet_name": "Naseer Turabi",
+        "number_of_poems_curated": 16
+    },
+    {
+        "poet_id": 24,
+        "poet_name": "Nazm Tabatabai",
+        "number_of_poems_curated": 26
+    },
+    {
+        "poet_id": 25,
+        "poet_name": "Nida Fazli",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 26,
+        "poet_name": "Noon Meem Rashid",
+        "number_of_poems_curated": 4
+    },
+    {
+        "poet_id": 27,
+        "poet_name": "Parveen Shakir",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 28,
+        "poet_name": "Sahir Ludhianvi",
+        "number_of_poems_curated": 50
+    },
+    {
+        "poet_id": 29,
+        "poet_name": "Wali Mohammad Wali",
+        "number_of_poems_curated": 40
+    },
+    {
+        "poet_id": 30,
+        "poet_name": "Waseem Barelvi",
+        "number_of_poems_curated": 50
+    }
+]

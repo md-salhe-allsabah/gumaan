@@ -1,0 +1,11 @@
+{
+    "poem_id": 1233,
+    "poem_title": "Dil Kuun Tujh Baaj Be Qaraarii Hai",
+    "poet_id": 29,
+    "poet": "Wali Mohammad Wali",
+    "poem": {
+        "hindi": "दिल कूँ तुझ बाज बे-क़रारी है \nचश्म का काम अश्क-बारी है \nशब-ए-फ़ुर्क़त में मोनिस ओ हमदम \nबे-क़रारों कूँ आह-ओ-ज़ारी है \nऐ अज़ीज़ाँ मुझे नहीं बर्दाश्त \nसंग-दिल का फ़िराक़ भारी है \nफ़ैज़ सूँ तुझ फ़िराक़ के साजन \nचश्म-ए-गिर्यां का काम जारी है \nफ़ौक़ियत ले गया हूँ बुलबुल सूँ \nगरचे मंसब में दो-हज़ारी है \nइश्क़-बाज़ों के हक़ में क़ातिल की \nहर निगह ख़ंजर ओ कटारी है \nआतिश-ए-हिज्र-ए-लाला-रू सूँ 'वली' \nदाग़ सीने में यादगारी है",
+        "urdu": "دل کوں تجھ باج بے قراری ہے \nچشم کا کام اشک باری ہے \nشب فرقت میں مونس و ہم دم \nبے قراروں کوں آہ و زاری ہے \nاے عزیزاں مجھے نہیں برداشت \nسنگ دل کا فراق بھاری ہے \nفیض سوں تجھ فراق کے ساجن \nچشم گریاں کا کام جاری ہے \nفوقیت لے گیا ہوں بلبل سوں \nگرچہ منصب میں دو ہزاری ہے \nعشق بازوں کے حق میں قاتل کی \nہر نگہ خنجر و کٹاری ہے \nآتش ہجر لالہ رو سوں ولیؔ \nداغ سینے میں یادگاری ہے",
+        "english": "dil kuuñ tujh baaj be-qarārī hai \nchashm kā kaam ashk-bārī hai \nshab-e-furqat meñ monis o hamdam \nbe-qarāroñ kuuñ āh-o-zārī hai \nai azīzāñ mujhe nahīñ bardāsht \nsañg-dil kā firāq bhārī hai \nfaiz suuñ tujh firāq ke sājan \nchashm-e-giryāñ kā kaam jaarī hai \nfauqiyat le gayā huuñ bulbul suuñ \ngarche mansab meñ do-hazārī hai \nishq-bāzoñ ke haq meñ qātil kī \nhar nigah ḳhanjar o kaTārī hai \nātish-e-hijr-e-lāla-rū suuñ 'valī' \ndaaġh siine meñ yādgārī hai"
+    }
+}

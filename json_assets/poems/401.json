@@ -1,0 +1,11 @@
+{
+    "poem_id": 401,
+    "poem_title": "Jab Bhii Ye Dil Udaas Hotaa Hai",
+    "poet_id": 11,
+    "poet": "Gulzar",
+    "poem": {
+        "hindi": "जब भी ये दिल उदास होता है \nजाने कौन आस-पास होता है \nआँखें पहचानती हैं आँखों को \nदर्द चेहरा-शनास होता है \nगो बरसती नहीं सदा आँखें \nअब्र तो बारह-मास होता है \nछाल पेड़ों की सख़्त है लेकिन \nनीचे नाख़ुन के मास होता है \nज़ख़्म कहते हैं दिल का गहना है \nदर्द दिल का लिबास होता है \nडस ही लेता है सब को इश्क़ कभी \nसाँप मौक़ा-शनास होता है \nसिर्फ़ इतना करम किया कीजे \nआप को जितना रास होता है",
+        "urdu": "جب بھی یہ دل اداس ہوتا ہے \nجانے کون آس پاس ہوتا ہے \nآنکھیں پہچانتی ہیں آنکھوں کو \nدرد چہرہ شناس ہوتا ہے \nگو برستی نہیں سدا آنکھیں \nابر تو بارہ ماس ہوتا ہے \nچھال پیڑوں کی سخت ہے لیکن \nنیچے ناخن کے ماس ہوتا ہے \nزخم کہتے ہیں دل کا گہنہ ہے \nدرد دل کا لباس ہوتا ہے \nڈس ہی لیتا ہے سب کو عشق کبھی \nسانپ موقع شناس ہوتا ہے \nصرف اتنا کرم کیا کیجے \nآپ کو جتنا راس ہوتا ہے",
+        "english": "jab bhī ye dil udaas hotā hai \njaane kaun ās-pās hotā hai \nāñkheñ pahchāntī haiñ āñkhoñ ko \ndard chehra-shanās hotā hai \ngo barastī nahīñ sadā āñkheñ \nabr to bārah-mās hotā hai \nchhāl peḌoñ kī saḳht hai lekin \nnīche nāḳhun ke maas hotā hai \nzaḳhm kahte haiñ dil kā gahna hai \ndard dil kā libās hotā hai \nDas hī letā hai sab ko ishq kabhī \nsaañp mauqa.a-shanās hotā hai \nsirf itnā karam kiyā kiije \naap ko jitnā raas hotā hai"
+    }
+}
