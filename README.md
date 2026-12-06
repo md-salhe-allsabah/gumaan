@@ -3,7 +3,7 @@
   <h1>Gumaan (گمان)</h1>
   <p><strong>A REST API for distributing thousands of beautiful Urdu poetries</strong></p>
   <p>
-    <a href="https://vercel.app" target="_blank">Live API & Swagger Docs</a> •
+    <a href="https://gumaan-allsabah.vercel.app/" target="_blank">Live API & Swagger Docs</a> •
     <a href="#features">Features</a> •
     <a href="#project-structure">Project Structure</a> •
     <a href="#getting-started">Getting Started</a>
