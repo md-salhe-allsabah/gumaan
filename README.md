@@ -16,7 +16,7 @@
 
 **Gumaan** is a lightweight, fast RESTful API built in Python to serve curated Urdu poetry, poet profiles, and audio recitations [0.1.1]. Designed for developers building literary apps, bots, or daily poetry widgets, it organizes thousands of verses into structured, easy-to-consume JSON endpoints.
 
-🌐 **Live Deployment:** [https://vercel.app](https://vercel.app) [0.1.1]
+🌐 **Live Deployment:** [https://vercel.app]((https://gumaan-allsabah.vercel.app/)) [0.1.1]
 
 ---
 
